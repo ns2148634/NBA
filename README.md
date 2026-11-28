@@ -10,7 +10,7 @@
 
 所有結果都直接 commit 回倉庫，不需要任何外部資料庫或伺服器。
 
-**線上版（每日自動更新）**：[https://ns2148634.github.io/NBA/](https://ns2148634.github.io/NBA/) — 由 `python -m src.build_site` 產生的靜態頁面，顯示今日預測、下一賽事日預測、30 隊戰力排行與近期命中率。
+**線上版（每日自動更新）**：[https://ns2148634.github.io/NBA/](https://ns2148634.github.io/NBA/) — 由 `python -m src.build_site` 產生的靜態頁面，顯示今日預測、下一賽事日預測、串關參考（Pinnacle 賠率 × 模型機率）、30 隊戰力排行與近期命中率。
 
 ---
 
@@ -26,6 +26,9 @@ NBA/
 │  ├─ team_ratings.json           # 30 隊基礎戰力分
 │  ├─ daily_predictions.json      # 當日預測（每日覆寫）
 │  ├─ next_predictions.json       # 下一賽事日預測（每次排程都更新）
+│  ├─ odds_snapshot.json          # Pinnacle 賠率快照（含去水機率）
+│  ├─ parlay_suggestions.json     # 2/3 關串關建議（穩健／價值）
+│  ├─ parlay_log.csv              # 每日建議紀錄（供日後回測，累積）
 │  └─ history_log.csv             # 歷史預測 + 賽果回填（累積）
 ├─ docs/
 │  └─ index.html                  # GitHub Pages 靜態戰報（自動產生，勿手改）
@@ -35,12 +38,14 @@ NBA/
 │  ├─ fetch_stats.py              # nba_api 抓取層（快取 / 重試 / 正規化 / ESPN 備援切換）
 │  ├─ fetch_espn.py               # ESPN 公開 API 備援（賽程、逐場比分、球員場均、傷兵名單）
 │  ├─ fetch_injuries.py           # nbainjuries 抓取層（15 分鐘粒度探測）
+│  ├─ fetch_odds.py               # Pinnacle guest API（賽程、moneyline、去水機率）
+│  ├─ parlay.py                   # 串關機率混合、EV/Kelly、2/3 關組合排名
 │  ├─ rating_engine.py            # 評分、傷病扣分、預測、JSON/CSV IO
 │  ├─ build_site.py               # 產生 docs/index.html（純本地渲染，不連網）
-│  └─ main.py                     # CLI 入口（base / predict / both / settle）
+│  └─ main.py                     # CLI 入口（base / predict / both / settle / parlay）
 ├─ tests/
 │  ├─ __init__.py
-│  └─ test_offline.py             # 84 個離線測試（合成資料，不需網路）
+│  └─ test_offline.py             # 117 個離線測試（合成資料，不需網路）
 ├─ requirements.txt
 └─ README.md
 ```
@@ -70,6 +75,12 @@ python -m src.main --mode both
 # 只回填歷史賽果
 python -m src.main --mode settle
 
+# 抓 Pinnacle 賠率並產生 2/3 關串關建議（需先有當日預測檔）
+python -m src.main --mode parlay --legs 2,3
+
+# 只要「穩健」模式，並用 0.3 的模型權重試算（不寫檔）
+python -m src.main --mode parlay --parlay-mode safe --blend-weight 0.3 --dry-run
+
 # 由 data/ 產生 GitHub Pages 靜態頁（docs/index.html）
 python -m src.build_site
 ```
@@ -78,7 +89,7 @@ python -m src.build_site
 
 | 參數 | 說明 |
 | --- | --- |
-| `--mode base\|predict\|both\|settle` | 執行模式，預設 `both` |
+| `--mode base\|predict\|both\|settle\|parlay` | 執行模式，預設 `both` |
 | `--date YYYY-MM-DD` | 比賽日期（**美東時間 ET**），預設今天 |
 | `--next-day` | 目標日期往後推一天（「下一個美東賽事日」），寫入 `data/next_predictions.json`，只適用 `predict` / `both` |
 | `--season 2026-27` | 賽季字串，預設依日期推算（10 月起算新賽季） |
@@ -86,6 +97,11 @@ python -m src.build_site
 | `--skip-injuries` | 不抓傷病報告、不套用傷病扣分 |
 | `--no-cache` | 忽略 `.cache/`，強制重新抓取 |
 | `--dry-run` | 只計算並印出，不寫入 `data/` |
+| `--legs 2,3` | 串關關數（逗號分隔），僅 `--mode parlay` 使用 |
+| `--blend-weight 0.25` | 串關機率混合權重：`p = w×模型 + (1-w)×市場`，預設 `0.25` |
+| `--max-edge 0.08` | 單腿 edge 上限（小數），預設 `0.08`（8 個百分點）；下限固定 0.02 |
+| `--parlay-mode safe\|value\|both` | 串關輸出模式，預設 `both`（穩健＋價值） |
+| `--no-parlay-log` | 不寫入 `data/parlay_log.csv` |
 | `--log-level DEBUG\|INFO\|WARNING\|ERROR` | log 等級 |
 
 ### 結束碼
@@ -413,6 +429,73 @@ python -m src.main --mode predict --next-day   # 目標日期 = 今天 + 1 天�
   ≥ 80% 顯示綠色、≥ 40% 黃色、其餘紅色，並提示可能是 GitHub 排程延遲；
   這是**排程健康度指標**，不影響命中率（門檻見 `build_site.PRE_GAME_RATIO_WARN`）。
 
+### 4.5 `data/odds_snapshot.json`
+
+`python -m src.main --mode parlay` 抓到的 Pinnacle 賠率快照（每次執行覆寫）：
+
+```json
+{
+  "schema_version": 1,
+  "source": "pinnacle",
+  "league_id": 487,
+  "game_date": "2026-11-28",
+  "fetched_at": "2026-11-28T17:00:31+00:00",
+  "warnings": [],
+  "games": [
+    {
+      "game_id": "401910046",
+      "pinnacle_id": 1640836496,
+      "home_team": "WAS",
+      "away_team": "ORL",
+      "start_time_utc": "2026-11-28T22:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0254,
+        "home": {"american": 143, "decimal": 2.43, "fair_prob": 0.4013},
+        "away": {"american": -159, "decimal": 1.6289, "fair_prob": 0.5987}
+      }
+    }
+  ]
+}
+```
+
+| 欄位 | 說明 |
+| --- | --- |
+| `game_date` | ET 日期（與預測檔一致） |
+| `fetched_at` | 抓取時間（UTC） |
+| `vig` | 兩邊隱含機率總和 − 1（Pinnacle 通常 2~4%） |
+| `fair_prob` | 乘法去水後的市場機率，兩邊相加為 1 |
+| `decimal` | 歐式賠率（`+143` → `2.43`、`-159` → `1.6289`） |
+| `warnings` | 對應不到的賽事、單場解析失敗等訊息 |
+
+### 4.6 `data/parlay_suggestions.json`
+
+`data/parlay_suggestions.json` 是頁面「串關參考」的資料來源，重點欄位：
+
+| 欄位 | 說明 |
+| --- | --- |
+| `blend_weight` | 模型權重 `w`（預設 0.25） |
+| `params` | 本次套用的門檻（`min_edge`、`max_edge`、`max_ev`、`min_joint_prob`…） |
+| `legs` | 每場主／客兩條腿的 `fair_prob`、`model_prob`、`blend_prob`、`edge`、`same_direction` |
+| `candidates` | 各模式通過護欄的腿（`safe` / `value`） |
+| `suggestions` | `{"2": {"safe": [...], "value": [...]}, "3": {...}}`，每組含 `picks`、`decimal`、`joint_prob`、`ev`、`kelly`、`stake_fraction` |
+| `warnings` | 腿數不足、被 EV／機率下限擋掉、模型異議等說明 |
+
+### 4.7 `data/parlay_log.csv`
+
+每日建議紀錄（`(game_date, mode, legs, picks)` 去重，只會往後累加）：
+
+| 欄位 | 說明 |
+| --- | --- |
+| `created_at` | 建議產生時間（UTC） |
+| `game_date` | ET 日期 |
+| `mode` | `safe` / `value` |
+| `legs` | 關數（2 / 3） |
+| `picks` | 例如 `OKC(客) + HOU(主)`（原始欄位以 `\|` 分隔） |
+| `decimal`, `joint_prob`, `ev`, `kelly` | 產生當時的計算結果 |
+
+> 目前只記錄「建議」，尚未自動回填賽果與 ROI（列為後續工作）；請勿把它當成已驗證的績效。
+
 ---
 
 ## 5. GitHub Actions 自動化
@@ -438,6 +521,9 @@ python -m src.main --mode predict --next-day   # 目標日期 = 今天 + 1 天�
   你前一晚就已經看得到預測**。`daily_predictions.json` 仍只放當天賽程，首頁不會被隔日賽程蓋掉。
 * 每次執行先 `--mode predict`，再用 `--mode settle` 獨立回填賽果（`if: always()`，
   預測步驟失敗也會補賽果），最後才重建靜態頁並 commit。
+* 每日預測之後會執行 `python -m src.main --mode parlay` 抓 Pinnacle 賠率並產生串關建議
+  （步驟標記 `continue-on-error: true`：Pinnacle 會擋美國 IP，runner 很可能 403，
+  此時頁面「串關參考」只顯示產生方式，其他區塊不受影響）。
 * `--mode predict` 如果在開賽後才落地，log 會印出「n/m 場在開賽後才產生預測（最晚落後 k 分鐘）」，
   並在 Actions 上以 `::warning::` 標註（`main._warn_late_predictions`），排程延遲不必等到看頁面才發現。
 * 兩者共用 `concurrency: nba-data-write`，避免同時改寫 `data/`。
@@ -486,7 +572,7 @@ python -m src.main --mode predict --next-day   # 目標日期 = 今天 + 1 天�
 python -m unittest discover -s tests -t . -v
 ```
 
-84 個離線測試（不需網路、不需 pandas）涵蓋：
+117 個離線測試（不需網路、不需 pandas）涵蓋：
 
 * EMA、收縮、25–75 夾限、`base_rating = 50 + expected_margin`
 * 傷病影響佔比、姓名正規化與同姓球員比對、狀態嚴重度、12 分上限
@@ -507,6 +593,12 @@ python -m unittest discover -s tests -t . -v
   （表格 id `next-predictions-table`、缺檔或無賽事時不輸出、內嵌 `next` JSON）、預測產生時間（台北）顯示、
   預測在開賽後落地時的 log 警告與 `::warning::` 標註、
   「近 N 個賽事日賽前預測比例」的統計與顏色門檻、預測區塊標題在內容不是當天時改顯示日期
+* 賠率與串關：美式→小數賠率（`+142` → `2.42`、`-158` → `1.633`）、乘法去水（兩邊和為 1）、
+  Pinnacle 賽程過濾（只留 `type=matchup`、未開打、可串關、指定 ET 日）、隊名解析（`LA Clippers` → `LAC`）、
+  moneyline 主盤挑選（排除替代盤／period 1／已關閉）、單場解析失敗只記 warning、對應不到的賽事清單、
+  混合機率與 edge、同向護欄（模型異議不列入）、同場只留一腿、2/3 關組合數與排序、
+  EV 上限與聯合機率下限、Kelly 與建議注碼、`--legs` 參數、`--mode parlay` 的降級（403 → warning）、
+  串關頁面渲染（穩健／價值表格、模型異議、無資料時的空狀態）
 
 ---
 
@@ -523,3 +615,100 @@ python -m unittest discover -s tests -t . -v
 * `ScoreboardV3` 備援依賴 `gameCode`（`YYYYMMDD/AWAYHOME`）判斷主客；若官方格式變動，會退回 `line_score` 的「客隊在前、主隊在後」順序。
 * `python -m src.main` 在結束時會 flush log 後呼叫 `os._exit()`：`nbainjuries` / `tabula-py` 會留下非 daemon 執行緒與 Java 子程序，若不強制結束，CI 會卡在 interpreter shutdown（直接呼叫 `main()` 的單元測試不受影響）。
 * 若在本機 Windows 看到 `DLL load failed while importing _common: 應用程式控制原則已封鎖此檔案`，代表系統的應用程式控制（WDAC / Smart App Control）封鎖了 numpy 的 DLL；此為環境限制，請改用 GitHub Actions（Ubuntu）或調整系統政策。本專案的核心模組與測試不依賴 pandas，可在受限環境下正常執行。
+
+---
+
+## 9. 賠率與串關參考
+
+### 9.1 為什麼要混市場機率
+
+模型（`rating_engine`）只吃賽程、傷病與賽前戰力分快照，對強弱隊的機率有明顯壓縮：
+市場給 81% 的比賽，模型只給 64%（`WIN_PROB_SIGMA = 12`）。若直接用模型機率算期望值，
+會得到 +200% 這種不可能存在的「價值」，實際上只是模型低估強隊。
+
+因此串關用的是**混合機率**：
+
+```text
+p_blend = w × p_model + (1 − w) × p_fair      # w = 0.25（以市場為主）
+edge    = p_blend − p_fair                    # 只接受 2 ~ 8 個百分點
+```
+
+`p_fair` 是 Pinnacle moneyline 以**乘法去水**正規化後的機率（兩邊和為 1，
+水位 `vig = Σ(1/小數賠率) − 1`，通常 2~4%）。
+
+### 9.2 資料來源
+
+| 項目 | 內容 |
+| --- | --- |
+| 端點 | `https://guest.api.arcadia.pinnacle.com/0.1/leagues/487/matchups`、`/matchups/{id}/markets/related/straight` |
+| 必要標頭 | `x-api-key`（頁面公開的 guest key，可用環境變數 `PINNACLE_API_KEY` 覆寫）、`x-device-uuid`、`User-Agent`、`Referer` |
+| 篩選 | 只留 `type=matchup`、`status=pending`、`parlayRestriction≠none`、`startTime` 換算 ET 後等於目標日期 |
+| 市場 | 只取 `type=moneyline`、`period=0`、`isAlternate=false`、`status=open` |
+| 快取 | `.cache/pinnacle/`，10 分鐘 TTL（盤口會跳動，不能像 stats 快取 6 小時） |
+| 失敗處理 | 403（金鑰失效／地區限制）、timeout、404 都丟 `OddsFetchError`；`--mode parlay` 只記 warning，不影響預測流程 |
+
+> `www.pinnacle.com` 是 SPA，HTML 裡沒有賠率，**不要**嘗試爬頁面。
+
+### 9.3 護欄與兩種模式
+
+兩者都要求：
+
+* 模型與市場**方向一致**（`(p_model−0.5)×(p_fair−0.5) ≥ 0`）；方向相反的場次列為
+  頁面上的「模型異議」，不進入串關
+* 每場最多一條腿（不支援同場串關）
+* 單腿混合機率 ≥ 35%（避免整組都是長賠冷門）
+
+| 模式 | 條件 | 排序 | 說明 |
+| --- | --- | --- | --- |
+| `safe`（穩健） | `\|edge\| ≤ 8pt`、市場與混合機率都 ≥ 55% | 聯合機率（命中率） | 市場最看好的一邊；EV 可能為負（買貴），頁面會如實顯示 |
+| `value`（價值） | `2pt ≤ edge ≤ 8pt` | EV | 模型認為比市場更有價值的一邊 |
+
+組合層級再套兩道護欄：`EV ≤ 60%`（超過幾乎一定是模型失準）與
+`joint_prob ≥ 15%（2 關） / 8%（3 關）`。
+
+### 9.4 公式
+
+```text
+p_joint  = Π p_blend(leg)
+decimal  = Π decimal(leg)
+EV       = decimal × p_joint − 1
+Kelly    = EV / (decimal − 1)
+建議注碼 = Kelly × 0.25
+```
+
+`decimal` 為歐式賠率（`+143` → `2.43`），串關賠率＝各腿相乘。
+EV、Kelly 皆以混合機率估算，**不是**保證獲利。
+
+### 9.5 參數（`src/config.py`）
+
+| 常數 | 預設 | 說明 |
+| --- | --- | --- |
+| `PARLAY_BLEND_WEIGHT` | `0.25` | 模型權重 `w` |
+| `PARLAY_MIN_EDGE` / `PARLAY_MAX_EDGE` | `0.02` / `0.08` | 單腿 edge 合理區間 |
+| `PARLAY_MIN_LEG_PROB` | `0.35` | 單腿混合機率下限 |
+| `PARLAY_SAFE_MIN_PROB` | `0.55` | 穩健模式的市場／混合機率下限 |
+| `PARLAY_MAX_EV` | `0.60` | EV 上限 |
+| `PARLAY_MIN_JOINT_PROB` | `{2: 0.15, 3: 0.08}` | 聯合機率下限 |
+| `PARLAY_TOP_N` | `3` | 每種模式列出的組合數 |
+| `PARLAY_KELLY_FRACTION` | `0.25` | 建議注碼 = Kelly × 此係數 |
+| `ODDS_CACHE_TTL_MINUTES` | `10` | 賠率快取 TTL |
+
+### 9.6 執行與自動化
+
+```bash
+python -m src.main --mode parlay                 # 抓賠率 + 產生建議（寫入 data/）
+python -m src.main --mode parlay --dry-run       # 只印結果，不寫檔
+python -m src.build_site                         # 重建 docs/index.html（含「串關參考」）
+```
+
+GitHub Actions（`daily_prediction.yml`）在每日預測之後執行 `--mode parlay`，
+並設 `continue-on-error: true`：Pinnacle 會擋美國 IP，runner 很可能 403，
+此時頁面的「串關參考」只顯示產生方式，其餘區塊照常更新。
+
+### 9.7 限制
+
+* Pinnacle 為非官方 guest API，金鑰或端點可能隨時變動；失效時整個串關流程降級為 warning。
+* 只處理**跨場**的 2/3 關 moneyline 串關，不含讓分、大小分與同場串關。
+* 未計入稅金、走盤、限注與個別莊家的串關加成；Kelly 僅供參考。
+* `data/parlay_log.csv` 目前只記錄建議，尚未自動結算 ROI。
+

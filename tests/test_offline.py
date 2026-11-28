@@ -15,7 +15,7 @@ from datetime import date, datetime
 from pathlib import Path
 from unittest import mock
 
-from src import config, fetch_espn, fetch_injuries, fetch_stats, rating_engine
+from src import config, fetch_espn, fetch_injuries, fetch_odds, fetch_stats, parlay, rating_engine
 from src import build_site as build_site_module
 from src import main as main_module
 
@@ -2860,6 +2860,533 @@ class HistorySummaryTests(unittest.TestCase):
         healthy_html = build_site_module._render_history(healthy)
         self.assertIn('class="ok">100.0%', healthy_html)
         self.assertNotIn("排程延遲", healthy_html)
+
+
+def _pinnacle_matchup(matchup_id, home: str, away: str, start: str, **overrides) -> dict:
+    payload = {
+        "id": matchup_id,
+        "type": "matchup",
+        "status": "pending",
+        "parlayRestriction": "allowed",
+        "startTime": start,
+        "participants": [
+            {"alignment": "home", "name": home, "type": "team"},
+            {"alignment": "away", "name": away, "type": "team"},
+        ],
+    }
+    payload.update(overrides)
+    return payload
+
+
+def _pinnacle_market(
+    market_type: str,
+    prices: dict[str, int],
+    *,
+    period: int = 0,
+    alternate: bool = False,
+    status: str = "open",
+) -> dict:
+    return {
+        "id": f"{market_type}-{period}-{int(alternate)}",
+        "type": market_type,
+        "period": period,
+        "isAlternate": alternate,
+        "status": status,
+        "prices": [
+            {"designation": side, "price": price} for side, price in prices.items()
+        ],
+    }
+
+
+def _moneyline(home_fair: float, away_fair: float) -> dict:
+    return {
+        "market_id": 1,
+        "vig": 0.0,
+        "home": {
+            "american": -120,
+            "decimal": round(1.0 / home_fair, 4),
+            "fair_prob": home_fair,
+        },
+        "away": {
+            "american": 120,
+            "decimal": round(1.0 / away_fair, 4),
+            "fair_prob": away_fair,
+        },
+    }
+
+
+def _parlay_predictions() -> dict:
+    return {
+        "game_date": "2026-11-28",
+        "predictions": [
+            {
+                "game_id": "1",
+                "home_team": "MIL",
+                "away_team": "CHI",
+                "home_win_prob": 0.62,
+                "away_win_prob": 0.38,
+            },
+            {
+                "game_id": "2",
+                "home_team": "BOS",
+                "away_team": "NYK",
+                "home_win_prob": 0.70,
+                "away_win_prob": 0.42,
+            },
+            {
+                "game_id": "3",
+                "home_team": "DEN",
+                "away_team": "LAL",
+                "home_win_prob": 0.63,
+                "away_win_prob": 0.37,
+            },
+            {
+                "game_id": "4",
+                "home_team": "LAL",
+                "away_team": "GSW",
+                "home_win_prob": 0.65,
+                "away_win_prob": 0.35,
+            },
+            {
+                "game_id": "5",
+                "home_team": "PHX",
+                "away_team": "SAC",
+                "home_win_prob": 0.60,
+                "away_win_prob": 0.40,
+            },
+        ],
+    }
+
+
+def _parlay_snapshot() -> dict:
+    return {
+        "schema_version": 1,
+        "source": "pinnacle",
+        "game_date": "2026-11-28",
+        "fetched_at": "2026-11-28T12:00:00+00:00",
+        "warnings": [],
+        "games": [
+            {
+                "game_id": "1",
+                "pinnacle_id": 11,
+                "home_team": "MIL",
+                "away_team": "CHI",
+                "start_time_utc": "2026-11-28T23:00:00+00:00",
+                "moneyline": _moneyline(0.58, 0.42),
+            },
+            {
+                "game_id": "2",
+                "pinnacle_id": 12,
+                "home_team": "BOS",
+                "away_team": "NYK",
+                "start_time_utc": "2026-11-29T00:00:00+00:00",
+                "moneyline": _moneyline(0.66, 0.34),
+            },
+            {
+                "game_id": "3",
+                "pinnacle_id": 13,
+                "home_team": "DEN",
+                "away_team": "LAL",
+                "start_time_utc": "2026-11-29T01:00:00+00:00",
+                "moneyline": _moneyline(0.51, 0.49),
+            },
+            {
+                "game_id": "4",
+                "pinnacle_id": 14,
+                "home_team": "LAL",
+                "away_team": "GSW",
+                "start_time_utc": "2026-11-29T02:00:00+00:00",
+                "moneyline": _moneyline(0.40, 0.60),
+            },
+            {
+                "game_id": "5",
+                "pinnacle_id": 15,
+                "home_team": "PHX",
+                "away_team": "SAC",
+                "start_time_utc": "2026-11-29T03:00:00+00:00",
+                "moneyline": _moneyline(0.505, 0.495),
+            },
+        ],
+    }
+
+
+class OddsParsingTests(unittest.TestCase):
+    def test_american_to_decimal(self) -> None:
+        self.assertAlmostEqual(fetch_odds.american_to_decimal(142), 2.42)
+        self.assertAlmostEqual(fetch_odds.american_to_decimal(-158), 1.0 + 100 / 158)
+        self.assertAlmostEqual(fetch_odds.american_to_decimal(100), 2.0)
+        self.assertAlmostEqual(fetch_odds.american_to_decimal(-100), 2.0)
+        for bad in (0, None, "abc", float("nan")):
+            with self.assertRaises(ValueError):
+                fetch_odds.american_to_decimal(bad)
+
+    def test_devig_sums_to_one_and_preserves_order(self) -> None:
+        fair = fetch_odds.devig_multiplicative(
+            {
+                "home": fetch_odds.american_to_decimal(142),
+                "away": fetch_odds.american_to_decimal(-158),
+            }
+        )
+        self.assertAlmostEqual(sum(fair.values()), 1.0, places=9)
+        self.assertGreater(fair["away"], fair["home"])
+        with self.assertRaises(ValueError):
+            fetch_odds.devig_multiplicative({"home": 1.0})
+
+    def test_parse_matchups_filters_specials_and_other_days(self) -> None:
+        body = [
+            _pinnacle_matchup(
+                1, "Orlando Magic", "Washington Wizards", "2026-11-29T00:00:00Z"
+            ),
+            _pinnacle_matchup(
+                2, "Orlando Magic", "Washington Wizards", "2026-11-30T00:00:00Z"
+            ),
+            _pinnacle_matchup(
+                3,
+                "LA Clippers",
+                "Golden State Warriors",
+                "2026-11-29T03:00:00Z",
+                parlayRestriction="none",
+            ),
+            _pinnacle_matchup(
+                4,
+                "Los Angeles Lakers",
+                "Boston Celtics",
+                "2026-11-29T03:00:00Z",
+                status="closed",
+            ),
+            _pinnacle_matchup(
+                5,
+                "Miami Heat",
+                "Detroit Pistons",
+                "2026-11-29T00:30:00Z",
+                type="special",
+            ),
+        ]
+        matchups = fetch_odds.parse_matchups(body, date(2026, 11, 28))
+        self.assertEqual([item["pinnacle_id"] for item in matchups], [1])
+        self.assertEqual(matchups[0]["home_team"], "ORL")
+        self.assertEqual(matchups[0]["away_team"], "WAS")
+        self.assertEqual(matchups[0]["start_time_utc"], "2026-11-29T00:00:00+00:00")
+
+    def test_parse_matchups_resolves_full_names(self) -> None:
+        body = [
+            _pinnacle_matchup(
+                7, "LA Clippers", "Golden State Warriors", "2026-11-29T03:00:00Z"
+            )
+        ]
+        matchups = fetch_odds.parse_matchups(body, date(2026, 11, 28))
+        self.assertEqual(matchups[0]["home_team"], "LAC")
+        self.assertEqual(matchups[0]["away_team"], "GSW")
+
+    def test_parse_matchups_rejects_non_list(self) -> None:
+        with self.assertRaises(fetch_odds.OddsFetchError):
+            fetch_odds.parse_matchups({"id": 1}, date(2026, 11, 28))
+
+    def test_parse_moneyline_picks_full_game_market(self) -> None:
+        markets = [
+            _pinnacle_market("spread", {"home": -110, "away": -110}),
+            _pinnacle_market("moneyline", {"home": -999}, alternate=True),
+            _pinnacle_market("moneyline", {"home": -200}, period=1),
+            _pinnacle_market("moneyline", {"home": 142, "away": -158}),
+        ]
+        parsed = fetch_odds.parse_moneyline(markets)
+        self.assertAlmostEqual(parsed["home"]["decimal"], 2.42)
+        self.assertGreater(parsed["away"]["fair_prob"], parsed["home"]["fair_prob"])
+        self.assertAlmostEqual(
+            parsed["home"]["fair_prob"] + parsed["away"]["fair_prob"], 1.0
+        )
+        self.assertGreater(parsed["vig"], 0.0)
+
+    def test_parse_moneyline_without_open_market_raises(self) -> None:
+        with self.assertRaises(fetch_odds.OddsFetchError):
+            fetch_odds.parse_moneyline(
+                [
+                    _pinnacle_market(
+                        "moneyline", {"home": 120, "away": -140}, status="closed"
+                    )
+                ]
+            )
+
+    def test_fetch_snapshot_matches_predictions_and_skips_failures(self) -> None:
+        body = [
+            _pinnacle_matchup(
+                11, "Milwaukee Bucks", "Chicago Bulls", "2026-11-28T23:00:00Z"
+            ),
+            _pinnacle_matchup(
+                12, "Boston Celtics", "New York Knicks", "2026-11-29T00:00:00Z"
+            ),
+        ]
+
+        def fake_get(url: str, ttl_minutes=None):
+            if url.endswith("/matchups"):
+                return body
+            if "/matchups/11/" in url:
+                return [_pinnacle_market("moneyline", {"home": -140, "away": 120})]
+            raise fetch_odds.OddsFetchError("boom")
+
+        with mock.patch.object(fetch_odds, "_get_json", side_effect=fake_get):
+            snapshot = fetch_odds.fetch_odds_snapshot(
+                _parlay_predictions(), date(2026, 11, 28)
+            )
+
+        # 只有一場成功（另一場 moneyline 解析失敗 → 只記 warning）
+        self.assertEqual([row["game_id"] for row in snapshot["games"]], ["1"])
+        self.assertEqual(snapshot["source"], "pinnacle")
+        self.assertTrue(any("boom" in item for item in snapshot["warnings"]))
+        self.assertTrue(any("找不到對應賽事" in item for item in snapshot["warnings"]))
+
+
+class ParlayModelTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.predictions = _parlay_predictions()
+        self.snapshot = _parlay_snapshot()
+        self.legs = parlay.build_legs(self.predictions, self.snapshot)
+
+    def test_build_legs_computes_blend_and_edge(self) -> None:
+        self.assertEqual(len(self.legs), 10)
+        mil = next(leg for leg in self.legs if leg["game_id"] == "1" and leg["side"] == "home")
+        self.assertAlmostEqual(mil["blend_prob"], 0.59, places=6)
+        self.assertAlmostEqual(mil["edge"], 0.01, places=6)
+        self.assertTrue(mil["same_direction"])
+
+    def test_build_legs_flags_model_disagreement(self) -> None:
+        lal = next(leg for leg in self.legs if leg["game_id"] == "4" and leg["side"] == "home")
+        self.assertFalse(lal["same_direction"])
+        # 方向相反的腿不會進入候選
+        picks = parlay.select_candidates(self.legs, "value")
+        self.assertNotIn("4", {leg["game_id"] for leg in picks})
+
+    def test_blend_prob_respects_weight_bounds(self) -> None:
+        self.assertAlmostEqual(parlay.blend_prob(0.8, 0.4, 0.0), 0.4)
+        self.assertAlmostEqual(parlay.blend_prob(0.8, 0.4, 1.0), 0.8)
+        self.assertAlmostEqual(parlay.blend_prob(0.8, 0.4, 1.5), 0.8)
+        self.assertAlmostEqual(parlay.blend_prob(0.8, 0.4, 0.25), 0.5)
+
+    def test_select_candidates_safe_and_value(self) -> None:
+        safe = parlay.select_candidates(self.legs, "safe")
+        value = parlay.select_candidates(self.legs, "value")
+        self.assertEqual({leg["game_id"] for leg in safe}, {"1", "2"})
+        self.assertEqual({leg["game_id"] for leg in value}, {"2", "3", "5"})
+        # 同場只留一條腿
+        self.assertEqual(len({leg["game_id"] for leg in value}), len(value))
+        self.assertEqual(
+            next(leg["side"] for leg in safe if leg["game_id"] == "2"), "home"
+        )
+        self.assertEqual(
+            next(leg["side"] for leg in value if leg["game_id"] == "2"), "away"
+        )
+
+    def test_select_candidates_rejects_unknown_mode(self) -> None:
+        with self.assertRaises(parlay.ParlayError):
+            parlay.select_candidates(self.legs, "yolo")
+
+    def test_evaluate_combination_math(self) -> None:
+        stats = parlay.evaluate_combination(
+            [
+                {"decimal": 2.0, "blend_prob": 0.5},
+                {"decimal": 2.0, "blend_prob": 0.5},
+            ]
+        )
+        self.assertAlmostEqual(stats["decimal"], 4.0)
+        self.assertAlmostEqual(stats["joint_prob"], 0.25)
+        self.assertAlmostEqual(stats["ev"], 0.0)
+        self.assertAlmostEqual(stats["kelly"], 0.0)
+        self.assertAlmostEqual(stats["stake_fraction"], 0.0)
+        with self.assertRaises(parlay.ParlayError):
+            parlay.evaluate_combination([])
+
+    def test_rank_parlays_safe_prefers_hit_rate(self) -> None:
+        candidates = parlay.select_candidates(self.legs, "safe")
+        rows = parlay.rank_parlays(candidates, 2, mode="safe")
+        self.assertEqual(len(rows), 1)
+        row = rows[0]
+        self.assertAlmostEqual(row["joint_prob"], 0.3953, places=4)
+        self.assertAlmostEqual(row["decimal"], 2.612, places=2)
+        self.assertAlmostEqual(row["ev"], 0.0325, places=3)
+        self.assertEqual({pick["game_id"] for pick in row["picks"]}, {"1", "2"})
+        # 3 關只有兩條腿 → 沒有組合
+        self.assertEqual(parlay.rank_parlays(candidates, 3, mode="safe"), [])
+
+
+    def test_rank_parlays_value_prefers_ev_and_caps(self) -> None:
+        candidates = parlay.select_candidates(self.legs, "value")
+        rows = parlay.rank_parlays(candidates, 2, mode="value")
+        self.assertEqual(len(rows), 3)
+        self.assertAlmostEqual(rows[0]["ev"], 0.1212, places=3)
+        self.assertEqual({pick["game_id"] for pick in rows[0]["picks"]}, {"2", "3"})
+        # EV 上限：全部組合被擋掉
+        self.assertEqual(
+            parlay.rank_parlays(candidates, 2, mode="value", max_ev=0.10), []
+        )
+        # 聯合機率下限：最高 0.2855 < 0.30
+        self.assertEqual(
+            parlay.rank_parlays(candidates, 2, mode="value", min_joint_prob=0.30), []
+        )
+        three = parlay.rank_parlays(candidates, 3, mode="value")
+        self.assertEqual(len(three), 1)
+        self.assertAlmostEqual(three[0]["ev"], 0.1736, places=3)
+        self.assertEqual(len(three[0]["picks"]), 3)
+
+    def test_rank_parlays_rejects_small_size(self) -> None:
+        with self.assertRaises(parlay.ParlayError):
+            parlay.rank_parlays([], 1, mode="safe")
+
+    def test_build_suggestions_shape_and_warnings(self) -> None:
+        payload = parlay.build_suggestions(self.predictions, self.snapshot)
+        self.assertEqual(payload["schema_version"], 1)
+        self.assertEqual(payload["game_date"], "2026-11-28")
+        self.assertAlmostEqual(payload["blend_weight"], 0.25)
+        self.assertEqual(len(payload["suggestions"]["2"]["safe"]), 1)
+        self.assertEqual(len(payload["suggestions"]["2"]["value"]), 3)
+        self.assertEqual(payload["suggestions"]["3"]["safe"], [])
+        self.assertEqual(len(payload["candidates"]["value"]), 3)
+        self.assertTrue(any("3 關 safe" in message for message in payload["warnings"]))
+
+    def test_build_suggestions_without_odds(self) -> None:
+        payload = parlay.build_suggestions(
+            self.predictions, {"games": [], "warnings": []}
+        )
+        self.assertEqual(payload["legs"], [])
+        self.assertEqual(payload["suggestions"]["2"]["safe"], [])
+        self.assertTrue(any("無法計算串關" in item for item in payload["warnings"]))
+
+    def test_write_and_log_suggestions_deduplicates(self) -> None:
+        payload = parlay.build_suggestions(self.predictions, self.snapshot)
+        with tempfile.TemporaryDirectory() as tmp:
+            json_path = Path(tmp) / "parlay_suggestions.json"
+            log_path = Path(tmp) / "parlay_log.csv"
+            parlay.write_suggestions(payload, json_path)
+            saved = json.loads(json_path.read_text(encoding="utf-8"))
+            self.assertEqual(saved["game_date"], "2026-11-28")
+
+            # 2 關 safe 1 組 + 2 關 value 3 組 + 3 關 value 1 組
+            self.assertEqual(parlay.log_suggestions(log_path, payload), 5)
+            self.assertEqual(parlay.log_suggestions(log_path, payload), 0)
+            lines = log_path.read_text(encoding="utf-8").strip().splitlines()
+            self.assertEqual(len(lines), 6)  # header + 5 列
+            self.assertIn("game_date", lines[0])
+
+
+class ParlayCliAndSiteTests(unittest.TestCase):
+    def test_parse_legs_argument(self) -> None:
+        self.assertEqual(main_module._parse_legs("2,3"), (2, 3))
+        self.assertEqual(main_module._parse_legs("3, 2, 2"), (2, 3))
+        for bad in ("1", "abc", ""):
+            with self.assertRaises(ValueError):
+                main_module._parse_legs(bad)
+
+    def test_parse_args_accepts_parlay_flags(self) -> None:
+        args = main_module.parse_args(
+            [
+                "--mode",
+                "parlay",
+                "--legs",
+                "2,3",
+                "--parlay-mode",
+                "value",
+                "--no-parlay-log",
+            ]
+        )
+        self.assertEqual(args.mode, "parlay")
+        self.assertEqual(args.legs, "2,3")
+        self.assertEqual(args.parlay_mode, "value")
+        self.assertTrue(args.no_parlay_log)
+        self.assertIsNone(args.blend_weight)
+
+    def test_run_parlay_dry_run_returns_suggestions(self) -> None:
+        args = types.SimpleNamespace(
+            dry_run=True,
+            legs="2,3",
+            parlay_mode="both",
+            blend_weight=None,
+            max_edge=None,
+            no_parlay_log=True,
+        )
+        with mock.patch.object(
+            main_module,
+            "_load_predictions_for_parlay",
+            return_value=_parlay_predictions(),
+        ), mock.patch.object(
+            fetch_odds, "fetch_odds_snapshot", return_value=_parlay_snapshot()
+        ):
+            result = main_module.run_parlay(args, "2026-27", date(2026, 11, 28))
+
+        self.assertEqual(len(result["suggestions"]["2"]["safe"]), 1)
+        self.assertEqual(len(result["suggestions"]["3"]["value"]), 1)
+
+    def test_run_parlay_degrades_when_odds_fail(self) -> None:
+        args = types.SimpleNamespace(
+            dry_run=True,
+            legs="2,3",
+            parlay_mode="both",
+            blend_weight=None,
+            max_edge=None,
+            no_parlay_log=True,
+        )
+        with mock.patch.object(
+            main_module,
+            "_load_predictions_for_parlay",
+            return_value=_parlay_predictions(),
+        ), mock.patch.object(
+            fetch_odds,
+            "fetch_odds_snapshot",
+            side_effect=fetch_odds.OddsFetchError("403 forbidden"),
+        ):
+            result = main_module.run_parlay(args, "2026-27", date(2026, 11, 28))
+
+        self.assertEqual(result["suggestions"], {})
+        self.assertIn("403", result["warnings"][0])
+
+    def test_run_parlay_without_predictions_returns_warning(self) -> None:
+        args = types.SimpleNamespace(
+            dry_run=True,
+            legs="2,3",
+            parlay_mode="both",
+            blend_weight=None,
+            max_edge=None,
+            no_parlay_log=True,
+        )
+        with mock.patch.object(
+            main_module, "_load_predictions_for_parlay", return_value=None
+        ), mock.patch.object(fetch_odds, "fetch_odds_snapshot") as snapshot:
+            result = main_module.run_parlay(args, "2026-27", date(2026, 11, 28))
+
+        snapshot.assert_not_called()
+        self.assertEqual(result["suggestions"], {})
+        self.assertIn("找不到", result["warnings"][0])
+
+    def test_render_parlays_empty_state(self) -> None:
+        rendered = build_site_module._render_parlays(None)
+        self.assertIn("尚未產生串關建議", rendered)
+
+    def test_render_parlays_lists_modes_and_dissent(self) -> None:
+        payload = parlay.build_suggestions(_parlay_predictions(), _parlay_snapshot())
+        rendered = build_site_module._render_parlays(payload)
+        self.assertIn('id="parlay-2-safe"', rendered)
+        self.assertIn('id="parlay-2-value"', rendered)
+        self.assertIn('id="parlay-3-value"', rendered)
+        self.assertIn("穩健（命中率優先）", rendered)
+        self.assertIn("模型異議", rendered)
+        # game 4：市場看好 GSW 60%，模型只給 35%
+        self.assertIn("GSW", rendered)
+        self.assertIn("60.0%", rendered)
+        self.assertIn("35.0%", rendered)
+        # safe 2 關 EV +3.3%
+        self.assertIn("+3.3%", rendered)
+        self.assertIn("不是保證獲利", rendered)
+
+    def test_render_parlays_warns_when_no_combinations(self) -> None:
+        payload = {
+            "blend_weight": 0.25,
+            "params": {"min_edge": 0.02, "max_edge": 0.08},
+            "suggestions": {},
+            "candidates": {},
+            "legs": [],
+            "warnings": ["沒有任何比賽同時具備預測與 Pinnacle 賠率，無法計算串關。"],
+        }
+        rendered = build_site_module._render_parlays(payload)
+        self.assertIn("無法計算串關", rendered)
+        self.assertIn("沒有符合條件的串關組合", rendered)
 
 
 if __name__ == "__main__":

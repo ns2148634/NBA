@@ -95,6 +95,26 @@ jobs:
           fi
           python -m src.main --mode predict "${EXTRA_ARGS[@]}"
 
+      # Pinnacle 的 guest API 會擋美國 IP，GitHub Actions 的 runner 很可能直接 403；
+      # 失敗只記 warning，不影響預測與頁面（串關區塊會顯示「尚未產生」）。
+      - name: Fetch Pinnacle odds & build parlay suggestions
+        continue-on-error: true
+        env:
+          PYTHONUNBUFFERED: "1"
+          TZ: "Asia/Taipei"
+          INPUT_DATE: ${{ inputs.date }}
+          PINNACLE_API_KEY: ${{ secrets.PINNACLE_API_KEY }}
+        run: |
+          set -euo pipefail
+          EXTRA_ARGS=()
+          if [ -n "${INPUT_DATE}" ]; then
+            EXTRA_ARGS+=(--date "${INPUT_DATE}")
+          fi
+          python -m src.main --mode parlay "${EXTRA_ARGS[@]}" || {
+            echo "::warning::Pinnacle 賠率無法取得（可能是 runner IP 被地區限制），本次略過串關建議。"
+            exit 0
+          }
+
       # 預測流程本身會回填賽果，但預測若失敗就會跳過，因此獨立再跑一次
       # （idempotent，只補 actual_* / result_correct），確保命中率資料不中斷。
       - name: Backfill finished games

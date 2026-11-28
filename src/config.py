@@ -10,6 +10,7 @@
 
 from __future__ import annotations
 
+import os
 import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -318,6 +319,47 @@ ESPN_INJURY_FALLBACK_ENABLED = True
 ESPN_INJURY_FILL_MISSING_TEAMS = False
 #: ESPN 傷兵名單快取時數（名單一天會更新多次，但不需要太即時）
 ESPN_INJURY_CACHE_TTL_HOURS = 1
+
+# --------------------------------------------------------------------------
+# 賠率（Pinnacle guest API）與串關參考
+# --------------------------------------------------------------------------
+#: Pinnacle 網頁是 SPA，賠率實際由前端向這個 guest API 取得
+PINNACLE_API_BASE = "https://guest.api.arcadia.pinnacle.com/0.1"
+#: 頁面公開的 guest key；可用環境變數覆寫，失效時整個模組會降級為 warning
+#: （空字串視為未設定，避免 CI 的 secrets 未建立時把預設 key 覆蓋掉）
+PINNACLE_API_KEY = (
+    os.environ.get("PINNACLE_API_KEY") or "CmX2KcMrXuFmNg6YFbmTxE0y9CIrOi0R"
+)
+#: Pinnacle 的 NBA league id
+PINNACLE_LEAGUE_ID = 487
+#: 賠率請求 timeout / 重試次數
+ODDS_REQUEST_TIMEOUT = 15
+ODDS_REQUEST_RETRIES = 2
+#: 賠率快取時數（盤口會跳動，不適合像 stats 一樣快取 6 小時）
+ODDS_CACHE_TTL_MINUTES = 10
+
+ODDS_SNAPSHOT_PATH = DATA_DIR / "odds_snapshot.json"
+PARLAY_SUGGESTIONS_PATH = DATA_DIR / "parlay_suggestions.json"
+PARLAY_LOG_PATH = DATA_DIR / "parlay_log.csv"
+
+#: 串關機率混合權重：p = w × 模型 + (1-w) × Pinnacle 去水機率
+#: 模型目前對強弱隊有壓縮（市場 81% 的比賽模型只給 64%），因此以市場為主。
+PARLAY_BLEND_WEIGHT = 0.25
+#: 單腿 edge 合理區間（混合機率 − 去水機率）；超出視為模型盲點，不列入
+PARLAY_MIN_EDGE = 0.02
+PARLAY_MAX_EDGE = 0.08
+#: 單腿混合機率下限（避免整組串關都是長賠冷門）
+PARLAY_MIN_LEG_PROB = 0.35
+#: 「穩健」模式：市場公平機率與混合機率的下限
+PARLAY_SAFE_MIN_PROB = 0.55
+#: EV 上限（超過幾乎一定是模型失準）
+PARLAY_MAX_EV = 0.60
+#: 各關數的 joint probability 下限
+PARLAY_MIN_JOINT_PROB = {2: 0.15, 3: 0.08}
+#: 每種模式列出的組合數
+PARLAY_TOP_N = 3
+#: 建議下注比例 = Kelly × 此係數（保守）
+PARLAY_KELLY_FRACTION = 0.25
 
 #: 預設 log 等級（可被 --log-level 覆寫）
 LOG_LEVEL = "INFO"

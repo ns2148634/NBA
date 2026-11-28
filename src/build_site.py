@@ -6,6 +6,7 @@
 * ``data/next_predictions.json``  -> 下一賽事日預測（開賽前一定看得到）
 * ``data/team_ratings.json``      -> 30 隊戰力排行
 * ``data/history_log.csv``        -> 近期命中率（重用 :func:`rating_engine.read_history`）
+* ``data/parlay_suggestions.json`` -> 2/3 關串關參考（Pinnacle 賠率 + 模型混合）
 
 用法::
 
@@ -353,6 +354,20 @@ def _short_timestamp(value: Any) -> str:
     return text
 
 
+def _taipei_timestamp(value: Any) -> str:
+    """UTC ISO 時間 → ``YYYY-MM-DD HH:MM``（台北）；無法解析時退回原字串。"""
+    text = str(value or "").strip()
+    if not text:
+        return ""
+    try:
+        moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return _short_timestamp(text)
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=config.TZ_TAIPEI)
+    return moment.astimezone(config.TZ_TAIPEI).strftime("%Y-%m-%d %H:%M")
+
+
 def _team_list(ratings: dict | None) -> list[dict]:
     """``team_ratings.json`` 的 ``teams`` 可能是 dict（以縮寫為鍵）或 list。"""
     teams = (ratings or {}).get("teams") or []
@@ -675,6 +690,165 @@ def _render_history(summary: dict) -> str:
     )
 
 
+def _pt(value: Any) -> str:
+    """把機率差（0.051）格式化成百分點字串（``5.1``）。"""
+    number = _as_float(value, default=float("nan"))
+    if number != number:
+        return "—"
+    return f"{number * 100:.1f}"
+
+
+def _parlay_pick_cell(pick: dict) -> str:
+    mark = "（主）" if pick.get("is_home") else "（客）"
+    american = pick.get("american")
+    try:
+        price = f"{float(american):+.0f}"
+    except (TypeError, ValueError):
+        price = "—"
+    edge = _as_float(pick.get("edge"), default=float("nan"))
+    edge_text = f"{edge * 100:+.1f}pt" if edge == edge else "—"
+    return (
+        f"<b>{_esc(pick.get('team'))}</b>{mark} "
+        f'<span class="sub">{_esc(price)} · {_pct(pick.get("blend_prob"))}</span>'
+        f'<br><span class="sub">市場 {_pct(pick.get("fair_prob"))} · '
+        f"模型 {_pct(pick.get('model_prob'))} · edge {edge_text}</span>"
+    )
+
+
+def _parlay_rows_html(rows: Sequence[dict], empty_text: str) -> str:
+    if not rows:
+        return f'<p class="empty">{_esc(empty_text)}</p>'
+    body: list[str] = []
+    for row in rows:
+        ev = _as_float(row.get("ev"), default=0.0)
+        tone = "pos" if ev > 0 else "neg"
+        picks = "<br>".join(
+            _parlay_pick_cell(pick) for pick in row.get("picks") or []
+        )
+        body.append(
+            "        <tr>"
+            f"<td>{picks}</td>"
+            f'<td class="num">{_num(row.get("decimal"), 2)}</td>'
+            f'<td class="num">{_pct(row.get("joint_prob"))}</td>'
+            f'<td class="num {tone}">{_signed(ev * 100, 1)}%</td>'
+            f'<td class="num">{_pct(row.get("kelly"))}'
+            f'<br><span class="sub">注碼 {_pct(row.get("stake_fraction"))}</span></td>'
+            "</tr>"
+        )
+    return "\n".join(body)
+
+
+def _render_model_dissent(payload: dict) -> str:
+    """模型與市場方向相反的場次（不列入串關，但值得看一眼）。"""
+    groups: dict[str, list[dict]] = {}
+    for leg in payload.get("legs") or []:
+        group = groups.setdefault(str(leg.get("game_id") or ""), [])
+        group.append(leg)
+    items: list[str] = []
+    for legs in groups.values():
+        if all(leg.get("same_direction") for leg in legs):
+            continue
+        market = max(legs, key=lambda leg: _as_float(leg.get("fair_prob"), default=0.0))
+        side = "主" if market.get("is_home") else "客"
+        items.append(
+            f"{_esc(market.get('team'))}（{side}）：市場 {_pct(market.get('fair_prob'))}"
+            f" vs 模型 {_pct(market.get('model_prob'))}"
+        )
+    if not items:
+        return ""
+    bullets = "\n".join(f"      <li>{item}</li>" for item in items)
+    return (
+        '<div class="panel warn">\n'
+        "  <b>模型異議（模型與市場方向相反，不納入串關）</b>\n"
+        '  <ul class="warn-list">\n'
+        f"{bullets}\n"
+        "  </ul>\n"
+        "</div>"
+    )
+
+
+def _render_parlays(payload: dict | None) -> str:
+    """「串關參考」區塊：穩健與價值兩種模式 × 2/3 關。"""
+    if not payload:
+        return _empty_panel(
+            "尚未產生串關建議（請執行 python -m src.main --mode parlay）。"
+        )
+
+    params = payload.get("params") or {}
+    suggestions = payload.get("suggestions") or {}
+    bits: list[str] = []
+    fetched = _taipei_timestamp(payload.get("odds_fetched_at"))
+    if fetched:
+        bits.append(f"賠率快照 {_esc(fetched)}（台北）")
+    bits.append(f"來源 {_esc(payload.get('source') or 'pinnacle')}")
+    weight = _as_float(payload.get("blend_weight"))
+    if weight is not None:
+        bits.append(
+            f"機率混合：模型 {weight * 100:.0f}% / 市場 {(1 - weight) * 100:.0f}%"
+        )
+    bits.append(
+        f"單腿 edge {_pt(params.get('min_edge'))}~{_pt(params.get('max_edge'))}pt"
+    )
+    candidates = payload.get("candidates") or {}
+    candidate_bits = [
+        f"{'穩健' if mode == 'safe' else '價值'} {len(candidates.get(mode) or [])} 條"
+        for mode in ("safe", "value")
+        if candidates.get(mode) is not None
+    ]
+    if candidate_bits:
+        bits.append("合格腿：" + " / ".join(candidate_bits))
+
+    labels = {"safe": "穩健（命中率優先）", "value": "價值（模型 edge）"}
+    notes = {
+        "safe": "市場公平機率 ≥ "
+        f"{_pct(params.get('safe_min_prob'))}、模型不得反向；EV 可能為負（代表買貴），"
+        "誠實列出供對照。",
+        "value": f"混合機率比市場高 {_pt(params.get('min_edge'))}~"
+        f"{_pt(params.get('max_edge'))}pt；EV 上限 {_pct(params.get('max_ev'))}，"
+        "低於聯合機率下限的組合不列。",
+    }
+
+    blocks: list[str] = []
+    for size in sorted(suggestions, key=lambda value: int(value)):
+        modes = suggestions.get(size) or {}
+        for mode in ("safe", "value"):
+            rows = modes.get(mode)
+            if rows is None:
+                continue
+            blocks.append(
+                '<div class="panel">\n'
+                f"  <h3>{_esc(size)} 關 · {labels[mode]}</h3>\n"
+                f'  <p class="sub">{notes[mode]}</p>\n'
+                '  <div class="scroll">\n'
+                f'    <table class="parlay-table" id="parlay-{_esc(size)}-{mode}">\n'
+                "      <thead><tr><th>組合</th><th class=\"num\">總賠率</th>"
+                '<th class="num">估計命中</th><th class="num">EV</th>'
+                '<th class="num">Kelly / 注碼</th></tr></thead>\n'
+                "      <tbody>\n"
+                f"{_parlay_rows_html(rows, '沒有符合條件的組合。')}\n"
+                "      </tbody>\n"
+                "    </table>\n"
+                "  </div>\n"
+                "</div>"
+            )
+
+    parts = [f'<p class="meta">{" · ".join(bits)}</p>']
+    warning_panel = _render_warnings(payload.get("warnings"))
+    if warning_panel:
+        parts.append(warning_panel)
+    parts.append(_render_model_dissent(payload))
+    if blocks:
+        parts.extend(['<div class="parlay-grid">', *blocks, "</div>"])
+    else:
+        parts.append(_empty_panel("本次沒有符合條件的串關組合（詳見下方提醒）。"))
+    parts.append(
+        '<p class="sub">※ 賠率為 Pinnacle 快照，開賽前會持續變動；EV、Kelly 以混合機率'
+        "估算，未計入稅金、走盤與限注，也不是保證獲利。請自行評估風險，"
+        "切勿以上述注碼比例作為唯一依據。</p>"
+    )
+    return "\n".join(parts)
+
+
 _CSS = """
 :root { color-scheme: dark; }
 * { box-sizing: border-box; }
@@ -710,6 +884,13 @@ ul.warn-list li { margin: 2px 0; }
 .note-warn { color: #ffcc80; }
 .empty { color: #7f8fae; font-style: italic; margin: 0; }
 .win { color: #7ee2b8; font-weight: 600; }
+.parlay-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; margin: 12px 0; }
+.parlay-grid .panel { margin: 0; }
+.parlay-grid h3 { font-size: .95rem; margin: 0 0 4px; }
+.parlay-table { font-size: .82rem; }
+.parlay-table th, .parlay-table td { padding: 6px 8px; }
+td.pos { color: #7ee2b8; }
+td.neg { color: #ff9e9e; }
 footer { margin-top: 40px; color: #7f8fae; font-size: .8rem; border-top: 1px solid #1b2740; padding-top: 14px; }
 footer a { color: #8fd0ff; text-decoration: none; }
 footer a:hover { text-decoration: underline; }
@@ -877,7 +1058,12 @@ def _render_footer(moment: datetime) -> str:
     generated = config.to_iso(moment) or ""
     links = " · ".join(
         f'<a href="{raw_base}/{name}">{name}</a>'
-        for name in ("daily_predictions.json", "team_ratings.json", "history_log.csv")
+        for name in (
+            "daily_predictions.json",
+            "team_ratings.json",
+            "history_log.csv",
+            "parlay_suggestions.json",
+        )
     )
     return "\n".join(
         [
@@ -975,6 +1161,7 @@ def _render_html(
     history_rows: Sequence[dict] | None,
     moment: datetime,
     next_predictions: dict | None = None,
+    parlays: dict | None = None,
 ) -> str:
     summary = summarize_history(history_rows)
 
@@ -998,6 +1185,8 @@ def _render_html(
             f"<h2>{_predictions_heading(predictions, moment)}</h2>",
             _render_predictions(predictions),
             *next_blocks,
+            "<h2>串關參考</h2>",
+            _render_parlays(parlays),
             "<h2>球隊戰力排行</h2>",
             _render_ratings(ratings),
             "<h2>預測命中率</h2>",
@@ -1037,6 +1226,7 @@ def build_site(
     predictions_path: str | Path | None = None,
     history_path: str | Path | None = None,
     next_predictions_path: str | Path | None = None,
+    parlays_path: str | Path | None = None,
     generated_at: datetime | None = None,
 ) -> Path:
     """讀取 ``data/`` 後寫出靜態頁面，回傳輸出路徑。
@@ -1044,6 +1234,9 @@ def build_site(
     ``next_predictions_path`` 指向「下一賽事日」的預測檔（預設
     ``data/next_predictions.json``）；檔案不存在或當日無賽事時，頁面就不會有
     「下一賽事日預測」區塊。
+
+    ``parlays_path`` 指向 ``data/parlay_suggestions.json``；檔案不存在時
+    「串關參考」只顯示產生方式，不影響其他區塊。
 
     產生頁面前會先把舊資料缺漏的 ``post_game`` 標記補寫回 ``history_log.csv``
     （idempotent），讓命中率的「賽前／賽後」判定固定下來；補寫失敗（例如唯讀
@@ -1054,6 +1247,7 @@ def build_site(
     next_predictions = _load_json(
         Path(next_predictions_path or config.NEXT_PREDICTIONS_PATH)
     )
+    parlays = _load_json(Path(parlays_path or config.PARLAY_SUGGESTIONS_PATH))
     history_target = Path(history_path or config.HISTORY_LOG_PATH)
     try:
         rating_engine.fill_missing_post_game_flags(history_target)
@@ -1063,17 +1257,21 @@ def build_site(
     moment = generated_at or config.now_utc()
 
     document = _render_html(
-        ratings, predictions, history_rows, moment, next_predictions
+        ratings, predictions, history_rows, moment, next_predictions, parlays
     )
     target = Path(index_path or SITE_INDEX_PATH)
     _atomic_write(target, document)
 
     LOGGER.info(
-        "靜態頁面已更新：%s（%d 隊 / 今日 %d 場 / 下一賽事日 %d 場 / %.1f KB）",
+        "靜態頁面已更新：%s（%d 隊 / 今日 %d 場 / 下一賽事日 %d 場 / 串關 %d 組 / %.1f KB）",
         target,
         len(_team_list(ratings)),
         len((predictions or {}).get("predictions") or []),
         len((next_predictions or {}).get("predictions") or []),
+        sum(
+            len(rows) for modes in ((parlays or {}).get("suggestions") or {}).values()
+            for rows in (modes or {}).values()
+        ),
         len(document.encode("utf-8")) / 1024.0,
     )
     return target
@@ -1091,6 +1289,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--next-predictions", default=None, help="next_predictions.json 路徑"
     )
     parser.add_argument("--history", default=None, help="history_log.csv 路徑")
+    parser.add_argument(
+        "--parlays", default=None, help="parlay_suggestions.json 路徑"
+    )
     parser.add_argument(
         "--log-level",
         default=config.LOG_LEVEL,
@@ -1114,6 +1315,7 @@ def main(argv: list[str] | None = None) -> int:
             predictions_path=args.predictions,
             next_predictions_path=args.next_predictions,
             history_path=args.history,
+            parlays_path=args.parlays,
         )
     except OSError as exc:
         LOGGER.error("寫入靜態頁面失敗：%s", exc)

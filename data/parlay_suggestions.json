@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "source": "pinnacle",
+  "game_date": "2026-11-28",
+  "generated_at": "2026-11-28T17:02:37+00:00",
+  "odds_fetched_at": "2026-11-28T17:02:37+00:00",
+  "blend_weight": 0.25,
+  "params": {
+    "min_edge": 0.02,
+    "max_edge": 0.08,
+    "min_leg_prob": 0.35,
+    "safe_min_prob": 0.55,
+    "max_ev": 0.6,
+    "min_joint_prob": {
+      "2": 0.15,
+      "3": 0.08
+    },
+    "top_n": 3,
+    "kelly_fraction": 0.25
+  },
+  "legs": [
+    {
+      "game_id": "401910046",
+      "pinnacle_id": 1640836496,
+      "side": "home",
+      "team": "WAS",
+      "opponent": "ORL",
+      "is_home": true,
+      "start_time_utc": "2026-11-28T22:10:00+00:00",
+      "decimal": 2.43,
+      "american": 143,
+      "fair_prob": 0.4013,
+      "model_prob": 0.6035,
+      "blend_prob": 0.45185,
+      "edge": 0.05055,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910046",
+      "pinnacle_id": 1640836496,
+      "side": "away",
+      "team": "ORL",
+      "opponent": "WAS",
+      "is_home": false,
+      "start_time_utc": "2026-11-28T22:10:00+00:00",
+      "decimal": 1.6289,
+      "american": -159,
+      "fair_prob": 0.5987,
+      "model_prob": 0.3965,
+      "blend_prob": 0.54815,
+      "edge": -0.05055,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910047",
+      "pinnacle_id": 1640836501,
+      "side": "home",
+      "team": "CHA",
+      "opponent": "BKN",
+      "is_home": true,
+      "start_time_utc": "2026-11-28T23:10:00+00:00",
+      "decimal": 1.3906,
+      "american": -256,
+      "fair_prob": 0.699,
+      "model_prob": 0.4668,
+      "blend_prob": 0.64095,
+      "edge": -0.05805,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910047",
+      "pinnacle_id": 1640836501,
+      "side": "away",
+      "team": "BKN",
+      "opponent": "CHA",
+      "is_home": false,
+      "start_time_utc": "2026-11-28T23:10:00+00:00",
+      "decimal": 3.23,
+      "american": 223,
+      "fair_prob": 0.301,
+      "model_prob": 0.5332,
+      "blend_prob": 0.35905,
+      "edge": 0.05805,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910048",
+      "pinnacle_id": 1640923590,
+      "side": "home",
+      "team": "CHI",
+      "opponent": "IND",
+      "is_home": true,
+      "start_time_utc": "2026-11-29T01:10:00+00:00",
+      "decimal": 1.8197,
+      "american": -122,
+      "fair_prob": 0.5358,
+      "model_prob": 0.5279,
+      "blend_prob": 0.533825,
+      "edge": -0.001975,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910048",
+      "pinnacle_id": 1640923590,
+      "side": "away",
+      "team": "IND",
+      "opponent": "CHI",
+      "is_home": false,
+      "start_time_utc": "2026-11-29T01:10:00+00:00",
+      "decimal": 2.1,
+      "american": 110,
+      "fair_prob": 0.4642,
+      "model_prob": 0.4721,
+      "blend_prob": 0.466175,
+      "edge": 0.001975,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910049",
+      "pinnacle_id": 1640928470,
+      "side": "home",
+      "team": "MIL",
+      "opponent": "OKC",
+      "is_home": true,
+      "start_time_utc": "2026-11-29T01:10:00+00:00",
+      "decimal": 5.1,
+      "american": 410,
+      "fair_prob": 0.19,
+      "model_prob": 0.3597,
+      "blend_prob": 0.232425,
+      "edge": 0.042425,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910049",
+      "pinnacle_id": 1640928470,
+      "side": "away",
+      "team": "OKC",
+      "opponent": "MIL",
+      "is_home": false,
+      "start_time_utc": "2026-11-29T01:10:00+00:00",
+      "decimal": 1.1965,
+      "american": -509,
+      "fair_prob": 0.81,
+      "model_prob": 0.6403,
+      "blend_prob": 0.767575,
+      "edge": -0.042425,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910050",
+      "pinnacle_id": 1640928471,
+      "side": "home",
+      "team": "HOU",
+      "opponent": "PHI",
+      "is_home": true,
+      "start_time_utc": "2026-11-29T01:40:00+00:00",
+      "decimal": 1.1969,
+      "american": -508,
+      "fair_prob": 0.8096,
+      "model_prob": 0.7565,
+      "blend_prob": 0.796325,
+      "edge": -0.013275,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910050",
+      "pinnacle_id": 1640928471,
+      "side": "away",
+      "team": "PHI",
+      "opponent": "HOU",
+      "is_home": false,
+      "start_time_utc": "2026-11-29T01:40:00+00:00",
+      "decimal": 5.09,
+      "american": 409,
+      "fair_prob": 0.1904,
+      "model_prob": 0.2435,
+      "blend_prob": 0.203675,
+      "edge": 0.013275,
+      "same_direction": true
+    }
+  ],
+  "candidates": {
+    "safe": [
+      {
+        "game_id": "401910049",
+        "team": "OKC",
+        "opponent": "MIL",
+        "side": "away",
+        "is_home": false,
+        "american": -509,
+        "decimal": 1.1965,
+        "fair_prob": 0.81,
+        "model_prob": 0.6403,
+        "blend_prob": 0.767575,
+        "edge": -0.042425
+      },
+      {
+        "game_id": "401910050",
+        "team": "HOU",
+        "opponent": "PHI",
+        "side": "home",
+        "is_home": true,
+        "american": -508,
+        "decimal": 1.1969,
+        "fair_prob": 0.8096,
+        "model_prob": 0.7565,
+        "blend_prob": 0.796325,
+        "edge": -0.013275
+      }
+    ],
+    "value": []
+  },
+  "suggestions": {
+    "2": {
+      "safe": [
+        {
+          "mode": "safe",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910049",
+              "team": "OKC",
+              "opponent": "MIL",
+              "side": "away",
+              "is_home": false,
+              "american": -509,
+              "decimal": 1.1965,
+              "fair_prob": 0.81,
+              "model_prob": 0.6403,
+              "blend_prob": 0.767575,
+              "edge": -0.042425
+            },
+            {
+              "game_id": "401910050",
+              "team": "HOU",
+              "opponent": "PHI",
+              "side": "home",
+              "is_home": true,
+              "american": -508,
+              "decimal": 1.1969,
+              "fair_prob": 0.8096,
+              "model_prob": 0.7565,
+              "blend_prob": 0.796325,
+              "edge": -0.013275
+            }
+          ],
+          "decimal": 1.4321,
+          "joint_prob": 0.611239,
+          "ev": -0.12465,
+          "kelly": 0.0,
+          "stake_fraction": 0.0
+        }
+      ],
+      "value": []
+    },
+    "3": {
+      "safe": [],
+      "value": []
+    }
+  },
+  "warnings": [
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "3 關 safe：只有 2 條合格腿，湊不成 3 關。"
+  ]
+}

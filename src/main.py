@@ -7,6 +7,7 @@
     python -m src.main --mode predict --next-day   # 下一賽事日 → data/next_predictions.json
     python -m src.main --mode both --skip-injuries --dry-run
     python -m src.main --mode settle
+    python -m src.main --mode parlay --legs 2,3          # Pinnacle 賠率 + 串關建議
 """
 
 from __future__ import annotations
@@ -19,7 +20,7 @@ import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from . import config, fetch_injuries, fetch_stats, rating_engine
+from . import config, fetch_injuries, fetch_odds, fetch_stats, parlay, rating_engine
 
 LOGGER = logging.getLogger("nba.main")
 
@@ -31,9 +32,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--mode",
-        choices=("base", "predict", "both", "settle"),
+        choices=("base", "predict", "both", "settle", "parlay"),
         default="both",
-        help="base=只更新戰力分、predict=產生當日預測、both=兩者、settle=回填歷史賽果",
+        help=(
+            "base=只更新戰力分、predict=產生當日預測、both=兩者、settle=回填歷史賽果、"
+            "parlay=抓 Pinnacle 賠率並產生 2/3 關串關建議"
+        ),
     )
     parser.add_argument(
         "--date",
@@ -75,6 +79,44 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--dry-run",
         action="store_true",
         help="只計算並印出結果，不寫入 data/",
+    )
+    parser.add_argument(
+        "--legs",
+        default="2,3",
+        help="串關關數（逗號分隔，例如 2,3）；僅 --mode parlay 使用",
+    )
+    parser.add_argument(
+        "--blend-weight",
+        dest="blend_weight",
+        type=float,
+        default=None,
+        help=(
+            "串關機率混合權重（0~1，預設 "
+            f"{config.PARLAY_BLEND_WEIGHT}）：p = w×模型 + (1-w)×Pinnacle 去水機率"
+        ),
+    )
+    parser.add_argument(
+        "--max-edge",
+        dest="max_edge",
+        type=float,
+        default=None,
+        help=(
+            "單腿 edge 上限（小數，預設 "
+            f"{config.PARLAY_MAX_EDGE}）；超出視為模型盲點、不出串關"
+        ),
+    )
+    parser.add_argument(
+        "--parlay-mode",
+        dest="parlay_mode",
+        choices=("safe", "value", "both"),
+        default="both",
+        help="串關輸出模式：safe=市場穩健、value=模型價值、both=兩者（預設）",
+    )
+    parser.add_argument(
+        "--no-parlay-log",
+        dest="no_parlay_log",
+        action="store_true",
+        help="不寫入 data/parlay_log.csv（預設會記錄建議，供日後回測）",
     )
     parser.add_argument(
         "--log-level",
@@ -524,6 +566,135 @@ def run_settle(args: argparse.Namespace, season: str, target_date: date) -> int:
     return updated
 
 
+def _parse_legs(value: str) -> tuple[int, ...]:
+    """解析 ``--legs 2,3``。"""
+    parts = [part.strip() for part in str(value or "").split(",") if part.strip()]
+    sizes: set[int] = set()
+    for part in parts:
+        try:
+            size = int(part)
+        except ValueError as exc:
+            raise ValueError(f"--legs 格式錯誤：{value!r}（例：2,3）") from exc
+        if size < 2:
+            raise ValueError(f"--legs 不支援 {size} 關（至少 2 關）")
+        sizes.add(size)
+    if not sizes:
+        raise ValueError("--legs 至少需要一個關數（例如 2,3）")
+    return tuple(sorted(sizes))
+
+
+def _load_predictions_for_parlay(target_date: date) -> dict | None:
+    """找與 ``target_date`` 相符的預測檔（先看下一賽事日，再看當日）。"""
+    for path in (config.NEXT_PREDICTIONS_PATH, config.DAILY_PREDICTIONS_PATH):
+        payload = _load_existing_predictions(path)
+        if str(payload.get("game_date") or "") != target_date.isoformat():
+            continue
+        games = [game for game in payload.get("predictions") or [] if game.get("game_id")]
+        if games:
+            return payload
+    return None
+
+
+def _format_american(price) -> str:
+    try:
+        value = float(price)
+    except (TypeError, ValueError):
+        return "—"
+    return f"{value:+.0f}"
+
+
+def _log_parlay_summary(payload: dict) -> None:
+    """把每個關數／模式的頭號建議寫進 log。"""
+    for size, modes in (payload.get("suggestions") or {}).items():
+        for mode, rows in (modes or {}).items():
+            if not rows:
+                LOGGER.info("%s 關 %s：沒有符合條件的組合。", size, mode)
+                continue
+            top = rows[0]
+            picks = " + ".join(
+                f"{pick.get('team')}"
+                f"（{_format_american(pick.get('american'))}，"
+                f"edge {(float(pick.get('edge') or 0.0)) * 100:+.1f}pt）"
+                for pick in top.get("picks") or []
+            )
+            LOGGER.info(
+                "%s 關 %s 首選：%s | 賠率 %.2f | 估計命中 %.1f%% | EV %+.1f%% | "
+                "Kelly %.2f%%（建議注碼 %.2f%%）",
+                size,
+                mode,
+                picks,
+                float(top.get("decimal") or 0.0),
+                float(top.get("joint_prob") or 0.0) * 100.0,
+                float(top.get("ev") or 0.0) * 100.0,
+                float(top.get("kelly") or 0.0) * 100.0,
+                float(top.get("stake_fraction") or 0.0) * 100.0,
+            )
+    for message in payload.get("warnings") or []:
+        LOGGER.warning("串關提醒：%s", message)
+
+
+def run_parlay(args: argparse.Namespace, season: str, target_date: date) -> dict:
+    """抓 Pinnacle 賠率並產生 2/3 關串關建議。
+
+    賠率失敗一律降級成 warning，不影響其他模式；這裡只依賴既有預測檔，
+    不會重算戰力分（避免和 predict 模式的快照不一致）。
+    """
+    payload = _load_predictions_for_parlay(target_date)
+    if payload is None:
+        message = (
+            f"找不到 {target_date}（ET）的預測檔，請先執行 "
+            f"`python -m src.main --mode predict --date {target_date}`。"
+        )
+        LOGGER.warning(message)
+        return {"warnings": [message], "suggestions": {}}
+
+    try:
+        sizes = _parse_legs(args.legs)
+    except ValueError as exc:
+        raise RuntimeError(str(exc)) from exc
+
+    try:
+        snapshot = fetch_odds.fetch_odds_snapshot(payload, target_date)
+    except fetch_odds.OddsFetchError as exc:
+        LOGGER.error("Pinnacle 賠率取得失敗：%s", exc)
+        return {"warnings": [str(exc)], "suggestions": {}}
+    LOGGER.info(
+        "Pinnacle 賠率快照：%d/%d 場取得（%s）",
+        len(snapshot.get("games") or []),
+        len(payload.get("predictions") or []),
+        snapshot.get("fetched_at"),
+    )
+
+    mode_arg = str(getattr(args, "parlay_mode", "both") or "both")
+    modes = ("safe", "value") if mode_arg == "both" else (mode_arg,)
+    suggestions = parlay.build_suggestions(
+        payload,
+        snapshot,
+        legs=sizes,
+        modes=modes,
+        weight=getattr(args, "blend_weight", None),
+        max_edge=getattr(args, "max_edge", None),
+    )
+
+    if args.dry_run:
+        LOGGER.info(
+            "--dry-run：不寫入 %s、%s 與 %s",
+            config.ODDS_SNAPSHOT_PATH,
+            config.PARLAY_SUGGESTIONS_PATH,
+            config.PARLAY_LOG_PATH,
+        )
+    else:
+        fetch_odds.write_snapshot(snapshot)
+        parlay.write_suggestions(suggestions)
+        LOGGER.info("已寫入 %s 與 %s", config.ODDS_SNAPSHOT_PATH, config.PARLAY_SUGGESTIONS_PATH)
+        if not getattr(args, "no_parlay_log", False):
+            written = parlay.log_suggestions(config.PARLAY_LOG_PATH, suggestions)
+            LOGGER.info("已記錄 %d 筆串關建議到 %s", written, config.PARLAY_LOG_PATH)
+
+    _log_parlay_summary(suggestions)
+    return suggestions
+
+
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     setup_logging(args.log_level)
@@ -559,7 +730,13 @@ def main(argv: list[str] | None = None) -> int:
             run_settle(args, season, target_date)
         if args.mode in ("predict", "both"):
             run_predict(args, season, target_date)
-    except (fetch_stats.StatsFetchError, fetch_injuries.InjuryFetchError) as exc:
+        if args.mode == "parlay":
+            run_parlay(args, season, target_date)
+    except (
+        fetch_stats.StatsFetchError,
+        fetch_injuries.InjuryFetchError,
+        fetch_odds.OddsFetchError,
+    ) as exc:
         LOGGER.error("資料抓取失敗：%s", exc)
         return 1
     except RuntimeError as exc:
