@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-11-28",
-  "generated_at": "2026-11-28T20:40:33+00:00",
-  "odds_fetched_at": "2026-11-28T20:40:33+00:00",
+  "generated_at": "2026-11-28T22:39:49+00:00",
+  "odds_fetched_at": "2026-11-28T22:39:49+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,38 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401910046",
-      "pinnacle_id": 1640836496,
-      "side": "home",
-      "team": "WAS",
-      "opponent": "ORL",
-      "is_home": true,
-      "start_time_utc": "2026-11-28T22:10:00+00:00",
-      "decimal": 2.62,
-      "american": 162,
-      "fair_prob": 0.3703,
-      "model_prob": 0.5935,
-      "blend_prob": 0.4261,
-      "edge": 0.0558,
-      "same_direction": false
-    },
-    {
-      "game_id": "401910046",
-      "pinnacle_id": 1640836496,
-      "side": "away",
-      "team": "ORL",
-      "opponent": "WAS",
-      "is_home": false,
-      "start_time_utc": "2026-11-28T22:10:00+00:00",
-      "decimal": 1.5405,
-      "american": -185,
-      "fair_prob": 0.6297,
-      "model_prob": 0.4065,
-      "blend_prob": 0.5739,
-      "edge": -0.0558,
-      "same_direction": false
-    },
-    {
       "game_id": "401910047",
       "pinnacle_id": 1640836501,
       "side": "home",
@@ -59,12 +27,12 @@
       "opponent": "BKN",
       "is_home": true,
       "start_time_utc": "2026-11-28T23:10:00+00:00",
-      "decimal": 1.3788,
-      "american": -264,
-      "fair_prob": 0.7053,
-      "model_prob": 0.6658,
-      "blend_prob": 0.695425,
-      "edge": -0.009875,
+      "decimal": 1.3968,
+      "american": -252,
+      "fair_prob": 0.7,
+      "model_prob": 0.6709,
+      "blend_prob": 0.692725,
+      "edge": -0.007275,
       "same_direction": true
     },
     {
@@ -75,12 +43,12 @@
       "opponent": "CHA",
       "is_home": false,
       "start_time_utc": "2026-11-28T23:10:00+00:00",
-      "decimal": 3.3,
-      "american": 230,
-      "fair_prob": 0.2947,
-      "model_prob": 0.3342,
-      "blend_prob": 0.304575,
-      "edge": 0.009875,
+      "decimal": 3.26,
+      "american": 226,
+      "fair_prob": 0.3,
+      "model_prob": 0.3291,
+      "blend_prob": 0.307275,
+      "edge": 0.007275,
       "same_direction": true
     },
     {
@@ -93,10 +61,10 @@
       "start_time_utc": "2026-11-29T01:10:00+00:00",
       "decimal": 2.05,
       "american": 105,
-      "fair_prob": 0.4731,
+      "fair_prob": 0.474,
       "model_prob": 0.744,
-      "blend_prob": 0.540825,
-      "edge": 0.067725,
+      "blend_prob": 0.5415,
+      "edge": 0.0675,
       "same_direction": false
     },
     {
@@ -107,12 +75,12 @@
       "opponent": "CHI",
       "is_home": false,
       "start_time_utc": "2026-11-29T01:10:00+00:00",
-      "decimal": 1.8403,
-      "american": -119,
-      "fair_prob": 0.5269,
+      "decimal": 1.8475,
+      "american": -118,
+      "fair_prob": 0.526,
       "model_prob": 0.256,
-      "blend_prob": 0.459175,
-      "edge": -0.067725,
+      "blend_prob": 0.4585,
+      "edge": -0.0675,
       "same_direction": false
     },
     {
@@ -123,12 +91,12 @@
       "opponent": "OKC",
       "is_home": true,
       "start_time_utc": "2026-11-29T01:10:00+00:00",
-      "decimal": 5.49,
-      "american": 449,
-      "fair_prob": 0.1754,
+      "decimal": 5.64,
+      "american": 464,
+      "fair_prob": 0.1707,
       "model_prob": 0.1728,
-      "blend_prob": 0.17475,
-      "edge": -0.00065,
+      "blend_prob": 0.171225,
+      "edge": 0.000525,
       "same_direction": true
     },
     {
@@ -139,12 +107,12 @@
       "opponent": "MIL",
       "is_home": false,
       "start_time_utc": "2026-11-29T01:10:00+00:00",
-      "decimal": 1.1675,
-      "american": -597,
-      "fair_prob": 0.8246,
+      "decimal": 1.1608,
+      "american": -622,
+      "fair_prob": 0.8293,
       "model_prob": 0.8272,
-      "blend_prob": 0.82525,
-      "edge": 0.00065,
+      "blend_prob": 0.828775,
+      "edge": -0.000525,
       "same_direction": true
     },
     {
@@ -155,12 +123,12 @@
       "opponent": "PHI",
       "is_home": true,
       "start_time_utc": "2026-11-29T01:40:00+00:00",
-      "decimal": 1.1776,
-      "american": -563,
-      "fair_prob": 0.8229,
+      "decimal": 1.1838,
+      "american": -544,
+      "fair_prob": 0.8239,
       "model_prob": 0.8529,
-      "blend_prob": 0.8304,
-      "edge": 0.0075,
+      "blend_prob": 0.83115,
+      "edge": 0.00725,
       "same_direction": true
     },
     {
@@ -171,12 +139,12 @@
       "opponent": "HOU",
       "is_home": false,
       "start_time_utc": "2026-11-29T01:40:00+00:00",
-      "decimal": 5.47,
-      "american": 447,
-      "fair_prob": 0.1771,
+      "decimal": 5.54,
+      "american": 454,
+      "fair_prob": 0.1761,
       "model_prob": 0.1471,
-      "blend_prob": 0.1696,
-      "edge": -0.0075,
+      "blend_prob": 0.16885,
+      "edge": -0.00725,
       "same_direction": true
     }
   ],
@@ -188,12 +156,12 @@
         "opponent": "MIL",
         "side": "away",
         "is_home": false,
-        "american": -597,
-        "decimal": 1.1675,
-        "fair_prob": 0.8246,
+        "american": -622,
+        "decimal": 1.1608,
+        "fair_prob": 0.8293,
         "model_prob": 0.8272,
-        "blend_prob": 0.82525,
-        "edge": 0.00065
+        "blend_prob": 0.828775,
+        "edge": -0.000525
       },
       {
         "game_id": "401910050",
@@ -201,12 +169,12 @@
         "opponent": "PHI",
         "side": "home",
         "is_home": true,
-        "american": -563,
-        "decimal": 1.1776,
-        "fair_prob": 0.8229,
+        "american": -544,
+        "decimal": 1.1838,
+        "fair_prob": 0.8239,
         "model_prob": 0.8529,
-        "blend_prob": 0.8304,
-        "edge": 0.0075
+        "blend_prob": 0.83115,
+        "edge": 0.00725
       },
       {
         "game_id": "401910047",
@@ -214,12 +182,12 @@
         "opponent": "BKN",
         "side": "home",
         "is_home": true,
-        "american": -264,
-        "decimal": 1.3788,
-        "fair_prob": 0.7053,
-        "model_prob": 0.6658,
-        "blend_prob": 0.695425,
-        "edge": -0.009875
+        "american": -252,
+        "decimal": 1.3968,
+        "fair_prob": 0.7,
+        "model_prob": 0.6709,
+        "blend_prob": 0.692725,
+        "edge": -0.007275
       }
     ],
     "value": []
@@ -237,12 +205,12 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -597,
-              "decimal": 1.1675,
-              "fair_prob": 0.8246,
+              "american": -622,
+              "decimal": 1.1608,
+              "fair_prob": 0.8293,
               "model_prob": 0.8272,
-              "blend_prob": 0.82525,
-              "edge": 0.00065
+              "blend_prob": 0.828775,
+              "edge": -0.000525
             },
             {
               "game_id": "401910050",
@@ -250,17 +218,17 @@
               "opponent": "PHI",
               "side": "home",
               "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
+              "american": -544,
+              "decimal": 1.1838,
+              "fair_prob": 0.8239,
               "model_prob": 0.8529,
-              "blend_prob": 0.8304,
-              "edge": 0.0075
+              "blend_prob": 0.83115,
+              "edge": 0.00725
             }
           ],
-          "decimal": 1.3748,
-          "joint_prob": 0.685288,
-          "ev": -0.057834,
+          "decimal": 1.3742,
+          "joint_prob": 0.688836,
+          "ev": -0.053432,
           "kelly": 0.0,
           "stake_fraction": 0.0
         },
@@ -274,12 +242,12 @@
               "opponent": "PHI",
               "side": "home",
               "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
+              "american": -544,
+              "decimal": 1.1838,
+              "fair_prob": 0.8239,
               "model_prob": 0.8529,
-              "blend_prob": 0.8304,
-              "edge": 0.0075
+              "blend_prob": 0.83115,
+              "edge": 0.00725
             },
             {
               "game_id": "401910047",
@@ -287,17 +255,17 @@
               "opponent": "BKN",
               "side": "home",
               "is_home": true,
-              "american": -264,
-              "decimal": 1.3788,
-              "fair_prob": 0.7053,
-              "model_prob": 0.6658,
-              "blend_prob": 0.695425,
-              "edge": -0.009875
+              "american": -252,
+              "decimal": 1.3968,
+              "fair_prob": 0.7,
+              "model_prob": 0.6709,
+              "blend_prob": 0.692725,
+              "edge": -0.007275
             }
           ],
-          "decimal": 1.6237,
-          "joint_prob": 0.577481,
-          "ev": -0.062359,
+          "decimal": 1.6535,
+          "joint_prob": 0.575758,
+          "ev": -0.047965,
           "kelly": 0.0,
           "stake_fraction": 0.0
         },
@@ -311,12 +279,12 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -597,
-              "decimal": 1.1675,
-              "fair_prob": 0.8246,
+              "american": -622,
+              "decimal": 1.1608,
+              "fair_prob": 0.8293,
               "model_prob": 0.8272,
-              "blend_prob": 0.82525,
-              "edge": 0.00065
+              "blend_prob": 0.828775,
+              "edge": -0.000525
             },
             {
               "game_id": "401910047",
@@ -324,17 +292,17 @@
               "opponent": "BKN",
               "side": "home",
               "is_home": true,
-              "american": -264,
-              "decimal": 1.3788,
-              "fair_prob": 0.7053,
-              "model_prob": 0.6658,
-              "blend_prob": 0.695425,
-              "edge": -0.009875
+              "american": -252,
+              "decimal": 1.3968,
+              "fair_prob": 0.7,
+              "model_prob": 0.6709,
+              "blend_prob": 0.692725,
+              "edge": -0.007275
             }
           ],
-          "decimal": 1.6097,
-          "joint_prob": 0.573899,
-          "ev": -0.076166,
+          "decimal": 1.6214,
+          "joint_prob": 0.574113,
+          "ev": -0.06913,
           "kelly": 0.0,
           "stake_fraction": 0.0
         }
@@ -353,12 +321,12 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -597,
-              "decimal": 1.1675,
-              "fair_prob": 0.8246,
+              "american": -622,
+              "decimal": 1.1608,
+              "fair_prob": 0.8293,
               "model_prob": 0.8272,
-              "blend_prob": 0.82525,
-              "edge": 0.00065
+              "blend_prob": 0.828775,
+              "edge": -0.000525
             },
             {
               "game_id": "401910050",
@@ -366,12 +334,12 @@
               "opponent": "PHI",
               "side": "home",
               "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
+              "american": -544,
+              "decimal": 1.1838,
+              "fair_prob": 0.8239,
               "model_prob": 0.8529,
-              "blend_prob": 0.8304,
-              "edge": 0.0075
+              "blend_prob": 0.83115,
+              "edge": 0.00725
             },
             {
               "game_id": "401910047",
@@ -379,17 +347,17 @@
               "opponent": "BKN",
               "side": "home",
               "is_home": true,
-              "american": -264,
-              "decimal": 1.3788,
-              "fair_prob": 0.7053,
-              "model_prob": 0.6658,
-              "blend_prob": 0.695425,
-              "edge": -0.009875
+              "american": -252,
+              "decimal": 1.3968,
+              "fair_prob": 0.7,
+              "model_prob": 0.6709,
+              "blend_prob": 0.692725,
+              "edge": -0.007275
             }
           ],
-          "decimal": 1.8956,
-          "joint_prob": 0.476566,
-          "ev": -0.096602,
+          "decimal": 1.9194,
+          "joint_prob": 0.477174,
+          "ev": -0.084102,
           "kelly": 0.0,
           "stake_fraction": 0.0
         }
@@ -398,6 +366,7 @@
     }
   },
   "warnings": [
+    "Pinnacle 找不到對應賽事：ORL @ WAS",
     "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。"
   ]
 }
