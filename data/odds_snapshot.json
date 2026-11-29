@@ -2,12 +2,200 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-11-28",
-  "fetched_at": "2026-11-29T03:08:47+00:00",
+  "game_date": "2026-11-29",
+  "fetched_at": "2026-11-29T21:03:26+00:00",
   "warnings": [
-    "Pinnacle 在 2026-11-28（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：ORL @ WAS、BKN @ CHA、IND @ CHI、OKC @ MIL、PHI @ HOU",
-    "本次沒有任何比賽取得 Pinnacle 賠率。"
+    "Pinnacle 找不到對應賽事：MIA @ CLE"
   ],
-  "games": []
+  "games": [
+    {
+      "game_id": "401910051",
+      "pinnacle_id": 1640923589,
+      "home_team": "MEM",
+      "away_team": "LAL",
+      "start_time_utc": "2026-11-29T21:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0212,
+        "home": {
+          "american": 175,
+          "decimal": 2.75,
+          "fair_prob": 0.3561
+        },
+        "away": {
+          "american": -192,
+          "decimal": 1.5208,
+          "fair_prob": 0.6439
+        }
+      }
+    },
+    {
+      "game_id": "401910052",
+      "pinnacle_id": 1640923591,
+      "home_team": "SAS",
+      "away_team": "BOS",
+      "start_time_utc": "2026-11-29T21:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0209,
+        "home": {
+          "american": -166,
+          "decimal": 1.6024,
+          "fair_prob": 0.6113
+        },
+        "away": {
+          "american": 152,
+          "decimal": 2.52,
+          "fair_prob": 0.3887
+        }
+      }
+    },
+    {
+      "game_id": "401910053",
+      "pinnacle_id": 1640935525,
+      "home_team": "UTA",
+      "away_team": "PHX",
+      "start_time_utc": "2026-11-29T22:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0207,
+        "home": {
+          "american": 162,
+          "decimal": 2.62,
+          "fair_prob": 0.374
+        },
+        "away": {
+          "american": -177,
+          "decimal": 1.565,
+          "fair_prob": 0.626
+        }
+      }
+    },
+    {
+      "game_id": "401910055",
+      "pinnacle_id": 1640928529,
+      "home_team": "DET",
+      "away_team": "ORL",
+      "start_time_utc": "2026-11-29T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0314,
+        "home": {
+          "american": -176,
+          "decimal": 1.5682,
+          "fair_prob": 0.6183
+        },
+        "away": {
+          "american": 154,
+          "decimal": 2.54,
+          "fair_prob": 0.3817
+        }
+      }
+    },
+    {
+      "game_id": "401910056",
+      "pinnacle_id": 1640935645,
+      "home_team": "NYK",
+      "away_team": "ATL",
+      "start_time_utc": "2026-11-29T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.032,
+        "home": {
+          "american": -210,
+          "decimal": 1.4762,
+          "fair_prob": 0.6564
+        },
+        "away": {
+          "american": 182,
+          "decimal": 2.82,
+          "fair_prob": 0.3436
+        }
+      }
+    },
+    {
+      "game_id": "401910057",
+      "pinnacle_id": 1640935649,
+      "home_team": "TOR",
+      "away_team": "DEN",
+      "start_time_utc": "2026-11-29T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0307,
+        "home": {
+          "american": 127,
+          "decimal": 2.27,
+          "fair_prob": 0.4274
+        },
+        "away": {
+          "american": -144,
+          "decimal": 1.6944,
+          "fair_prob": 0.5726
+        }
+      }
+    },
+    {
+      "game_id": "401910058",
+      "pinnacle_id": 1640935528,
+      "home_team": "POR",
+      "away_team": "NOP",
+      "start_time_utc": "2026-11-29T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0376,
+        "home": {
+          "american": -446,
+          "decimal": 1.2242,
+          "fair_prob": 0.7872
+        },
+        "away": {
+          "american": 353,
+          "decimal": 4.53,
+          "fair_prob": 0.2128
+        }
+      }
+    },
+    {
+      "game_id": "401910059",
+      "pinnacle_id": 1640973677,
+      "home_team": "GSW",
+      "away_team": "LAC",
+      "start_time_utc": "2026-11-30T01:40:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0243,
+        "home": {
+          "american": -147,
+          "decimal": 1.6803,
+          "fair_prob": 0.581
+        },
+        "away": {
+          "american": 133,
+          "decimal": 2.33,
+          "fair_prob": 0.419
+        }
+      }
+    },
+    {
+      "game_id": "401910060",
+      "pinnacle_id": 1640973702,
+      "home_team": "SAC",
+      "away_team": "MIN",
+      "start_time_utc": "2026-11-30T02:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0365,
+        "home": {
+          "american": 299,
+          "decimal": 3.99,
+          "fair_prob": 0.2418
+        },
+        "away": {
+          "american": -367,
+          "decimal": 1.2725,
+          "fair_prob": 0.7582
+        }
+      }
+    }
+  ]
 }
