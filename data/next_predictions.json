@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-11-30",
-  "generated_at": "2026-11-29T22:57:27+00:00",
-  "generated_at_taipei": "2026-11-30T06:57:27+08:00",
+  "generated_at": "2026-11-30T03:37:21+00:00",
+  "generated_at_taipei": "2026-11-30T11:37:21+08:00",
   "ratings_generated_at": "2026-11-29T16:00:42+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-11-29T17:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_45PM.pdf",
+    "report_timestamp_et": "2026-11-29T22:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（484 人）。"
     ]
@@ -176,7 +176,7 @@
           "player": "Okpara, Felix",
           "status": "out",
           "status_raw": "Out",
-          "reason": "League Suspension",
+          "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
           "severity": 1.0,
@@ -192,9 +192,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1503
+      "lead_time_minutes": 1223
     },
     {
       "game_id": "401910062",
@@ -215,10 +215,10 @@
       "away_injury_deduction": 0.0,
       "home_effective_rating": 55.29,
       "away_effective_rating": 51.42,
-      "home_rest_days": 2,
-      "away_rest_days": 2,
-      "home_b2b": false,
-      "away_b2b": false,
+      "home_rest_days": 0,
+      "away_rest_days": 0,
+      "home_b2b": true,
+      "away_b2b": true,
       "predicted_margin": 6.47,
       "predicted_home_score": 115.6,
       "predicted_away_score": 109.1,
@@ -232,13 +232,13 @@
       "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
-        "home_rest_adjustment": 2.85,
-        "away_rest_adjustment": 0.25,
+        "home_rest_adjustment": 1.4,
+        "away_rest_adjustment": -1.2,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1503
+      "lead_time_minutes": 1223
     },
     {
       "game_id": "401910063",
@@ -399,9 +399,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1533
+      "lead_time_minutes": 1253
     },
     {
       "game_id": "401910064",
@@ -423,18 +423,18 @@
       "home_effective_rating": 59.85,
       "away_effective_rating": 55.1,
       "home_rest_days": 1,
-      "away_rest_days": 2,
+      "away_rest_days": 0,
       "home_b2b": false,
-      "away_b2b": false,
-      "predicted_margin": 7.1,
-      "predicted_home_score": 119.2,
-      "predicted_away_score": 112.1,
+      "away_b2b": true,
+      "predicted_margin": 8.55,
+      "predicted_home_score": 119.9,
+      "predicted_away_score": 111.4,
       "predicted_total": 231.3,
-      "home_win_prob": 0.723,
-      "away_win_prob": 0.277,
+      "home_win_prob": 0.7619,
+      "away_win_prob": 0.2381,
       "predicted_winner": "HOU",
       "predicted_winner_name": "Houston Rockets",
-      "confidence": "medium",
+      "confidence": "high",
       "home_injuries": [
         {
           "player": "Copeland, Quadir",
@@ -480,12 +480,12 @@
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
-        "away_rest_adjustment": 0.25,
+        "away_rest_adjustment": -1.2,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1533
+      "lead_time_minutes": 1253
     },
     {
       "game_id": "401910065",
@@ -507,18 +507,18 @@
       "home_effective_rating": 50.1,
       "away_effective_rating": 57.8,
       "home_rest_days": 2,
-      "away_rest_days": 2,
+      "away_rest_days": 0,
       "home_b2b": false,
-      "away_b2b": false,
-      "predicted_margin": -5.1,
-      "predicted_home_score": 102.9,
-      "predicted_away_score": 108.0,
+      "away_b2b": true,
+      "predicted_margin": -3.65,
+      "predicted_home_score": 103.6,
+      "predicted_away_score": 107.3,
       "predicted_total": 210.9,
-      "home_win_prob": 0.3354,
-      "away_win_prob": 0.6646,
+      "home_win_prob": 0.3805,
+      "away_win_prob": 0.6195,
       "predicted_winner": "BOS",
       "predicted_winner_name": "Boston Celtics",
-      "confidence": "medium",
+      "confidence": "low",
       "home_injuries": [
         {
           "player": "Martin, Caleb",
@@ -603,12 +603,12 @@
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.85,
-        "away_rest_adjustment": 0.25,
+        "away_rest_adjustment": -1.2,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1563
+      "lead_time_minutes": 1283
     },
     {
       "game_id": "401910066",
@@ -630,15 +630,15 @@
       "home_effective_rating": 41.56,
       "away_effective_rating": 60.44,
       "home_rest_days": 1,
-      "away_rest_days": 2,
+      "away_rest_days": 0,
       "home_b2b": false,
-      "away_b2b": false,
-      "predicted_margin": -16.53,
-      "predicted_home_score": 103.9,
-      "predicted_away_score": 120.4,
+      "away_b2b": true,
+      "predicted_margin": -15.08,
+      "predicted_home_score": 104.6,
+      "predicted_away_score": 119.7,
       "predicted_total": 224.4,
-      "home_win_prob": 0.0842,
-      "away_win_prob": 0.9158,
+      "home_win_prob": 0.1044,
+      "away_win_prob": 0.8956,
       "predicted_winner": "SAS",
       "predicted_winner_name": "San Antonio Spurs",
       "confidence": "high",
@@ -661,12 +661,12 @@
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
-        "away_rest_adjustment": 0.25,
+        "away_rest_adjustment": -1.2,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1563
+      "lead_time_minutes": 1283
     },
     {
       "game_id": "401910067",
@@ -688,15 +688,15 @@
       "home_effective_rating": 37.47,
       "away_effective_rating": 39.77,
       "home_rest_days": 4,
-      "away_rest_days": 2,
+      "away_rest_days": 0,
       "home_b2b": false,
-      "away_b2b": false,
-      "predicted_margin": 0.8,
-      "predicted_home_score": 118.5,
-      "predicted_away_score": 117.7,
+      "away_b2b": true,
+      "predicted_margin": 2.25,
+      "predicted_home_score": 119.3,
+      "predicted_away_score": 117.0,
       "predicted_total": 236.3,
-      "home_win_prob": 0.5266,
-      "away_win_prob": 0.4734,
+      "home_win_prob": 0.5744,
+      "away_win_prob": 0.4256,
       "predicted_winner": "SAC",
       "predicted_winner_name": "Sacramento Kings",
       "confidence": "low",
@@ -705,12 +705,12 @@
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 3.35,
-        "away_rest_adjustment": 0.25,
+        "away_rest_adjustment": -1.2,
         "pace": 112.9
       },
-      "generated_at": "2026-11-29T22:57:27+00:00",
+      "generated_at": "2026-11-30T03:37:21+00:00",
       "post_game": false,
-      "lead_time_minutes": 1683
+      "lead_time_minutes": 1403
     }
   ]
 }
