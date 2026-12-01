@@ -2,11 +2,11 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-11-29",
-  "fetched_at": "2026-11-30T03:37:36+00:00",
+  "game_date": "2026-11-30",
+  "fetched_at": "2026-12-01T03:24:32+00:00",
   "warnings": [
-    "Pinnacle 在 2026-11-29（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：MIA @ CLE、LAL @ MEM、BOS @ SAS、PHX @ UTA、ORL @ DET、ATL @ NYK、DEN @ TOR、NOP @ POR、LAC @ GSW、MIN @ SAC",
+    "Pinnacle 在 2026-11-30（ET）查無可用的 NBA 賽程。",
+    "Pinnacle 找不到對應賽事：WAS @ CHA、DEN @ DET、OKC @ BKN、LAL @ HOU、BOS @ DAL、SAS @ MIL、NOP @ SAC",
     "本次沒有任何比賽取得 Pinnacle 賠率。"
   ],
   "games": []
