@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-04",
-  "generated_at": "2026-12-03T18:34:33+00:00",
-  "generated_at_taipei": "2026-12-04T02:34:33+08:00",
+  "generated_at": "2026-12-03T21:40:48+00:00",
+  "generated_at_taipei": "2026-12-04T05:40:48+08:00",
   "ratings_generated_at": "2026-12-03T08:43:12+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-03T13:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_30PM.pdf",
+    "report_timestamp_et": "2026-12-03T16:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（488 人）。"
     ]
@@ -60,9 +60,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.61
       },
-      "generated_at": "2026-12-03T18:34:33+00:00",
+      "generated_at": "2026-12-03T21:40:48+00:00",
       "post_game": false,
-      "lead_time_minutes": 1765
+      "lead_time_minutes": 1579
     },
     {
       "game_id": "401909451",
@@ -104,9 +104,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.61
       },
-      "generated_at": "2026-12-03T18:34:33+00:00",
+      "generated_at": "2026-12-03T21:40:48+00:00",
       "post_game": false,
-      "lead_time_minutes": 1915
+      "lead_time_minutes": 1729
     }
   ]
 }
