@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-04",
-  "generated_at": "2026-12-04T21:18:18+00:00",
-  "generated_at_taipei": "2026-12-05T05:18:18+08:00",
+  "generated_at": "2026-12-04T23:36:54+00:00",
+  "generated_at_taipei": "2026-12-05T07:36:54+08:00",
   "ratings_generated_at": "2026-12-04T15:40:47+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-04T16:15-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_15PM.pdf",
+    "report_timestamp_et": "2026-12-04T18:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。"
     ]
@@ -35,20 +35,20 @@
       "away_team_name": "Philadelphia 76ers",
       "home_rating": 53.01,
       "away_rating": 52.25,
-      "home_injury_deduction": 2.03,
+      "home_injury_deduction": 2.37,
       "away_injury_deduction": 2.33,
-      "home_effective_rating": 50.98,
+      "home_effective_rating": 50.64,
       "away_effective_rating": 49.92,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 3.66,
-      "predicted_home_score": 114.3,
-      "predicted_away_score": 110.7,
-      "predicted_total": 225.0,
-      "home_win_prob": 0.6198,
-      "away_win_prob": 0.3802,
+      "predicted_margin": 3.32,
+      "predicted_home_score": 114.1,
+      "predicted_away_score": 110.8,
+      "predicted_total": 224.8,
+      "home_win_prob": 0.609,
+      "away_win_prob": 0.391,
       "predicted_winner": "ATL",
       "predicted_winner_name": "Atlanta Hawks",
       "confidence": "low",
@@ -65,6 +65,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.99
+        },
+        {
+          "player": "Castro, Rafael",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
         },
         {
           "player": "Gueye, Mouhamed",
@@ -93,30 +106,17 @@
           "deduction": 0.31
         },
         {
-          "player": "Castro, Rafael",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.03,
-          "matched": false,
-          "match_score": 0.0,
-          "deduction": 0.14
-        },
-        {
           "player": "Wilson, Jalen",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.03,
           "matched": false,
           "match_score": 0.0,
-          "deduction": 0.14
+          "deduction": 0.31
         },
         {
           "player": "Newell, Asa",
@@ -179,9 +179,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-04T21:18:18+00:00",
+      "generated_at": "2026-12-04T23:36:54+00:00",
       "post_game": false,
-      "lead_time_minutes": 162
+      "lead_time_minutes": 23
     },
     {
       "game_id": "401909451",
@@ -329,9 +329,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-04T21:18:18+00:00",
+      "generated_at": "2026-12-04T23:36:54+00:00",
       "post_game": false,
-      "lead_time_minutes": 312
+      "lead_time_minutes": 173
     }
   ]
 }

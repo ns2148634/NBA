@@ -3,7 +3,7 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-04",
-  "fetched_at": "2026-12-04T21:18:19+00:00",
+  "fetched_at": "2026-12-04T23:36:54+00:00",
   "warnings": [],
   "games": [
     {
@@ -14,16 +14,16 @@
       "start_time_utc": "2026-12-05T00:00:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0196,
+        "vig": 0.0189,
         "home": {
-          "american": -103,
-          "decimal": 1.9709,
-          "fair_prob": 0.4976
+          "american": 102,
+          "decimal": 2.02,
+          "fair_prob": 0.4859
         },
         "away": {
-          "american": -105,
-          "decimal": 1.9524,
-          "fair_prob": 0.5024
+          "american": -110,
+          "decimal": 1.9091,
+          "fair_prob": 0.5141
         }
       }
     },
@@ -35,16 +35,16 @@
       "start_time_utc": "2026-12-05T02:30:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0235,
+        "vig": 0.0239,
         "home": {
-          "american": 274,
-          "decimal": 3.74,
-          "fair_prob": 0.2612
+          "american": 275,
+          "decimal": 3.75,
+          "fair_prob": 0.2604
         },
         "away": {
-          "american": -310,
-          "decimal": 1.3226,
-          "fair_prob": 0.7388
+          "american": -312,
+          "decimal": 1.3205,
+          "fair_prob": 0.7396
         }
       }
     }

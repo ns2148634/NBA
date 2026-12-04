@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-05",
-  "generated_at": "2026-12-04T21:18:04+00:00",
-  "generated_at_taipei": "2026-12-05T05:18:04+08:00",
+  "generated_at": "2026-12-04T23:36:40+00:00",
+  "generated_at_taipei": "2026-12-05T07:36:40+08:00",
   "ratings_generated_at": "2026-12-04T15:40:47+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-04T16:15-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_04_15PM.pdf",
+    "report_timestamp_et": "2026-12-04T18:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_06_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。"
     ]
@@ -35,24 +35,103 @@
       "away_team_name": "Boston Celtics",
       "home_rating": 55.25,
       "away_rating": 56.06,
-      "home_injury_deduction": 0.0,
+      "home_injury_deduction": 3.23,
       "away_injury_deduction": 0.0,
-      "home_effective_rating": 55.25,
+      "home_effective_rating": 52.02,
       "away_effective_rating": 56.06,
       "home_rest_days": 2,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 1.79,
-      "predicted_home_score": 103.8,
-      "predicted_away_score": 102.0,
-      "predicted_total": 205.9,
-      "home_win_prob": 0.5593,
-      "away_win_prob": 0.4407,
-      "predicted_winner": "DET",
-      "predicted_winner_name": "Detroit Pistons",
+      "predicted_margin": -1.44,
+      "predicted_home_score": 101.4,
+      "predicted_away_score": 102.8,
+      "predicted_total": 204.2,
+      "home_win_prob": 0.4522,
+      "away_win_prob": 0.5478,
+      "predicted_winner": "BOS",
+      "predicted_winner_name": "Boston Celtics",
       "confidence": "low",
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "player": "Cunningham, Cade",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Knee Tendinopathy",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.2049,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 2.13
+        },
+        {
+          "player": "Duren, Jalen",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0696,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.72
+        },
+        {
+          "player": "Onyenso, Ugonna",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
+          "player": "Prince, Taurean",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Knee Arthroscopy",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0045,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.05
+        },
+        {
+          "player": "Okorie, Ebuka",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Left Oblique Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0019,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.01
+        },
+        {
+          "player": "Jones, Isaac",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0007,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.0
+        }
+      ],
       "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
@@ -60,9 +139,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-04T21:18:04+00:00",
+      "generated_at": "2026-12-04T23:36:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1632
+      "lead_time_minutes": 1493
     },
     {
       "game_id": "401909453",
@@ -104,9 +183,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-04T21:18:04+00:00",
+      "generated_at": "2026-12-04T23:36:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1782
+      "lead_time_minutes": 1643
     }
   ]
 }
