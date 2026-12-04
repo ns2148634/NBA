@@ -2,70 +2,49 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-03",
-  "fetched_at": "2026-12-03T21:41:03+00:00",
+  "game_date": "2026-12-04",
+  "fetched_at": "2026-12-04T09:51:26+00:00",
   "warnings": [],
   "games": [
     {
-      "game_id": "401910086",
-      "pinnacle_id": 1641196358,
-      "home_team": "MIA",
-      "away_team": "WAS",
-      "start_time_utc": "2026-12-04T00:40:00+00:00",
+      "game_id": "401909450",
+      "pinnacle_id": 1641300507,
+      "home_team": "ATL",
+      "away_team": "PHI",
+      "start_time_utc": "2026-12-05T00:00:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0313,
+        "vig": 0.0291,
         "home": {
-          "american": -425,
-          "decimal": 1.2353,
-          "fair_prob": 0.785
+          "american": 105,
+          "decimal": 2.05,
+          "fair_prob": 0.474
         },
         "away": {
-          "american": 351,
-          "decimal": 4.51,
-          "fair_prob": 0.215
+          "american": -118,
+          "decimal": 1.8475,
+          "fair_prob": 0.526
         }
       }
     },
     {
-      "game_id": "401910087",
-      "pinnacle_id": 1641196356,
-      "home_team": "CHI",
-      "away_team": "CLE",
-      "start_time_utc": "2026-12-04T01:00:00+00:00",
+      "game_id": "401909451",
+      "pinnacle_id": 1641298549,
+      "home_team": "DAL",
+      "away_team": "SAS",
+      "start_time_utc": "2026-12-05T02:30:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0306,
+        "vig": 0.0357,
         "home": {
-          "american": 146,
-          "decimal": 2.46,
-          "fair_prob": 0.3944
+          "american": 269,
+          "decimal": 3.69,
+          "fair_prob": 0.2617
         },
         "away": {
-          "american": -166,
-          "decimal": 1.6024,
-          "fair_prob": 0.6056
-        }
-      }
-    },
-    {
-      "game_id": "401910089",
-      "pinnacle_id": 1641196359,
-      "home_team": "POR",
-      "away_team": "UTA",
-      "start_time_utc": "2026-12-04T03:00:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0314,
-        "home": {
-          "american": -424,
-          "decimal": 1.2358,
-          "fair_prob": 0.7845
-        },
-        "away": {
-          "american": 350,
-          "decimal": 4.5,
-          "fair_prob": 0.2155
+          "american": -325,
+          "decimal": 1.3077,
+          "fair_prob": 0.7383
         }
       }
     }
