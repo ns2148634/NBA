@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-04",
-  "generated_at": "2026-12-04T09:51:26+00:00",
-  "odds_fetched_at": "2026-12-04T09:51:26+00:00",
+  "generated_at": "2026-12-04T11:09:31+00:00",
+  "odds_fetched_at": "2026-12-04T11:09:31+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -59,12 +59,12 @@
       "opponent": "SAS",
       "is_home": true,
       "start_time_utc": "2026-12-05T02:30:00+00:00",
-      "decimal": 3.69,
-      "american": 269,
-      "fair_prob": 0.2617,
+      "decimal": 3.67,
+      "american": 267,
+      "fair_prob": 0.263,
       "model_prob": 0.2026,
-      "blend_prob": 0.246925,
-      "edge": -0.014775,
+      "blend_prob": 0.2479,
+      "edge": -0.0151,
       "same_direction": true
     },
     {
@@ -75,12 +75,12 @@
       "opponent": "DAL",
       "is_home": false,
       "start_time_utc": "2026-12-05T02:30:00+00:00",
-      "decimal": 1.3077,
-      "american": -325,
-      "fair_prob": 0.7383,
+      "decimal": 1.3096,
+      "american": -323,
+      "fair_prob": 0.737,
       "model_prob": 0.7974,
-      "blend_prob": 0.753075,
-      "edge": 0.014775,
+      "blend_prob": 0.7521,
+      "edge": 0.0151,
       "same_direction": true
     }
   ],
@@ -92,12 +92,12 @@
         "opponent": "DAL",
         "side": "away",
         "is_home": false,
-        "american": -325,
-        "decimal": 1.3077,
-        "fair_prob": 0.7383,
+        "american": -323,
+        "decimal": 1.3096,
+        "fair_prob": 0.737,
         "model_prob": 0.7974,
-        "blend_prob": 0.753075,
-        "edge": 0.014775
+        "blend_prob": 0.7521,
+        "edge": 0.0151
       }
     ],
     "value": []
