@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "pinnacle",
-  "game_date": "2026-12-04",
-  "generated_at": "2026-12-05T03:43:42+00:00",
-  "odds_fetched_at": "2026-12-05T03:43:42+00:00",
+  "game_date": "2026-12-05",
+  "generated_at": "2026-12-05T21:02:43+00:00",
+  "odds_fetched_at": "2026-12-05T21:02:43+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -18,10 +18,71 @@
     "top_n": 3,
     "kelly_fraction": 0.25
   },
-  "legs": [],
+  "legs": [
+    {
+      "game_id": "401909452",
+      "pinnacle_id": 1641300506,
+      "side": "home",
+      "team": "DET",
+      "opponent": "BOS",
+      "is_home": true,
+      "start_time_utc": "2026-12-06T00:40:00+00:00",
+      "decimal": 2.83,
+      "american": 183,
+      "fair_prob": 0.346,
+      "model_prob": 0.4526,
+      "blend_prob": 0.37265,
+      "edge": 0.02665,
+      "same_direction": true
+    },
+    {
+      "game_id": "401909452",
+      "pinnacle_id": 1641300506,
+      "side": "away",
+      "team": "BOS",
+      "opponent": "DET",
+      "is_home": false,
+      "start_time_utc": "2026-12-06T00:40:00+00:00",
+      "decimal": 1.4975,
+      "american": -201,
+      "fair_prob": 0.654,
+      "model_prob": 0.5474,
+      "blend_prob": 0.62735,
+      "edge": -0.02665,
+      "same_direction": true
+    }
+  ],
   "candidates": {
-    "safe": [],
-    "value": []
+    "safe": [
+      {
+        "game_id": "401909452",
+        "team": "BOS",
+        "opponent": "DET",
+        "side": "away",
+        "is_home": false,
+        "american": -201,
+        "decimal": 1.4975,
+        "fair_prob": 0.654,
+        "model_prob": 0.5474,
+        "blend_prob": 0.62735,
+        "edge": -0.02665
+      }
+    ],
+    "value": [
+      {
+        "game_id": "401909452",
+        "team": "DET",
+        "opponent": "BOS",
+        "side": "home",
+        "is_home": true,
+        "american": 183,
+        "decimal": 2.83,
+        "fair_prob": 0.346,
+        "model_prob": 0.4526,
+        "blend_prob": 0.37265,
+        "edge": 0.02665
+      }
+    ]
   },
   "suggestions": {
     "2": {
@@ -34,11 +95,10 @@
     }
   },
   "warnings": [
-    "Pinnacle 在 2026-12-04（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：PHI @ ATL、SAS @ DAL",
-    "本次沒有任何比賽取得 Pinnacle 賠率。",
-    "沒有任何比賽同時具備預測與 Pinnacle 賠率，無法計算串關。",
-    "safe 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
-    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。"
+    "MEM @ POR 賠率解析失敗：找不到開放的 moneyline 主市場",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "2 關 value：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。",
+    "3 關 value：只有 1 條合格腿，湊不成 3 關。"
   ]
 }

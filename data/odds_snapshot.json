@@ -2,12 +2,32 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-04",
-  "fetched_at": "2026-12-05T03:43:42+00:00",
+  "game_date": "2026-12-05",
+  "fetched_at": "2026-12-05T21:02:43+00:00",
   "warnings": [
-    "Pinnacle 在 2026-12-04（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：PHI @ ATL、SAS @ DAL",
-    "本次沒有任何比賽取得 Pinnacle 賠率。"
+    "MEM @ POR 賠率解析失敗：找不到開放的 moneyline 主市場"
   ],
-  "games": []
+  "games": [
+    {
+      "game_id": "401909452",
+      "pinnacle_id": 1641300506,
+      "home_team": "DET",
+      "away_team": "BOS",
+      "start_time_utc": "2026-12-06T00:40:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0211,
+        "home": {
+          "american": 183,
+          "decimal": 2.83,
+          "fair_prob": 0.346
+        },
+        "away": {
+          "american": -201,
+          "decimal": 1.4975,
+          "fair_prob": 0.654
+        }
+      }
+    }
+  ]
 }
