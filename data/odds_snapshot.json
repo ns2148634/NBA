@@ -3,10 +3,8 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-05",
-  "fetched_at": "2026-12-05T21:02:43+00:00",
-  "warnings": [
-    "MEM @ POR 賠率解析失敗：找不到開放的 moneyline 主市場"
-  ],
+  "fetched_at": "2026-12-05T22:53:47+00:00",
+  "warnings": [],
   "games": [
     {
       "game_id": "401909452",
@@ -16,16 +14,37 @@
       "start_time_utc": "2026-12-06T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0211,
+        "vig": 0.0204,
         "home": {
-          "american": 183,
-          "decimal": 2.83,
-          "fair_prob": 0.346
+          "american": 180,
+          "decimal": 2.8,
+          "fair_prob": 0.35
         },
         "away": {
-          "american": -201,
-          "decimal": 1.4975,
-          "fair_prob": 0.654
+          "american": -197,
+          "decimal": 1.5076,
+          "fair_prob": 0.65
+        }
+      }
+    },
+    {
+      "game_id": "401909453",
+      "pinnacle_id": 1641291013,
+      "home_team": "POR",
+      "away_team": "MEM",
+      "start_time_utc": "2026-12-06T03:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0204,
+        "home": {
+          "american": -159,
+          "decimal": 1.6289,
+          "fair_prob": 0.6016
+        },
+        "away": {
+          "american": 146,
+          "decimal": 2.46,
+          "fair_prob": 0.3984
         }
       }
     }
