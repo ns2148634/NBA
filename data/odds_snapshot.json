@@ -3,50 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-04",
-  "fetched_at": "2026-12-04T23:36:54+00:00",
-  "warnings": [],
-  "games": [
-    {
-      "game_id": "401909450",
-      "pinnacle_id": 1641300507,
-      "home_team": "ATL",
-      "away_team": "PHI",
-      "start_time_utc": "2026-12-05T00:00:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0189,
-        "home": {
-          "american": 102,
-          "decimal": 2.02,
-          "fair_prob": 0.4859
-        },
-        "away": {
-          "american": -110,
-          "decimal": 1.9091,
-          "fair_prob": 0.5141
-        }
-      }
-    },
-    {
-      "game_id": "401909451",
-      "pinnacle_id": 1641298549,
-      "home_team": "DAL",
-      "away_team": "SAS",
-      "start_time_utc": "2026-12-05T02:30:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0239,
-        "home": {
-          "american": 275,
-          "decimal": 3.75,
-          "fair_prob": 0.2604
-        },
-        "away": {
-          "american": -312,
-          "decimal": 1.3205,
-          "fair_prob": 0.7396
-        }
-      }
-    }
-  ]
+  "fetched_at": "2026-12-05T03:43:42+00:00",
+  "warnings": [
+    "Pinnacle 在 2026-12-04（ET）查無可用的 NBA 賽程。",
+    "Pinnacle 找不到對應賽事：PHI @ ATL、SAS @ DAL",
+    "本次沒有任何比賽取得 Pinnacle 賠率。"
+  ],
+  "games": []
 }
