@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-05",
-  "generated_at": "2026-12-05T22:53:47+00:00",
-  "odds_fetched_at": "2026-12-05T22:53:47+00:00",
+  "generated_at": "2026-12-06T03:23:06+00:00",
+  "odds_fetched_at": "2026-12-06T03:23:06+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,38 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401909452",
-      "pinnacle_id": 1641300506,
-      "side": "home",
-      "team": "DET",
-      "opponent": "BOS",
-      "is_home": true,
-      "start_time_utc": "2026-12-06T00:40:00+00:00",
-      "decimal": 2.8,
-      "american": 180,
-      "fair_prob": 0.35,
-      "model_prob": 0.4526,
-      "blend_prob": 0.37565,
-      "edge": 0.02565,
-      "same_direction": true
-    },
-    {
-      "game_id": "401909452",
-      "pinnacle_id": 1641300506,
-      "side": "away",
-      "team": "BOS",
-      "opponent": "DET",
-      "is_home": false,
-      "start_time_utc": "2026-12-06T00:40:00+00:00",
-      "decimal": 1.5076,
-      "american": -197,
-      "fair_prob": 0.65,
-      "model_prob": 0.5474,
-      "blend_prob": 0.62435,
-      "edge": -0.02565,
-      "same_direction": true
-    },
-    {
       "game_id": "401909453",
       "pinnacle_id": 1641291013,
       "side": "home",
@@ -59,12 +27,12 @@
       "opponent": "MEM",
       "is_home": true,
       "start_time_utc": "2026-12-06T03:10:00+00:00",
-      "decimal": 1.6289,
-      "american": -159,
-      "fair_prob": 0.6016,
+      "decimal": 1.6536,
+      "american": -153,
+      "fair_prob": 0.5921,
       "model_prob": 0.6051,
-      "blend_prob": 0.602475,
-      "edge": 0.000875,
+      "blend_prob": 0.59535,
+      "edge": 0.00325,
       "same_direction": true
     },
     {
@@ -75,101 +43,36 @@
       "opponent": "POR",
       "is_home": false,
       "start_time_utc": "2026-12-06T03:10:00+00:00",
-      "decimal": 2.46,
-      "american": 146,
-      "fair_prob": 0.3984,
+      "decimal": 2.4,
+      "american": 140,
+      "fair_prob": 0.4079,
       "model_prob": 0.3949,
-      "blend_prob": 0.397525,
-      "edge": -0.000875,
+      "blend_prob": 0.40465,
+      "edge": -0.00325,
       "same_direction": true
     }
   ],
   "candidates": {
     "safe": [
       {
-        "game_id": "401909452",
-        "team": "BOS",
-        "opponent": "DET",
-        "side": "away",
-        "is_home": false,
-        "american": -197,
-        "decimal": 1.5076,
-        "fair_prob": 0.65,
-        "model_prob": 0.5474,
-        "blend_prob": 0.62435,
-        "edge": -0.02565
-      },
-      {
         "game_id": "401909453",
         "team": "POR",
         "opponent": "MEM",
         "side": "home",
         "is_home": true,
-        "american": -159,
-        "decimal": 1.6289,
-        "fair_prob": 0.6016,
+        "american": -153,
+        "decimal": 1.6536,
+        "fair_prob": 0.5921,
         "model_prob": 0.6051,
-        "blend_prob": 0.602475,
-        "edge": 0.000875
+        "blend_prob": 0.59535,
+        "edge": 0.00325
       }
     ],
-    "value": [
-      {
-        "game_id": "401909452",
-        "team": "DET",
-        "opponent": "BOS",
-        "side": "home",
-        "is_home": true,
-        "american": 180,
-        "decimal": 2.8,
-        "fair_prob": 0.35,
-        "model_prob": 0.4526,
-        "blend_prob": 0.37565,
-        "edge": 0.02565
-      }
-    ]
+    "value": []
   },
   "suggestions": {
     "2": {
-      "safe": [
-        {
-          "mode": "safe",
-          "legs": 2,
-          "picks": [
-            {
-              "game_id": "401909452",
-              "team": "BOS",
-              "opponent": "DET",
-              "side": "away",
-              "is_home": false,
-              "american": -197,
-              "decimal": 1.5076,
-              "fair_prob": 0.65,
-              "model_prob": 0.5474,
-              "blend_prob": 0.62435,
-              "edge": -0.02565
-            },
-            {
-              "game_id": "401909453",
-              "team": "POR",
-              "opponent": "MEM",
-              "side": "home",
-              "is_home": true,
-              "american": -159,
-              "decimal": 1.6289,
-              "fair_prob": 0.6016,
-              "model_prob": 0.6051,
-              "blend_prob": 0.602475,
-              "edge": 0.000875
-            }
-          ],
-          "decimal": 2.4557,
-          "joint_prob": 0.376155,
-          "ev": -0.076264,
-          "kelly": 0.0,
-          "stake_fraction": 0.0
-        }
-      ],
+      "safe": [],
       "value": []
     },
     "3": {
@@ -178,8 +81,9 @@
     }
   },
   "warnings": [
-    "2 關 value：只有 1 條合格腿，湊不成 2 關。",
-    "3 關 safe：只有 2 條合格腿，湊不成 3 關。",
-    "3 關 value：只有 1 條合格腿，湊不成 3 關。"
+    "Pinnacle 找不到對應賽事：BOS @ DET",
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }

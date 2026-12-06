@@ -3,30 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-05",
-  "fetched_at": "2026-12-05T22:53:47+00:00",
-  "warnings": [],
+  "fetched_at": "2026-12-06T03:23:06+00:00",
+  "warnings": [
+    "Pinnacle 找不到對應賽事：BOS @ DET"
+  ],
   "games": [
-    {
-      "game_id": "401909452",
-      "pinnacle_id": 1641300506,
-      "home_team": "DET",
-      "away_team": "BOS",
-      "start_time_utc": "2026-12-06T00:40:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0204,
-        "home": {
-          "american": 180,
-          "decimal": 2.8,
-          "fair_prob": 0.35
-        },
-        "away": {
-          "american": -197,
-          "decimal": 1.5076,
-          "fair_prob": 0.65
-        }
-      }
-    },
     {
       "game_id": "401909453",
       "pinnacle_id": 1641291013,
@@ -35,16 +16,16 @@
       "start_time_utc": "2026-12-06T03:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0204,
+        "vig": 0.0214,
         "home": {
-          "american": -159,
-          "decimal": 1.6289,
-          "fair_prob": 0.6016
+          "american": -153,
+          "decimal": 1.6536,
+          "fair_prob": 0.5921
         },
         "away": {
-          "american": 146,
-          "decimal": 2.46,
-          "fair_prob": 0.3984
+          "american": 140,
+          "decimal": 2.4,
+          "fair_prob": 0.4079
         }
       }
     }
