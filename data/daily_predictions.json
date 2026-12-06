@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-06",
-  "generated_at": "2026-12-06T21:01:13+00:00",
-  "generated_at_taipei": "2026-12-07T05:01:13+08:00",
+  "generated_at": "2026-12-06T23:01:08+00:00",
+  "generated_at_taipei": "2026-12-07T07:01:08+08:00",
   "ratings_generated_at": "2026-12-06T16:09:41+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-06T16:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf",
+    "report_timestamp_et": "2026-12-06T18:00-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。"
     ]
   },
   "games_count": 7,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。",
+    "2026-12-06 有 3 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -25,8 +26,8 @@
       "game_date": "2026-12-06",
       "game_time_et": "15:30",
       "game_time_taipei": "2026-12-07T04:30+08:00",
-      "status": 2,
-      "status_text": "2:25 - 1st Quarter",
+      "status": 3,
+      "status_text": "Final",
       "venue": "Toyota Center (Houston)",
       "is_neutral": false,
       "home_team": "HOU",
@@ -140,9 +141,9 @@
         "away_rest_adjustment": 0.5,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T21:01:13+00:00",
+      "generated_at": "2026-12-06T23:01:08+00:00",
       "post_game": true,
-      "lead_time_minutes": -31
+      "lead_time_minutes": -151
     },
     {
       "game_id": "401937097",
@@ -687,20 +688,20 @@
       "away_team_name": "LA Clippers",
       "home_rating": 58.31,
       "away_rating": 44.6,
-      "home_injury_deduction": 4.53,
+      "home_injury_deduction": 5.35,
       "away_injury_deduction": 0.64,
-      "home_effective_rating": 53.78,
+      "home_effective_rating": 52.96,
       "away_effective_rating": 43.96,
       "home_rest_days": 3,
       "away_rest_days": 3,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 12.42,
-      "predicted_home_score": 116.1,
-      "predicted_away_score": 103.7,
-      "predicted_total": 219.7,
-      "home_win_prob": 0.8497,
-      "away_win_prob": 0.1503,
+      "predicted_margin": 11.6,
+      "predicted_home_score": 115.5,
+      "predicted_away_score": 103.9,
+      "predicted_total": 219.3,
+      "home_win_prob": 0.8331,
+      "away_win_prob": 0.1669,
       "predicted_winner": "MIN",
       "predicted_winner_name": "Minnesota Timberwolves",
       "confidence": "high",
@@ -719,6 +720,19 @@
           "deduction": 2.18
         },
         {
+          "player": "McDaniels, Jaden",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Illness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1441,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.5
+        },
+        {
           "player": "Ball, LaMelo",
           "status": "out",
           "status_raw": "Out",
@@ -730,19 +744,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 1.19
-        },
-        {
-          "player": "McDaniels, Jaden",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Illness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1441,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.67
         },
         {
           "player": "DiVincenzo, Donte",
@@ -844,9 +845,9 @@
         "away_rest_adjustment": 0.5,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T21:01:13+00:00",
+      "generated_at": "2026-12-06T23:01:08+00:00",
       "post_game": false,
-      "lead_time_minutes": 179
+      "lead_time_minutes": 59
     },
     {
       "game_id": "401937101",
@@ -863,20 +864,20 @@
       "away_team_name": "Los Angeles Lakers",
       "home_rating": 50.01,
       "away_rating": 54.36,
-      "home_injury_deduction": 3.2,
+      "home_injury_deduction": 3.31,
       "away_injury_deduction": 0.03,
-      "home_effective_rating": 46.81,
+      "home_effective_rating": 46.7,
       "away_effective_rating": 54.33,
       "home_rest_days": 3,
       "away_rest_days": 3,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -4.92,
-      "predicted_home_score": 110.2,
+      "predicted_margin": -5.03,
+      "predicted_home_score": 110.1,
       "predicted_away_score": 115.1,
-      "predicted_total": 225.3,
-      "home_win_prob": 0.3409,
-      "away_win_prob": 0.6591,
+      "predicted_total": 225.2,
+      "home_win_prob": 0.3375,
+      "away_win_prob": 0.6625,
       "predicted_winner": "LAL",
       "predicted_winner_name": "Los Angeles Lakers",
       "confidence": "medium",
@@ -947,6 +948,19 @@
           "deduction": 0.19
         },
         {
+          "player": "Dix, Josh",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0132,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.14
+        },
+        {
           "player": "Topic, Nikola",
           "status": "out",
           "status_raw": "Out",
@@ -958,32 +972,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.08
-        },
-        {
-          "player": "Dix, Josh",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0132,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.02
-        },
-        {
-          "player": "Barnhizer, Brooks",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0036,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.01
         }
       ],
       "away_injuries": [
@@ -1007,9 +995,9 @@
         "away_rest_adjustment": 0.5,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T21:01:13+00:00",
+      "generated_at": "2026-12-06T23:01:08+00:00",
       "post_game": false,
-      "lead_time_minutes": 179
+      "lead_time_minutes": 59
     },
     {
       "game_id": "401937102",
@@ -1170,9 +1158,9 @@
         "away_rest_adjustment": 0.5,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T21:01:13+00:00",
+      "generated_at": "2026-12-06T23:01:08+00:00",
       "post_game": false,
-      "lead_time_minutes": 299
+      "lead_time_minutes": 179
     }
   ]
 }
