@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-07",
-  "generated_at": "2026-12-06T23:00:54+00:00",
-  "generated_at_taipei": "2026-12-07T07:00:54+08:00",
+  "generated_at": "2026-12-07T03:41:17+00:00",
+  "generated_at_taipei": "2026-12-07T11:41:17+08:00",
   "ratings_generated_at": "2026-12-06T16:09:41+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-06T18:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00PM.pdf",
+    "report_timestamp_et": "2026-12-06T22:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_10_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。"
     ]
@@ -153,9 +153,9 @@
         "away_rest_adjustment": 0.5,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T23:00:54+00:00",
+      "generated_at": "2026-12-07T03:41:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1499
+      "lead_time_minutes": 1219
     },
     {
       "game_id": "401937104",
@@ -329,9 +329,9 @@
         "away_rest_adjustment": 0.75,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T23:00:54+00:00",
+      "generated_at": "2026-12-07T03:41:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1529
+      "lead_time_minutes": 1249
     },
     {
       "game_id": "401937105",
@@ -518,9 +518,9 @@
         "away_rest_adjustment": 0.75,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T23:00:54+00:00",
+      "generated_at": "2026-12-07T03:41:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1559
+      "lead_time_minutes": 1279
     },
     {
       "game_id": "401937106",
@@ -707,9 +707,9 @@
         "away_rest_adjustment": 1.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-06T23:00:54+00:00",
+      "generated_at": "2026-12-07T03:41:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1559
+      "lead_time_minutes": 1279
     }
   ]
 }

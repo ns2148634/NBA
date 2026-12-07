@@ -67,7 +67,7 @@ footer a:hover { text-decoration: underline; }
   <main class="wrap">
 <header>
   <h1>NBA 每日預測</h1>
-  <p class="meta">賽季 2026-27 · 比賽日 2026-12-06（ET） · 賽事 7 場 · 產生於 2026-12-07 07:01（台北）</p>
+  <p class="meta">賽季 2026-27 · 比賽日 2026-12-06（ET） · 賽事 7 場 · 產生於 2026-12-07 11:41（台北）</p>
   <p class="meta">資料來源：<span class="badge badge-warn">espn 備援（代理指標）</span></p>
   <div class="refresh-bar">
     <button type="button" id="refresh-btn" class="refresh-btn" title="略過 CDN 快取，重新抓取最新版本的頁面">即時更新</button>
@@ -78,12 +78,12 @@ footer a:hover { text-decoration: underline; }
   <b>資料提醒</b>
   <ul class="warn-list">
       <li>stats.nba.com 不可用，球員數據改用 ESPN 場均數據（490 人）。</li>
-      <li>2026-12-06 有 3 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。</li>
+      <li>2026-12-06 有 6 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。</li>
       <li>資料來源：ESPN 備援（stats.nba.com 不可用）；ORtg / DRtg / Pace 為逐場比分換算的代理值。</li>
   </ul>
 </div>
 <h2>今日預測</h2>
-<p class="meta">預測產生於 2026-12-07 07:01（台北） · 傷病報告：已取得 · 報告時間 2026-12-06T18:00-05:00 · 來源 nbainjuries · 部分預測在開賽後才產生（仍計入命中率）</p>
+<p class="meta">預測產生於 2026-12-07 11:41（台北） · 傷病報告：已取得 · 報告時間 2026-12-06T22:30-05:00 · 來源 nbainjuries · 部分預測在開賽後才產生（仍計入命中率）</p>
 <div class="scroll">
   <table id="predictions-table">
     <thead><tr><th>開賽（ET / 台北）</th><th>對戰（客 @ 主）</th><th class="num">預測比分</th><th class="num">預測贏家</th><th>信心</th><th class="num">傷病扣分（主 / 客）</th><th>傷兵（主 / 客）</th></tr></thead>
@@ -99,7 +99,7 @@ footer a:hover { text-decoration: underline; }
   </table>
 </div>
 <h2>下一賽事日預測（2026-12-07 ET）</h2>
-<p class="meta">預測產生於 2026-12-07 07:00（台北） · 傷病報告：已取得 · 報告時間 2026-12-06T18:00-05:00 · 來源 nbainjuries</p>
+<p class="meta">預測產生於 2026-12-07 11:41（台北） · 傷病報告：已取得 · 報告時間 2026-12-06T22:30-05:00 · 來源 nbainjuries</p>
 <div class="scroll">
   <table id="next-predictions-table">
     <thead><tr><th>開賽（ET / 台北）</th><th>對戰（客 @ 主）</th><th class="num">預測比分</th><th class="num">預測贏家</th><th>信心</th><th class="num">傷病扣分（主 / 客）</th><th>傷兵（主 / 客）</th></tr></thead>
@@ -112,22 +112,19 @@ footer a:hover { text-decoration: underline; }
   </table>
 </div>
 <h2>串關參考</h2>
-<p class="meta">賠率快照 2026-12-07 07:01（台北） · 來源 pinnacle · 機率混合：模型 25% / 市場 75% · 單腿 edge 2.0~8.0pt · 合格腿：穩健 3 條 / 價值 1 條</p>
+<p class="meta">賠率快照 2026-12-07 11:41（台北） · 來源 pinnacle · 機率混合：模型 25% / 市場 75% · 單腿 edge 2.0~8.0pt · 合格腿：穩健 0 條 / 價值 0 條</p>
 <div class="panel warn">
   <b>資料提醒</b>
   <ul class="warn-list">
-      <li>Pinnacle 找不到對應賽事：PHX @ HOU、MIL @ UTA</li>
-      <li>2 關 value：只有 1 條合格腿，湊不成 2 關。</li>
-      <li>3 關 value：只有 1 條合格腿，湊不成 3 關。</li>
+      <li>Pinnacle 在 2026-12-06（ET）查無可用的 NBA 賽程。</li>
+      <li>Pinnacle 找不到對應賽事：PHX @ HOU、MIL @ UTA、ORL @ CLE、WAS @ NYK、LAC @ MIN、LAL @ OKC、SAC @ DEN</li>
+      <li>本次沒有任何比賽取得 Pinnacle 賠率。</li>
+      <li>沒有任何比賽同時具備預測與 Pinnacle 賠率，無法計算串關。</li>
+      <li>safe 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。</li>
+      <li>value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。</li>
   </ul>
 </div>
-<div class="panel warn">
-  <b>模型異議（模型與市場方向相反，不納入串關）</b>
-  <ul class="warn-list">
-      <li>CLE（主）：市場 53.8% vs 模型 48.9%</li>
-      <li>OKC（主）：市場 52.4% vs 模型 33.8%</li>
-  </ul>
-</div>
+
 <div class="parlay-grid">
 <div class="panel">
   <h3>2 關 · 穩健（命中率優先）</h3>
@@ -136,9 +133,7 @@ footer a:hover { text-decoration: underline; }
     <table class="parlay-table" id="parlay-2-safe">
       <thead><tr><th>組合</th><th class="num">總賠率</th><th class="num">估計命中</th><th class="num">EV</th><th class="num">Kelly / 注碼</th></tr></thead>
       <tbody>
-        <tr><td><b>DEN</b>（主） <span class="sub">-842 · 87.2%</span><br><span class="sub">市場 86.6% · 模型 88.7% · edge +0.5pt</span><br><b>NYK</b>（主） <span class="sub">-397 · 78.6%</span><br><span class="sub">市場 77.0% · 模型 83.1% · edge +1.5pt</span></td><td class="num">1.40</td><td class="num">68.5%</td><td class="num neg">-4.1%</td><td class="num">0.0%<br><span class="sub">注碼 0.0%</span></td></tr>
-        <tr><td><b>DEN</b>（主） <span class="sub">-842 · 87.2%</span><br><span class="sub">市場 86.6% · 模型 88.7% · edge +0.5pt</span><br><b>MIN</b>（主） <span class="sub">-246 · 72.7%</span><br><span class="sub">市場 69.1% · 模型 83.3% · edge +3.5pt</span></td><td class="num">1.57</td><td class="num">63.3%</td><td class="num neg">-0.3%</td><td class="num">0.0%<br><span class="sub">注碼 0.0%</span></td></tr>
-        <tr><td><b>NYK</b>（主） <span class="sub">-397 · 78.6%</span><br><span class="sub">市場 77.0% · 模型 83.1% · edge +1.5pt</span><br><b>MIN</b>（主） <span class="sub">-246 · 72.7%</span><br><span class="sub">市場 69.1% · 模型 83.3% · edge +3.5pt</span></td><td class="num">1.76</td><td class="num">57.1%</td><td class="num pos">+0.5%</td><td class="num">0.7%<br><span class="sub">注碼 0.2%</span></td></tr>
+<p class="empty">沒有符合條件的組合。</p>
       </tbody>
     </table>
   </div>
@@ -162,7 +157,7 @@ footer a:hover { text-decoration: underline; }
     <table class="parlay-table" id="parlay-3-safe">
       <thead><tr><th>組合</th><th class="num">總賠率</th><th class="num">估計命中</th><th class="num">EV</th><th class="num">Kelly / 注碼</th></tr></thead>
       <tbody>
-        <tr><td><b>DEN</b>（主） <span class="sub">-842 · 87.2%</span><br><span class="sub">市場 86.6% · 模型 88.7% · edge +0.5pt</span><br><b>NYK</b>（主） <span class="sub">-397 · 78.6%</span><br><span class="sub">市場 77.0% · 模型 83.1% · edge +1.5pt</span><br><b>MIN</b>（主） <span class="sub">-246 · 72.7%</span><br><span class="sub">市場 69.1% · 模型 83.3% · edge +3.5pt</span></td><td class="num">1.97</td><td class="num">49.8%</td><td class="num neg">-2.0%</td><td class="num">0.0%<br><span class="sub">注碼 0.0%</span></td></tr>
+<p class="empty">沒有符合條件的組合。</p>
       </tbody>
     </table>
   </div>
@@ -221,22 +216,22 @@ footer a:hover { text-decoration: underline; }
 </div>
 <h2>預測命中率</h2>
 <div class="stats">
-  <span class="stat"><b>133</b>已回填場次</span>
-  <span class="stat"><b>57.9%</b>命中率（全部計入）</span>
-  <span class="stat"><b>55.1%</b>賽前預測命中率（參考）</span>
-  <span class="stat"><b>55.9%</b>近 7 個賽事日命中率</span>
-  <span class="stat"><b class="warn">76.5%</b>近 7 個賽事日賽前預測比例</span>
+  <span class="stat"><b>138</b>已回填場次</span>
+  <span class="stat"><b>58.7%</b>命中率（全部計入）</span>
+  <span class="stat"><b>56.6%</b>賽前預測命中率（參考）</span>
+  <span class="stat"><b>59.0%</b>近 7 個賽事日命中率</span>
+  <span class="stat"><b class="warn">79.5%</b>近 7 個賽事日賽前預測比例</span>
 </div>
-<p class="sub">「命中率（全部計入）」把每一場已回填賽果都算進分母（77/133）：模型只吃賽程、傷病與賽前戰力分快照，開賽後才產生的預測也看不到賽果，因此不排除。</p>
-<p class="sub">其中 78 場在開賽前產生（43 中，55.1%）：這是最嚴格的「賽前預測力」參考數字。</p>
+<p class="sub">「命中率（全部計入）」把每一場已回填賽果都算進分母（81/138）：模型只吃賽程、傷病與賽前戰力分快照，開賽後才產生的預測也看不到賽果，因此不排除。</p>
+<p class="sub">其中 83 場在開賽前產生（47 中，56.6%）：這是最嚴格的「賽前預測力」參考數字。</p>
 <p class="sub">另有 55 場是開賽後才產生（34 中，61.8%）：同樣計入上面的命中率，只在表格標記供參考。</p>
 <p class="sub">標示「全數賽後」的賽事日，代表當天的預測全部在開賽後才產生，同樣計入命中率；這是排程延遲的指標，不是排除條件。</p>
-<p class="sub note-warn">近 7 個賽事日只有 76.5% 的預測在開賽前產生（目標 ≥ 80.0%）；多半是 GitHub 排程延遲，僅供觀察排程健康度，不影響命中率。</p>
+<p class="sub note-warn">近 7 個賽事日只有 79.5% 的預測在開賽前產生（目標 ≥ 80.0%）；多半是 GitHub 排程延遲，僅供觀察排程健康度，不影響命中率。</p>
 <div class="scroll">
   <table id="history-table">
     <thead><tr><th>賽事日（ET）</th><th class="num">已回填</th><th class="num">命中</th><th class="num">命中率</th><th class="num">其中賽後</th></tr></thead>
     <tbody>
-        <tr><td>2026-12-06</td><td class="num">1<br><span class="sub">全數賽後</span></td><td class="num">1</td><td class="num">100.0%</td><td class="num">1</td></tr>
+        <tr><td>2026-12-06</td><td class="num">6</td><td class="num">5</td><td class="num">83.3%</td><td class="num">1</td></tr>
         <tr><td>2026-12-05</td><td class="num">2</td><td class="num">1</td><td class="num">50.0%</td><td class="num">0</td></tr>
         <tr><td>2026-12-04</td><td class="num">2</td><td class="num">2</td><td class="num">100.0%</td><td class="num">0</td></tr>
         <tr><td>2026-12-03</td><td class="num">3</td><td class="num">2</td><td class="num">66.7%</td><td class="num">0</td></tr>
@@ -248,11 +243,11 @@ footer a:hover { text-decoration: underline; }
 </div>
 <footer>
   <p>原始資料：<a href="https://raw.githubusercontent.com/ns2148634/NBA/main/data/daily_predictions.json">daily_predictions.json</a> · <a href="https://raw.githubusercontent.com/ns2148634/NBA/main/data/team_ratings.json">team_ratings.json</a> · <a href="https://raw.githubusercontent.com/ns2148634/NBA/main/data/history_log.csv">history_log.csv</a> · <a href="https://raw.githubusercontent.com/ns2148634/NBA/main/data/parlay_suggestions.json">parlay_suggestions.json</a></p>
-  <p>原始碼：<a href="https://github.com/ns2148634/NBA">ns2148634/NBA</a> · 由 GitHub Actions 每日自動更新 · 本頁產生時間 2026-12-06 23:01（UTC）</p>
+  <p>原始碼：<a href="https://github.com/ns2148634/NBA">ns2148634/NBA</a> · 由 GitHub Actions 每日自動更新 · 本頁產生時間 2026-12-07 03:41（UTC）</p>
   <p>頁面由 <code>python -m src.build_site</code> 產生，請勿手動編輯。 GitHub Pages 有約 10 分鐘快取，可按頁面上方的「即時更新」重新抓取最新版本。</p>
 </footer>
   </main>
-<script type="application/json" id="nba-data">{"meta":{"season":"2026-27","game_date":"2026-12-06","data_source":"espn","generated_at":"2026-12-06T23:01:08+00:00","page_generated_at":"2026-12-06T23:01:22+00:00","schema_version":1},"predictions":[{"game_id":"401937096","game_time_et":"15:30","home_team":"HOU","away_team":"PHX","predicted_home_score":120.0,"predicted_away_score":106.8,"predicted_total":226.8,"home_win_prob":0.8643,"away_win_prob":0.1357,"predicted_winner":"HOU","confidence":"high"},{"game_id":"401937097","game_time_et":"17:00","home_team":"UTA","away_team":"MIL","predicted_home_score":112.5,"predicted_away_score":111.7,"predicted_total":224.3,"home_win_prob":0.5272,"away_win_prob":0.4728,"predicted_winner":"UTA","confidence":"low"},{"game_id":"401937098","game_time_et":"18:00","home_team":"CLE","away_team":"ORL","predicted_home_score":111.4,"predicted_away_score":111.7,"predicted_total":223.0,"home_win_prob":0.4894,"away_win_prob":0.5106,"predicted_winner":"ORL","confidence":"low"},{"game_id":"401937099","game_time_et":"18:00","home_team":"NYK","away_team":"WAS","predicted_home_score":113.4,"predicted_away_score":101.9,"predicted_total":215.3,"home_win_prob":0.8311,"away_win_prob":0.1689,"predicted_winner":"NYK","confidence":"high"},{"game_id":"401937100","game_time_et":"19:00","home_team":"MIN","away_team":"LAC","predicted_home_score":115.5,"predicted_away_score":103.9,"predicted_total":219.3,"home_win_prob":0.8331,"away_win_prob":0.1669,"predicted_winner":"MIN","confidence":"high"},{"game_id":"401937101","game_time_et":"19:00","home_team":"OKC","away_team":"LAL","predicted_home_score":110.1,"predicted_away_score":115.1,"predicted_total":225.2,"home_win_prob":0.3375,"away_win_prob":0.6625,"predicted_winner":"LAL","confidence":"medium"},{"game_id":"401937102","game_time_et":"21:00","home_team":"DEN","away_team":"SAC","predicted_home_score":121.2,"predicted_away_score":106.7,"predicted_total":227.9,"home_win_prob":0.8873,"away_win_prob":0.1127,"predicted_winner":"DEN","confidence":"high"}],"teams":[{"abbreviation":"ATL","name":"Atlanta Hawks","wins":14,"losses":8,"games_played":22,"base_rating":54.08,"net_rating":2.99,"blended_net_rating":3.63,"pace":112.55},{"abbreviation":"BKN","name":"Brooklyn Nets","wins":6,"losses":15,"games_played":21,"base_rating":41.95,"net_rating":-6.77,"blended_net_rating":-7.16,"pace":112.55},{"abbreviation":"BOS","name":"Boston Celtics","wins":15,"losses":8,"games_played":23,"base_rating":55.8,"net_rating":7.42,"blended_net_rating":5.16,"pace":112.55},{"abbreviation":"CHA","name":"Charlotte Hornets","wins":5,"losses":15,"games_played":20,"base_rating":45.14,"net_rating":-7.2,"blended_net_rating":-4.32,"pace":112.55},{"abbreviation":"CHI","name":"Chicago Bulls","wins":8,"losses":13,"games_played":21,"base_rating":48.71,"net_rating":-4.91,"blended_net_rating":-1.14,"pace":112.55},{"abbreviation":"CLE","name":"Cleveland Cavaliers","wins":10,"losses":12,"games_played":22,"base_rating":48.2,"net_rating":-0.12,"blended_net_rating":-1.6,"pace":112.55},{"abbreviation":"DAL","name":"Dallas Mavericks","wins":12,"losses":10,"games_played":22,"base_rating":47.68,"net_rating":-0.69,"blended_net_rating":-2.07,"pace":112.55},{"abbreviation":"DEN","name":"Denver Nuggets","wins":11,"losses":9,"games_played":20,"base_rating":46.87,"net_rating":-0.93,"blended_net_rating":-2.78,"pace":112.55},{"abbreviation":"DET","name":"Detroit Pistons","wins":14,"losses":8,"games_played":22,"base_rating":54.1,"net_rating":4.44,"blended_net_rating":3.64,"pace":112.55},{"abbreviation":"GSW","name":"Golden State Warriors","wins":11,"losses":10,"games_played":21,"base_rating":44.18,"net_rating":-0.8,"blended_net_rating":-5.17,"pace":112.55},{"abbreviation":"HOU","name":"Houston Rockets","wins":17,"losses":5,"games_played":22,"base_rating":59.56,"net_rating":8.16,"blended_net_rating":8.49,"pace":112.55},{"abbreviation":"IND","name":"Indiana Pacers","wins":8,"losses":14,"games_played":22,"base_rating":47.9,"net_rating":-2.42,"blended_net_rating":-1.86,"pace":112.55},{"abbreviation":"LAC","name":"LA Clippers","wins":5,"losses":16,"games_played":21,"base_rating":44.6,"net_rating":-5.16,"blended_net_rating":-4.8,"pace":112.55},{"abbreviation":"LAL","name":"Los Angeles Lakers","wins":17,"losses":5,"games_played":22,"base_rating":54.36,"net_rating":5.09,"blended_net_rating":3.88,"pace":112.55},{"abbreviation":"MEM","name":"Memphis Grizzlies","wins":16,"losses":8,"games_played":24,"base_rating":55.36,"net_rating":6.48,"blended_net_rating":4.76,"pace":112.55},{"abbreviation":"MIA","name":"Miami Heat","wins":14,"losses":7,"games_played":21,"base_rating":54.36,"net_rating":1.27,"blended_net_rating":3.87,"pace":112.55},{"abbreviation":"MIL","name":"Milwaukee Bucks","wins":5,"losses":18,"games_played":23,"base_rating":45.87,"net_rating":-7.76,"blended_net_rating":-3.67,"pace":112.55},{"abbreviation":"MIN","name":"Minnesota Timberwolves","wins":17,"losses":6,"games_played":23,"base_rating":58.31,"net_rating":8.58,"blended_net_rating":7.38,"pace":112.55},{"abbreviation":"NOP","name":"New Orleans Pelicans","wins":7,"losses":16,"games_played":23,"base_rating":45.09,"net_rating":-5.87,"blended_net_rating":-4.37,"pace":112.55},{"abbreviation":"NYK","name":"New York Knicks","wins":12,"losses":10,"games_played":22,"base_rating":50.47,"net_rating":2.91,"blended_net_rating":0.41,"pace":112.55},{"abbreviation":"OKC","name":"Oklahoma City Thunder","wins":11,"losses":11,"games_played":22,"base_rating":50.01,"net_rating":1.7,"blended_net_rating":0.0,"pace":112.55},{"abbreviation":"ORL","name":"Orlando Magic","wins":10,"losses":10,"games_played":20,"base_rating":50.94,"net_rating":-1.95,"blended_net_rating":0.83,"pace":112.55},{"abbreviation":"PHI","name":"Philadelphia 76ers","wins":18,"losses":6,"games_played":24,"base_rating":50.94,"net_rating":1.44,"blended_net_rating":0.84,"pace":112.55},{"abbreviation":"PHX","name":"Phoenix Suns","wins":10,"losses":11,"games_played":21,"base_rating":50.38,"net_rating":-1.14,"blended_net_rating":0.34,"pace":112.55},{"abbreviation":"POR","name":"Portland Trail Blazers","wins":15,"losses":8,"games_played":23,"base_rating":54.06,"net_rating":4.87,"blended_net_rating":3.6,"pace":112.55},{"abbreviation":"SAC","name":"Sacramento Kings","wins":2,"losses":19,"games_played":21,"base_rating":36.88,"net_rating":-11.55,"blended_net_rating":-11.66,"pace":112.55},{"abbreviation":"SAS","name":"San Antonio Spurs","wins":19,"losses":5,"games_played":24,"base_rating":58.53,"net_rating":9.22,"blended_net_rating":7.58,"pace":112.55},{"abbreviation":"TOR","name":"Toronto Raptors","wins":8,"losses":13,"games_played":21,"base_rating":50.06,"net_rating":0.8,"blended_net_rating":0.05,"pace":112.55},{"abbreviation":"UTA","name":"Utah Jazz","wins":5,"losses":18,"games_played":23,"base_rating":46.11,"net_rating":-5.95,"blended_net_rating":-3.46,"pace":112.55},{"abbreviation":"WAS","name":"Washington Wizards","wins":7,"losses":15,"games_played":22,"base_rating":42.64,"net_rating":-5.94,"blended_net_rating":-6.54,"pace":112.55}],"next":{"game_date":"2026-12-07","generated_at_taipei":"2026-12-07T07:00:54+08:00","predictions":[{"game_id":"401937103","game_time_et":"19:00","home_team":"IND","away_team":"MIA","predicted_home_score":117.0,"predicted_away_score":119.7,"predicted_total":236.7,"home_win_prob":0.411,"away_win_prob":0.589,"predicted_winner":"MIA","confidence":"low"},{"game_id":"401937104","game_time_et":"19:30","home_team":"TOR","away_team":"CHA","predicted_home_score":108.2,"predicted_away_score":101.3,"predicted_total":209.5,"home_win_prob":0.7159,"away_win_prob":0.2841,"predicted_winner":"TOR","confidence":"medium"},{"game_id":"401937105","game_time_et":"20:00","home_team":"CHI","away_team":"BKN","predicted_home_score":123.0,"predicted_away_score":114.7,"predicted_total":237.7,"home_win_prob":0.7567,"away_win_prob":0.2433,"predicted_winner":"CHI","confidence":"high"},{"game_id":"401937106","game_time_et":"20:00","home_team":"NOP","away_team":"GSW","predicted_home_score":117.9,"predicted_away_score":113.0,"predicted_total":230.9,"home_win_prob":0.6585,"away_win_prob":0.3415,"predicted_winner":"NOP","confidence":"medium"}]}}</script>
+<script type="application/json" id="nba-data">{"meta":{"season":"2026-27","game_date":"2026-12-06","data_source":"espn","generated_at":"2026-12-07T03:41:32+00:00","page_generated_at":"2026-12-07T03:41:45+00:00","schema_version":1},"predictions":[{"game_id":"401937096","game_time_et":"15:30","home_team":"HOU","away_team":"PHX","predicted_home_score":120.0,"predicted_away_score":106.8,"predicted_total":226.8,"home_win_prob":0.8643,"away_win_prob":0.1357,"predicted_winner":"HOU","confidence":"high"},{"game_id":"401937097","game_time_et":"17:00","home_team":"UTA","away_team":"MIL","predicted_home_score":112.5,"predicted_away_score":111.7,"predicted_total":224.3,"home_win_prob":0.5272,"away_win_prob":0.4728,"predicted_winner":"UTA","confidence":"low"},{"game_id":"401937098","game_time_et":"18:00","home_team":"CLE","away_team":"ORL","predicted_home_score":111.4,"predicted_away_score":111.7,"predicted_total":223.0,"home_win_prob":0.4894,"away_win_prob":0.5106,"predicted_winner":"ORL","confidence":"low"},{"game_id":"401937099","game_time_et":"18:00","home_team":"NYK","away_team":"WAS","predicted_home_score":113.4,"predicted_away_score":101.9,"predicted_total":215.3,"home_win_prob":0.8311,"away_win_prob":0.1689,"predicted_winner":"NYK","confidence":"high"},{"game_id":"401937100","game_time_et":"19:00","home_team":"MIN","away_team":"LAC","predicted_home_score":115.5,"predicted_away_score":103.9,"predicted_total":219.3,"home_win_prob":0.8331,"away_win_prob":0.1669,"predicted_winner":"MIN","confidence":"high"},{"game_id":"401937101","game_time_et":"19:00","home_team":"OKC","away_team":"LAL","predicted_home_score":110.1,"predicted_away_score":115.1,"predicted_total":225.2,"home_win_prob":0.3375,"away_win_prob":0.6625,"predicted_winner":"LAL","confidence":"medium"},{"game_id":"401937102","game_time_et":"21:00","home_team":"DEN","away_team":"SAC","predicted_home_score":121.2,"predicted_away_score":106.7,"predicted_total":227.9,"home_win_prob":0.8873,"away_win_prob":0.1127,"predicted_winner":"DEN","confidence":"high"}],"teams":[{"abbreviation":"ATL","name":"Atlanta Hawks","wins":14,"losses":8,"games_played":22,"base_rating":54.08,"net_rating":2.99,"blended_net_rating":3.63,"pace":112.55},{"abbreviation":"BKN","name":"Brooklyn Nets","wins":6,"losses":15,"games_played":21,"base_rating":41.95,"net_rating":-6.77,"blended_net_rating":-7.16,"pace":112.55},{"abbreviation":"BOS","name":"Boston Celtics","wins":15,"losses":8,"games_played":23,"base_rating":55.8,"net_rating":7.42,"blended_net_rating":5.16,"pace":112.55},{"abbreviation":"CHA","name":"Charlotte Hornets","wins":5,"losses":15,"games_played":20,"base_rating":45.14,"net_rating":-7.2,"blended_net_rating":-4.32,"pace":112.55},{"abbreviation":"CHI","name":"Chicago Bulls","wins":8,"losses":13,"games_played":21,"base_rating":48.71,"net_rating":-4.91,"blended_net_rating":-1.14,"pace":112.55},{"abbreviation":"CLE","name":"Cleveland Cavaliers","wins":10,"losses":12,"games_played":22,"base_rating":48.2,"net_rating":-0.12,"blended_net_rating":-1.6,"pace":112.55},{"abbreviation":"DAL","name":"Dallas Mavericks","wins":12,"losses":10,"games_played":22,"base_rating":47.68,"net_rating":-0.69,"blended_net_rating":-2.07,"pace":112.55},{"abbreviation":"DEN","name":"Denver Nuggets","wins":11,"losses":9,"games_played":20,"base_rating":46.87,"net_rating":-0.93,"blended_net_rating":-2.78,"pace":112.55},{"abbreviation":"DET","name":"Detroit Pistons","wins":14,"losses":8,"games_played":22,"base_rating":54.1,"net_rating":4.44,"blended_net_rating":3.64,"pace":112.55},{"abbreviation":"GSW","name":"Golden State Warriors","wins":11,"losses":10,"games_played":21,"base_rating":44.18,"net_rating":-0.8,"blended_net_rating":-5.17,"pace":112.55},{"abbreviation":"HOU","name":"Houston Rockets","wins":17,"losses":5,"games_played":22,"base_rating":59.56,"net_rating":8.16,"blended_net_rating":8.49,"pace":112.55},{"abbreviation":"IND","name":"Indiana Pacers","wins":8,"losses":14,"games_played":22,"base_rating":47.9,"net_rating":-2.42,"blended_net_rating":-1.86,"pace":112.55},{"abbreviation":"LAC","name":"LA Clippers","wins":5,"losses":16,"games_played":21,"base_rating":44.6,"net_rating":-5.16,"blended_net_rating":-4.8,"pace":112.55},{"abbreviation":"LAL","name":"Los Angeles Lakers","wins":17,"losses":5,"games_played":22,"base_rating":54.36,"net_rating":5.09,"blended_net_rating":3.88,"pace":112.55},{"abbreviation":"MEM","name":"Memphis Grizzlies","wins":16,"losses":8,"games_played":24,"base_rating":55.36,"net_rating":6.48,"blended_net_rating":4.76,"pace":112.55},{"abbreviation":"MIA","name":"Miami Heat","wins":14,"losses":7,"games_played":21,"base_rating":54.36,"net_rating":1.27,"blended_net_rating":3.87,"pace":112.55},{"abbreviation":"MIL","name":"Milwaukee Bucks","wins":5,"losses":18,"games_played":23,"base_rating":45.87,"net_rating":-7.76,"blended_net_rating":-3.67,"pace":112.55},{"abbreviation":"MIN","name":"Minnesota Timberwolves","wins":17,"losses":6,"games_played":23,"base_rating":58.31,"net_rating":8.58,"blended_net_rating":7.38,"pace":112.55},{"abbreviation":"NOP","name":"New Orleans Pelicans","wins":7,"losses":16,"games_played":23,"base_rating":45.09,"net_rating":-5.87,"blended_net_rating":-4.37,"pace":112.55},{"abbreviation":"NYK","name":"New York Knicks","wins":12,"losses":10,"games_played":22,"base_rating":50.47,"net_rating":2.91,"blended_net_rating":0.41,"pace":112.55},{"abbreviation":"OKC","name":"Oklahoma City Thunder","wins":11,"losses":11,"games_played":22,"base_rating":50.01,"net_rating":1.7,"blended_net_rating":0.0,"pace":112.55},{"abbreviation":"ORL","name":"Orlando Magic","wins":10,"losses":10,"games_played":20,"base_rating":50.94,"net_rating":-1.95,"blended_net_rating":0.83,"pace":112.55},{"abbreviation":"PHI","name":"Philadelphia 76ers","wins":18,"losses":6,"games_played":24,"base_rating":50.94,"net_rating":1.44,"blended_net_rating":0.84,"pace":112.55},{"abbreviation":"PHX","name":"Phoenix Suns","wins":10,"losses":11,"games_played":21,"base_rating":50.38,"net_rating":-1.14,"blended_net_rating":0.34,"pace":112.55},{"abbreviation":"POR","name":"Portland Trail Blazers","wins":15,"losses":8,"games_played":23,"base_rating":54.06,"net_rating":4.87,"blended_net_rating":3.6,"pace":112.55},{"abbreviation":"SAC","name":"Sacramento Kings","wins":2,"losses":19,"games_played":21,"base_rating":36.88,"net_rating":-11.55,"blended_net_rating":-11.66,"pace":112.55},{"abbreviation":"SAS","name":"San Antonio Spurs","wins":19,"losses":5,"games_played":24,"base_rating":58.53,"net_rating":9.22,"blended_net_rating":7.58,"pace":112.55},{"abbreviation":"TOR","name":"Toronto Raptors","wins":8,"losses":13,"games_played":21,"base_rating":50.06,"net_rating":0.8,"blended_net_rating":0.05,"pace":112.55},{"abbreviation":"UTA","name":"Utah Jazz","wins":5,"losses":18,"games_played":23,"base_rating":46.11,"net_rating":-5.95,"blended_net_rating":-3.46,"pace":112.55},{"abbreviation":"WAS","name":"Washington Wizards","wins":7,"losses":15,"games_played":22,"base_rating":42.64,"net_rating":-5.94,"blended_net_rating":-6.54,"pace":112.55}],"next":{"game_date":"2026-12-07","generated_at_taipei":"2026-12-07T11:41:17+08:00","predictions":[{"game_id":"401937103","game_time_et":"19:00","home_team":"IND","away_team":"MIA","predicted_home_score":117.0,"predicted_away_score":119.7,"predicted_total":236.7,"home_win_prob":0.411,"away_win_prob":0.589,"predicted_winner":"MIA","confidence":"low"},{"game_id":"401937104","game_time_et":"19:30","home_team":"TOR","away_team":"CHA","predicted_home_score":108.2,"predicted_away_score":101.3,"predicted_total":209.5,"home_win_prob":0.7159,"away_win_prob":0.2841,"predicted_winner":"TOR","confidence":"medium"},{"game_id":"401937105","game_time_et":"20:00","home_team":"CHI","away_team":"BKN","predicted_home_score":123.0,"predicted_away_score":114.7,"predicted_total":237.7,"home_win_prob":0.7567,"away_win_prob":0.2433,"predicted_winner":"CHI","confidence":"high"},{"game_id":"401937106","game_time_et":"20:00","home_team":"NOP","away_team":"GSW","predicted_home_score":117.9,"predicted_away_score":113.0,"predicted_total":230.9,"home_win_prob":0.6585,"away_win_prob":0.3415,"predicted_winner":"NOP","confidence":"medium"}]}}</script>
 <script id="refresh-script">
 (function () {
   "use strict";
