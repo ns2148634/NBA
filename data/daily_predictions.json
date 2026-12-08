@@ -3,21 +3,21 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-08",
-  "generated_at": "2026-12-08T07:48:41+00:00",
-  "generated_at_taipei": "2026-12-08T15:48:41+08:00",
-  "ratings_generated_at": "2026-12-07T20:31:05+00:00",
+  "generated_at": "2026-12-08T23:51:56+00:00",
+  "generated_at_taipei": "2026-12-09T07:51:56+08:00",
+  "ratings_generated_at": "2026-12-08T19:20:05+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-08T02:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_02_45AM.pdf",
+    "report_timestamp_et": "2026-12-08T18:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_06_45PM.pdf",
     "warnings": [
-      "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（491 人）。"
+      "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（492 人）。"
     ]
   },
   "games_count": 2,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（491 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（492 人）。"
   ],
   "predictions": [
     {
@@ -35,20 +35,20 @@
       "away_team_name": "Boston Celtics",
       "home_rating": 54.08,
       "away_rating": 55.8,
-      "home_injury_deduction": 2.38,
+      "home_injury_deduction": 2.69,
       "away_injury_deduction": 0.0,
-      "home_effective_rating": 51.7,
+      "home_effective_rating": 51.39,
       "away_effective_rating": 55.8,
       "home_rest_days": 3,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -1.25,
-      "predicted_home_score": 106.4,
+      "predicted_margin": -1.56,
+      "predicted_home_score": 106.2,
       "predicted_away_score": 107.7,
-      "predicted_total": 214.1,
-      "home_win_prob": 0.4585,
-      "away_win_prob": 0.5415,
+      "predicted_total": 213.9,
+      "home_win_prob": 0.4483,
+      "away_win_prob": 0.5517,
       "predicted_winner": "BOS",
       "predicted_winner_name": "Boston Celtics",
       "confidence": "low",
@@ -78,6 +78,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.63
+        },
+        {
+          "player": "Castro, Rafael",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Coach's Decision",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
         },
         {
           "player": "Gueye, Mouhamed",
@@ -124,11 +137,11 @@
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 3.1,
         "away_rest_adjustment": 0.25,
-        "pace": 112.57
+        "pace": 112.61
       },
-      "generated_at": "2026-12-08T07:48:41+00:00",
+      "generated_at": "2026-12-08T23:51:56+00:00",
       "post_game": false,
-      "lead_time_minutes": 971
+      "lead_time_minutes": 8
     },
     {
       "game_id": "401937080",
@@ -145,20 +158,20 @@
       "away_team_name": "San Antonio Spurs",
       "home_rating": 55.36,
       "away_rating": 58.53,
-      "home_injury_deduction": 4.05,
-      "away_injury_deduction": 0.62,
-      "home_effective_rating": 51.31,
-      "away_effective_rating": 57.91,
+      "home_injury_deduction": 4.91,
+      "away_injury_deduction": 0.87,
+      "home_effective_rating": 50.45,
+      "away_effective_rating": 57.66,
       "home_rest_days": 2,
       "away_rest_days": 3,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -4.25,
-      "predicted_home_score": 108.6,
+      "predicted_margin": -4.86,
+      "predicted_home_score": 108.0,
       "predicted_away_score": 112.8,
-      "predicted_total": 221.4,
-      "home_win_prob": 0.3616,
-      "away_win_prob": 0.6384,
+      "predicted_total": 220.8,
+      "home_win_prob": 0.3427,
+      "away_win_prob": 0.6573,
       "predicted_winner": "SAS",
       "predicted_winner_name": "San Antonio Spurs",
       "confidence": "medium",
@@ -178,16 +191,16 @@
         },
         {
           "player": "Jerome, Ty",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Hamstring Soreness",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.1514,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.71
+          "deduction": 1.57
         },
         {
           "player": "Coward, Cedric",
@@ -294,17 +307,30 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
+        },
+        {
+          "player": "Kornet, Luke",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Personal Reasons",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0232,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.24
         }
       ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.85,
         "away_rest_adjustment": 0.5,
-        "pace": 112.57
+        "pace": 112.61
       },
-      "generated_at": "2026-12-08T07:48:41+00:00",
+      "generated_at": "2026-12-08T23:51:56+00:00",
       "post_game": false,
-      "lead_time_minutes": 1121
+      "lead_time_minutes": 158
     }
   ]
 }
