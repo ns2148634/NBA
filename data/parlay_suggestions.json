@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-08",
-  "generated_at": "2026-12-08T05:30:41+00:00",
-  "odds_fetched_at": "2026-12-08T05:30:41+00:00",
+  "generated_at": "2026-12-08T07:48:42+00:00",
+  "odds_fetched_at": "2026-12-08T07:48:42+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -27,12 +27,12 @@
       "opponent": "BOS",
       "is_home": true,
       "start_time_utc": "2026-12-09T00:10:00+00:00",
-      "decimal": 2.78,
-      "american": 178,
-      "fair_prob": 0.3486,
+      "decimal": 2.65,
+      "american": 165,
+      "fair_prob": 0.3659,
       "model_prob": 0.4585,
-      "blend_prob": 0.376075,
-      "edge": 0.027475,
+      "blend_prob": 0.38905,
+      "edge": 0.02315,
       "same_direction": true
     },
     {
@@ -43,12 +43,12 @@
       "opponent": "ATL",
       "is_home": false,
       "start_time_utc": "2026-12-09T00:10:00+00:00",
-      "decimal": 1.4878,
-      "american": -205,
-      "fair_prob": 0.6514,
+      "decimal": 1.5291,
+      "american": -189,
+      "fair_prob": 0.6341,
       "model_prob": 0.5415,
-      "blend_prob": 0.623925,
-      "edge": -0.027475,
+      "blend_prob": 0.61095,
+      "edge": -0.02315,
       "same_direction": true
     },
     {
@@ -105,12 +105,12 @@
         "opponent": "ATL",
         "side": "away",
         "is_home": false,
-        "american": -205,
-        "decimal": 1.4878,
-        "fair_prob": 0.6514,
+        "american": -189,
+        "decimal": 1.5291,
+        "fair_prob": 0.6341,
         "model_prob": 0.5415,
-        "blend_prob": 0.623925,
-        "edge": -0.027475
+        "blend_prob": 0.61095,
+        "edge": -0.02315
       }
     ],
     "value": [
@@ -120,12 +120,12 @@
         "opponent": "BOS",
         "side": "home",
         "is_home": true,
-        "american": 178,
-        "decimal": 2.78,
-        "fair_prob": 0.3486,
+        "american": 165,
+        "decimal": 2.65,
+        "fair_prob": 0.3659,
         "model_prob": 0.4585,
-        "blend_prob": 0.376075,
-        "edge": 0.027475
+        "blend_prob": 0.38905,
+        "edge": 0.02315
       }
     ]
   },
@@ -155,17 +155,17 @@
               "opponent": "ATL",
               "side": "away",
               "is_home": false,
-              "american": -205,
-              "decimal": 1.4878,
-              "fair_prob": 0.6514,
+              "american": -189,
+              "decimal": 1.5291,
+              "fair_prob": 0.6341,
               "model_prob": 0.5415,
-              "blend_prob": 0.623925,
-              "edge": -0.027475
+              "blend_prob": 0.61095,
+              "edge": -0.02315
             }
           ],
-          "decimal": 1.9228,
-          "joint_prob": 0.448992,
-          "ev": -0.136663,
+          "decimal": 1.9762,
+          "joint_prob": 0.439655,
+          "ev": -0.13115,
           "kelly": 0.0,
           "stake_fraction": 0.0
         }
