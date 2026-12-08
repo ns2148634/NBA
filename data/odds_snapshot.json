@@ -2,12 +2,51 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-07",
-  "fetched_at": "2026-12-08T02:43:35+00:00",
-  "warnings": [
-    "Pinnacle 在 2026-12-07（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：MIA @ IND、CHA @ TOR、BKN @ CHI、GSW @ NOP",
-    "本次沒有任何比賽取得 Pinnacle 賠率。"
-  ],
-  "games": []
+  "game_date": "2026-12-08",
+  "fetched_at": "2026-12-08T05:30:41+00:00",
+  "warnings": [],
+  "games": [
+    {
+      "game_id": "401937079",
+      "pinnacle_id": 1641804922,
+      "home_team": "ATL",
+      "away_team": "BOS",
+      "start_time_utc": "2026-12-09T00:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0318,
+        "home": {
+          "american": 178,
+          "decimal": 2.78,
+          "fair_prob": 0.3486
+        },
+        "away": {
+          "american": -205,
+          "decimal": 1.4878,
+          "fair_prob": 0.6514
+        }
+      }
+    },
+    {
+      "game_id": "401937080",
+      "pinnacle_id": 1641805437,
+      "home_team": "MEM",
+      "away_team": "SAS",
+      "start_time_utc": "2026-12-09T02:40:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0362,
+        "home": {
+          "american": 281,
+          "decimal": 3.81,
+          "fair_prob": 0.2533
+        },
+        "away": {
+          "american": -342,
+          "decimal": 1.2924,
+          "fair_prob": 0.7467
+        }
+      }
+    }
+  ]
 }
