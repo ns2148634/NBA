@@ -3,30 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-08",
-  "fetched_at": "2026-12-08T23:51:57+00:00",
-  "warnings": [],
+  "fetched_at": "2026-12-09T02:13:57+00:00",
+  "warnings": [
+    "Pinnacle 找不到對應賽事：BOS @ ATL"
+  ],
   "games": [
-    {
-      "game_id": "401937079",
-      "pinnacle_id": 1641804922,
-      "home_team": "ATL",
-      "away_team": "BOS",
-      "start_time_utc": "2026-12-09T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0203,
-        "home": {
-          "american": 173,
-          "decimal": 2.73,
-          "fair_prob": 0.359
-        },
-        "away": {
-          "american": -189,
-          "decimal": 1.5291,
-          "fair_prob": 0.641
-        }
-      }
-    },
     {
       "game_id": "401937080",
       "pinnacle_id": 1641805437,
@@ -35,16 +16,16 @@
       "start_time_utc": "2026-12-09T02:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0309,
+        "vig": 0.0243,
         "home": {
-          "american": 318,
-          "decimal": 4.18,
-          "fair_prob": 0.2321
+          "american": 317,
+          "decimal": 4.17,
+          "fair_prob": 0.2341
         },
         "away": {
-          "american": -380,
-          "decimal": 1.2632,
-          "fair_prob": 0.7679
+          "american": -364,
+          "decimal": 1.2747,
+          "fair_prob": 0.7659
         }
       }
     }

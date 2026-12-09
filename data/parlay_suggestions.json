@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-08",
-  "generated_at": "2026-12-08T23:51:57+00:00",
-  "odds_fetched_at": "2026-12-08T23:51:57+00:00",
+  "generated_at": "2026-12-09T02:13:57+00:00",
+  "odds_fetched_at": "2026-12-09T02:13:57+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,38 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401937079",
-      "pinnacle_id": 1641804922,
-      "side": "home",
-      "team": "ATL",
-      "opponent": "BOS",
-      "is_home": true,
-      "start_time_utc": "2026-12-09T00:10:00+00:00",
-      "decimal": 2.73,
-      "american": 173,
-      "fair_prob": 0.359,
-      "model_prob": 0.4483,
-      "blend_prob": 0.381325,
-      "edge": 0.022325,
-      "same_direction": true
-    },
-    {
-      "game_id": "401937079",
-      "pinnacle_id": 1641804922,
-      "side": "away",
-      "team": "BOS",
-      "opponent": "ATL",
-      "is_home": false,
-      "start_time_utc": "2026-12-09T00:10:00+00:00",
-      "decimal": 1.5291,
-      "american": -189,
-      "fair_prob": 0.641,
-      "model_prob": 0.5517,
-      "blend_prob": 0.618675,
-      "edge": -0.022325,
-      "same_direction": true
-    },
-    {
       "game_id": "401937080",
       "pinnacle_id": 1641805437,
       "side": "home",
@@ -59,12 +27,12 @@
       "opponent": "SAS",
       "is_home": true,
       "start_time_utc": "2026-12-09T02:40:00+00:00",
-      "decimal": 4.18,
-      "american": 318,
-      "fair_prob": 0.2321,
-      "model_prob": 0.3427,
-      "blend_prob": 0.25975,
-      "edge": 0.02765,
+      "decimal": 4.17,
+      "american": 317,
+      "fair_prob": 0.2341,
+      "model_prob": 0.3563,
+      "blend_prob": 0.26465,
+      "edge": 0.03055,
       "same_direction": true
     },
     {
@@ -75,12 +43,12 @@
       "opponent": "MEM",
       "is_home": false,
       "start_time_utc": "2026-12-09T02:40:00+00:00",
-      "decimal": 1.2632,
-      "american": -380,
-      "fair_prob": 0.7679,
-      "model_prob": 0.6573,
-      "blend_prob": 0.74025,
-      "edge": -0.02765,
+      "decimal": 1.2747,
+      "american": -364,
+      "fair_prob": 0.7659,
+      "model_prob": 0.6437,
+      "blend_prob": 0.73535,
+      "edge": -0.03055,
       "same_direction": true
     }
   ],
@@ -92,84 +60,19 @@
         "opponent": "MEM",
         "side": "away",
         "is_home": false,
-        "american": -380,
-        "decimal": 1.2632,
-        "fair_prob": 0.7679,
-        "model_prob": 0.6573,
-        "blend_prob": 0.74025,
-        "edge": -0.02765
-      },
-      {
-        "game_id": "401937079",
-        "team": "BOS",
-        "opponent": "ATL",
-        "side": "away",
-        "is_home": false,
-        "american": -189,
-        "decimal": 1.5291,
-        "fair_prob": 0.641,
-        "model_prob": 0.5517,
-        "blend_prob": 0.618675,
-        "edge": -0.022325
+        "american": -364,
+        "decimal": 1.2747,
+        "fair_prob": 0.7659,
+        "model_prob": 0.6437,
+        "blend_prob": 0.73535,
+        "edge": -0.03055
       }
     ],
-    "value": [
-      {
-        "game_id": "401937079",
-        "team": "ATL",
-        "opponent": "BOS",
-        "side": "home",
-        "is_home": true,
-        "american": 173,
-        "decimal": 2.73,
-        "fair_prob": 0.359,
-        "model_prob": 0.4483,
-        "blend_prob": 0.381325,
-        "edge": 0.022325
-      }
-    ]
+    "value": []
   },
   "suggestions": {
     "2": {
-      "safe": [
-        {
-          "mode": "safe",
-          "legs": 2,
-          "picks": [
-            {
-              "game_id": "401937080",
-              "team": "SAS",
-              "opponent": "MEM",
-              "side": "away",
-              "is_home": false,
-              "american": -380,
-              "decimal": 1.2632,
-              "fair_prob": 0.7679,
-              "model_prob": 0.6573,
-              "blend_prob": 0.74025,
-              "edge": -0.02765
-            },
-            {
-              "game_id": "401937079",
-              "team": "BOS",
-              "opponent": "ATL",
-              "side": "away",
-              "is_home": false,
-              "american": -189,
-              "decimal": 1.5291,
-              "fair_prob": 0.641,
-              "model_prob": 0.5517,
-              "blend_prob": 0.618675,
-              "edge": -0.022325
-            }
-          ],
-          "decimal": 1.9316,
-          "joint_prob": 0.457974,
-          "ev": -0.115396,
-          "kelly": 0.0,
-          "stake_fraction": 0.0
-        }
-      ],
+      "safe": [],
       "value": []
     },
     "3": {
@@ -178,8 +81,9 @@
     }
   },
   "warnings": [
-    "2 關 value：只有 1 條合格腿，湊不成 2 關。",
-    "3 關 safe：只有 2 條合格腿，湊不成 3 關。",
-    "3 關 value：只有 1 條合格腿，湊不成 3 關。"
+    "Pinnacle 找不到對應賽事：BOS @ ATL",
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }
