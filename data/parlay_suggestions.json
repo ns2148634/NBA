@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "pinnacle",
-  "game_date": "2026-12-11",
-  "generated_at": "2026-12-11T11:40:44+00:00",
-  "odds_fetched_at": "2026-12-11T11:40:44+00:00",
+  "game_date": "2026-12-12",
+  "generated_at": "2026-12-12T06:16:45+00:00",
+  "odds_fetched_at": "2026-12-12T06:16:45+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,54 +20,681 @@
   },
   "legs": [
     {
-      "game_id": "401909456",
-      "pinnacle_id": 1641925181,
+      "game_id": "401910090",
+      "pinnacle_id": 1641795270,
       "side": "home",
-      "team": "BOS",
-      "opponent": "SAS",
+      "team": "MEM",
+      "opponent": "MIL",
       "is_home": true,
-      "start_time_utc": "2026-12-12T01:10:00+00:00",
-      "decimal": 2.1,
-      "american": 110,
-      "fair_prob": 0.4642,
-      "model_prob": 0.5086,
-      "blend_prob": 0.4753,
-      "edge": 0.0111,
+      "start_time_utc": "2026-12-12T22:10:00+00:00",
+      "decimal": 1.2571,
+      "american": -389,
+      "fair_prob": 0.7671,
+      "model_prob": 0.8471,
+      "blend_prob": 0.7871,
+      "edge": 0.02,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910090",
+      "pinnacle_id": 1641795270,
+      "side": "away",
+      "team": "MIL",
+      "opponent": "MEM",
+      "is_home": false,
+      "start_time_utc": "2026-12-12T22:10:00+00:00",
+      "decimal": 4.14,
+      "american": 314,
+      "fair_prob": 0.2329,
+      "model_prob": 0.1529,
+      "blend_prob": 0.2129,
+      "edge": -0.02,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910091",
+      "pinnacle_id": 1641415919,
+      "side": "home",
+      "team": "WAS",
+      "opponent": "CHA",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T00:10:00+00:00",
+      "decimal": 1.9259,
+      "american": -108,
+      "fair_prob": 0.5046,
+      "model_prob": 0.6201,
+      "blend_prob": 0.533475,
+      "edge": 0.028875,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910091",
+      "pinnacle_id": 1641415919,
+      "side": "away",
+      "team": "CHA",
+      "opponent": "WAS",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T00:10:00+00:00",
+      "decimal": 1.9615,
+      "american": -104,
+      "fair_prob": 0.4954,
+      "model_prob": 0.3799,
+      "blend_prob": 0.466525,
+      "edge": -0.028875,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910092",
+      "pinnacle_id": 1641423805,
+      "side": "home",
+      "team": "PHI",
+      "opponent": "ORL",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T00:40:00+00:00",
+      "decimal": 1.6944,
+      "american": -144,
+      "fair_prob": 0.5726,
+      "model_prob": 0.5388,
+      "blend_prob": 0.56415,
+      "edge": -0.00845,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910092",
+      "pinnacle_id": 1641423805,
+      "side": "away",
+      "team": "ORL",
+      "opponent": "PHI",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T00:40:00+00:00",
+      "decimal": 2.27,
+      "american": 127,
+      "fair_prob": 0.4274,
+      "model_prob": 0.4612,
+      "blend_prob": 0.43585,
+      "edge": 0.00845,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910093",
+      "pinnacle_id": 1641423806,
+      "side": "home",
+      "team": "CLE",
+      "opponent": "GSW",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T01:10:00+00:00",
+      "decimal": 1.7042,
+      "american": -142,
+      "fair_prob": 0.5701,
+      "model_prob": 0.409,
+      "blend_prob": 0.529825,
+      "edge": -0.040275,
       "same_direction": false
     },
     {
-      "game_id": "401909456",
-      "pinnacle_id": 1641925181,
+      "game_id": "401910093",
+      "pinnacle_id": 1641423806,
       "side": "away",
-      "team": "SAS",
-      "opponent": "BOS",
+      "team": "GSW",
+      "opponent": "CLE",
       "is_home": false,
-      "start_time_utc": "2026-12-12T01:10:00+00:00",
-      "decimal": 1.8197,
-      "american": -122,
-      "fair_prob": 0.5358,
-      "model_prob": 0.4914,
-      "blend_prob": 0.5247,
-      "edge": -0.0111,
+      "start_time_utc": "2026-12-13T01:10:00+00:00",
+      "decimal": 2.26,
+      "american": 126,
+      "fair_prob": 0.4299,
+      "model_prob": 0.591,
+      "blend_prob": 0.470175,
+      "edge": 0.040275,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910094",
+      "pinnacle_id": 1641423807,
+      "side": "home",
+      "team": "MIA",
+      "opponent": "NYK",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T01:40:00+00:00",
+      "decimal": 1.7634,
+      "american": -131,
+      "fair_prob": 0.5505,
+      "model_prob": 0.7313,
+      "blend_prob": 0.5957,
+      "edge": 0.0452,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910094",
+      "pinnacle_id": 1641423807,
+      "side": "away",
+      "team": "NYK",
+      "opponent": "MIA",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T01:40:00+00:00",
+      "decimal": 2.16,
+      "american": 116,
+      "fair_prob": 0.4495,
+      "model_prob": 0.2687,
+      "blend_prob": 0.4043,
+      "edge": -0.0452,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910095",
+      "pinnacle_id": 1641413666,
+      "side": "home",
+      "team": "PHX",
+      "opponent": "MIN",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T02:10:00+00:00",
+      "decimal": 2.07,
+      "american": 107,
+      "fair_prob": 0.4687,
+      "model_prob": 0.391,
+      "blend_prob": 0.449275,
+      "edge": -0.019425,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910095",
+      "pinnacle_id": 1641413666,
+      "side": "away",
+      "team": "MIN",
+      "opponent": "PHX",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T02:10:00+00:00",
+      "decimal": 1.8264,
+      "american": -121,
+      "fair_prob": 0.5313,
+      "model_prob": 0.609,
+      "blend_prob": 0.550725,
+      "edge": 0.019425,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910096",
+      "pinnacle_id": 1641423808,
+      "side": "home",
+      "team": "UTA",
+      "opponent": "DEN",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T02:40:00+00:00",
+      "decimal": 2.86,
+      "american": 186,
+      "fair_prob": 0.3387,
+      "model_prob": 0.6042,
+      "blend_prob": 0.405075,
+      "edge": 0.066375,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910096",
+      "pinnacle_id": 1641423808,
+      "side": "away",
+      "team": "DEN",
+      "opponent": "UTA",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T02:40:00+00:00",
+      "decimal": 1.4651,
+      "american": -215,
+      "fair_prob": 0.6613,
+      "model_prob": 0.3958,
+      "blend_prob": 0.594925,
+      "edge": -0.066375,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910097",
+      "pinnacle_id": 1641423810,
+      "side": "home",
+      "team": "POR",
+      "opponent": "ATL",
+      "is_home": true,
+      "start_time_utc": "2026-12-13T03:10:00+00:00",
+      "decimal": 1.8929,
+      "american": -112,
+      "fair_prob": 0.5138,
+      "model_prob": 0.4963,
+      "blend_prob": 0.509425,
+      "edge": -0.004375,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910097",
+      "pinnacle_id": 1641423810,
+      "side": "away",
+      "team": "ATL",
+      "opponent": "POR",
+      "is_home": false,
+      "start_time_utc": "2026-12-13T03:10:00+00:00",
+      "decimal": 2.0,
+      "american": -100,
+      "fair_prob": 0.4862,
+      "model_prob": 0.5037,
+      "blend_prob": 0.490575,
+      "edge": 0.004375,
       "same_direction": false
     }
   ],
   "candidates": {
-    "safe": [],
-    "value": []
+    "safe": [
+      {
+        "game_id": "401910090",
+        "team": "MEM",
+        "opponent": "MIL",
+        "side": "home",
+        "is_home": true,
+        "american": -389,
+        "decimal": 1.2571,
+        "fair_prob": 0.7671,
+        "model_prob": 0.8471,
+        "blend_prob": 0.7871,
+        "edge": 0.02
+      },
+      {
+        "game_id": "401910092",
+        "team": "PHI",
+        "opponent": "ORL",
+        "side": "home",
+        "is_home": true,
+        "american": -144,
+        "decimal": 1.6944,
+        "fair_prob": 0.5726,
+        "model_prob": 0.5388,
+        "blend_prob": 0.56415,
+        "edge": -0.00845
+      },
+      {
+        "game_id": "401910094",
+        "team": "MIA",
+        "opponent": "NYK",
+        "side": "home",
+        "is_home": true,
+        "american": -131,
+        "decimal": 1.7634,
+        "fair_prob": 0.5505,
+        "model_prob": 0.7313,
+        "blend_prob": 0.5957,
+        "edge": 0.0452
+      }
+    ],
+    "value": [
+      {
+        "game_id": "401910094",
+        "team": "MIA",
+        "opponent": "NYK",
+        "side": "home",
+        "is_home": true,
+        "american": -131,
+        "decimal": 1.7634,
+        "fair_prob": 0.5505,
+        "model_prob": 0.7313,
+        "blend_prob": 0.5957,
+        "edge": 0.0452
+      },
+      {
+        "game_id": "401910091",
+        "team": "WAS",
+        "opponent": "CHA",
+        "side": "home",
+        "is_home": true,
+        "american": -108,
+        "decimal": 1.9259,
+        "fair_prob": 0.5046,
+        "model_prob": 0.6201,
+        "blend_prob": 0.533475,
+        "edge": 0.028875
+      },
+      {
+        "game_id": "401910090",
+        "team": "MEM",
+        "opponent": "MIL",
+        "side": "home",
+        "is_home": true,
+        "american": -389,
+        "decimal": 1.2571,
+        "fair_prob": 0.7671,
+        "model_prob": 0.8471,
+        "blend_prob": 0.7871,
+        "edge": 0.02
+      }
+    ]
   },
   "suggestions": {
     "2": {
-      "safe": [],
-      "value": []
+      "safe": [
+        {
+          "mode": "safe",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            },
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            }
+          ],
+          "decimal": 2.2168,
+          "joint_prob": 0.468875,
+          "ev": 0.039389,
+          "kelly": 0.032372,
+          "stake_fraction": 0.008093
+        },
+        {
+          "mode": "safe",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            },
+            {
+              "game_id": "401910092",
+              "team": "PHI",
+              "opponent": "ORL",
+              "side": "home",
+              "is_home": true,
+              "american": -144,
+              "decimal": 1.6944,
+              "fair_prob": 0.5726,
+              "model_prob": 0.5388,
+              "blend_prob": 0.56415,
+              "edge": -0.00845
+            }
+          ],
+          "decimal": 2.13,
+          "joint_prob": 0.444042,
+          "ev": -0.054176,
+          "kelly": 0.0,
+          "stake_fraction": 0.0
+        },
+        {
+          "mode": "safe",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910092",
+              "team": "PHI",
+              "opponent": "ORL",
+              "side": "home",
+              "is_home": true,
+              "american": -144,
+              "decimal": 1.6944,
+              "fair_prob": 0.5726,
+              "model_prob": 0.5388,
+              "blend_prob": 0.56415,
+              "edge": -0.00845
+            },
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            }
+          ],
+          "decimal": 2.9879,
+          "joint_prob": 0.336064,
+          "ev": 0.004128,
+          "kelly": 0.002076,
+          "stake_fraction": 0.000519
+        }
+      ],
+      "value": [
+        {
+          "mode": "value",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            },
+            {
+              "game_id": "401910091",
+              "team": "WAS",
+              "opponent": "CHA",
+              "side": "home",
+              "is_home": true,
+              "american": -108,
+              "decimal": 1.9259,
+              "fair_prob": 0.5046,
+              "model_prob": 0.6201,
+              "blend_prob": 0.533475,
+              "edge": 0.028875
+            }
+          ],
+          "decimal": 3.3961,
+          "joint_prob": 0.317791,
+          "ev": 0.07926,
+          "kelly": 0.033078,
+          "stake_fraction": 0.00827
+        },
+        {
+          "mode": "value",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            },
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            }
+          ],
+          "decimal": 2.2168,
+          "joint_prob": 0.468875,
+          "ev": 0.039389,
+          "kelly": 0.032372,
+          "stake_fraction": 0.008093
+        },
+        {
+          "mode": "value",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910091",
+              "team": "WAS",
+              "opponent": "CHA",
+              "side": "home",
+              "is_home": true,
+              "american": -108,
+              "decimal": 1.9259,
+              "fair_prob": 0.5046,
+              "model_prob": 0.6201,
+              "blend_prob": 0.533475,
+              "edge": 0.028875
+            },
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            }
+          ],
+          "decimal": 2.421,
+          "joint_prob": 0.419898,
+          "ev": 0.016594,
+          "kelly": 0.011677,
+          "stake_fraction": 0.002919
+        }
+      ]
     },
     "3": {
-      "safe": [],
-      "value": []
+      "safe": [
+        {
+          "mode": "safe",
+          "legs": 3,
+          "picks": [
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            },
+            {
+              "game_id": "401910092",
+              "team": "PHI",
+              "opponent": "ORL",
+              "side": "home",
+              "is_home": true,
+              "american": -144,
+              "decimal": 1.6944,
+              "fair_prob": 0.5726,
+              "model_prob": 0.5388,
+              "blend_prob": 0.56415,
+              "edge": -0.00845
+            },
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            }
+          ],
+          "decimal": 3.7561,
+          "joint_prob": 0.264516,
+          "ev": -0.006452,
+          "kelly": 0.0,
+          "stake_fraction": 0.0
+        }
+      ],
+      "value": [
+        {
+          "mode": "value",
+          "legs": 3,
+          "picks": [
+            {
+              "game_id": "401910094",
+              "team": "MIA",
+              "opponent": "NYK",
+              "side": "home",
+              "is_home": true,
+              "american": -131,
+              "decimal": 1.7634,
+              "fair_prob": 0.5505,
+              "model_prob": 0.7313,
+              "blend_prob": 0.5957,
+              "edge": 0.0452
+            },
+            {
+              "game_id": "401910091",
+              "team": "WAS",
+              "opponent": "CHA",
+              "side": "home",
+              "is_home": true,
+              "american": -108,
+              "decimal": 1.9259,
+              "fair_prob": 0.5046,
+              "model_prob": 0.6201,
+              "blend_prob": 0.533475,
+              "edge": 0.028875
+            },
+            {
+              "game_id": "401910090",
+              "team": "MEM",
+              "opponent": "MIL",
+              "side": "home",
+              "is_home": true,
+              "american": -389,
+              "decimal": 1.2571,
+              "fair_prob": 0.7671,
+              "model_prob": 0.8471,
+              "blend_prob": 0.7871,
+              "edge": 0.02
+            }
+          ],
+          "decimal": 4.2693,
+          "joint_prob": 0.250133,
+          "ev": 0.067889,
+          "kelly": 0.020766,
+          "stake_fraction": 0.005191
+        }
+      ]
     }
   },
-  "warnings": [
-    "safe 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
-    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。"
-  ]
+  "warnings": []
 }
