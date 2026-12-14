@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-14",
-  "generated_at": "2026-12-14T06:53:42+00:00",
-  "generated_at_taipei": "2026-12-14T14:53:42+08:00",
+  "generated_at": "2026-12-14T10:05:17+00:00",
+  "generated_at_taipei": "2026-12-14T18:05:17+08:00",
   "ratings_generated_at": "2026-12-13T22:37:01+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-14T01:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45AM.pdf",
+    "report_timestamp_et": "2026-12-14T05:00-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_00AM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（493 人）。"
     ]
@@ -139,9 +139,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1026
+      "lead_time_minutes": 835
     },
     {
       "game_id": "401910105",
@@ -183,9 +183,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1026
+      "lead_time_minutes": 835
     },
     {
       "game_id": "401910106",
@@ -346,9 +346,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1026
+      "lead_time_minutes": 835
     },
     {
       "game_id": "401910107",
@@ -443,9 +443,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1056
+      "lead_time_minutes": 865
     },
     {
       "game_id": "401910108",
@@ -501,9 +501,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1086
+      "lead_time_minutes": 895
     },
     {
       "game_id": "401910109",
@@ -716,9 +716,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1086
+      "lead_time_minutes": 895
     },
     {
       "game_id": "401910110",
@@ -892,9 +892,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1086
+      "lead_time_minutes": 895
     },
     {
       "game_id": "401910111",
@@ -976,9 +976,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1116
+      "lead_time_minutes": 925
     },
     {
       "game_id": "401910112",
@@ -1152,9 +1152,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1146
+      "lead_time_minutes": 955
     },
     {
       "game_id": "401910113",
@@ -1354,9 +1354,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1146
+      "lead_time_minutes": 955
     },
     {
       "game_id": "401910114",
@@ -1412,9 +1412,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.55
       },
-      "generated_at": "2026-12-14T06:53:42+00:00",
+      "generated_at": "2026-12-14T10:05:17+00:00",
       "post_game": false,
-      "lead_time_minutes": 1206
+      "lead_time_minutes": 1015
     }
   ]
 }
