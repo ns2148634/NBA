@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-15",
-  "generated_at": "2026-12-15T13:07:00+00:00",
-  "odds_fetched_at": "2026-12-15T13:07:00+00:00",
+  "generated_at": "2026-12-15T16:07:50+00:00",
+  "odds_fetched_at": "2026-12-15T16:07:50+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -27,12 +27,12 @@
       "opponent": "SAS",
       "is_home": true,
       "start_time_utc": "2026-12-16T01:10:00+00:00",
-      "decimal": 2.63,
-      "american": 163,
-      "fair_prob": 0.3685,
+      "decimal": 2.66,
+      "american": 166,
+      "fair_prob": 0.3663,
       "model_prob": 0.1937,
-      "blend_prob": 0.3248,
-      "edge": -0.0437,
+      "blend_prob": 0.32315,
+      "edge": -0.04315,
       "same_direction": true
     },
     {
@@ -43,12 +43,12 @@
       "opponent": "CLE",
       "is_home": false,
       "start_time_utc": "2026-12-16T01:10:00+00:00",
-      "decimal": 1.5348,
-      "american": -187,
-      "fair_prob": 0.6315,
+      "decimal": 1.5376,
+      "american": -186,
+      "fair_prob": 0.6337,
       "model_prob": 0.8063,
-      "blend_prob": 0.6752,
-      "edge": 0.0437,
+      "blend_prob": 0.67685,
+      "edge": 0.04315,
       "same_direction": true
     },
     {
@@ -59,12 +59,12 @@
       "opponent": "DEN",
       "is_home": true,
       "start_time_utc": "2026-12-16T04:10:00+00:00",
-      "decimal": 2.1,
-      "american": 110,
-      "fair_prob": 0.4624,
+      "decimal": 2.15,
+      "american": 115,
+      "fair_prob": 0.454,
       "model_prob": 0.5461,
-      "blend_prob": 0.483325,
-      "edge": 0.020925,
+      "blend_prob": 0.477025,
+      "edge": 0.023025,
       "same_direction": false
     },
     {
@@ -75,12 +75,12 @@
       "opponent": "POR",
       "is_home": false,
       "start_time_utc": "2026-12-16T04:10:00+00:00",
-      "decimal": 1.8065,
-      "american": -124,
-      "fair_prob": 0.5376,
+      "decimal": 1.7874,
+      "american": -127,
+      "fair_prob": 0.546,
       "model_prob": 0.4539,
-      "blend_prob": 0.516675,
-      "edge": -0.020925,
+      "blend_prob": 0.522975,
+      "edge": -0.023025,
       "same_direction": false
     }
   ],
@@ -92,12 +92,12 @@
         "opponent": "CLE",
         "side": "away",
         "is_home": false,
-        "american": -187,
-        "decimal": 1.5348,
-        "fair_prob": 0.6315,
+        "american": -186,
+        "decimal": 1.5376,
+        "fair_prob": 0.6337,
         "model_prob": 0.8063,
-        "blend_prob": 0.6752,
-        "edge": 0.0437
+        "blend_prob": 0.67685,
+        "edge": 0.04315
       }
     ],
     "value": [
@@ -107,12 +107,12 @@
         "opponent": "CLE",
         "side": "away",
         "is_home": false,
-        "american": -187,
-        "decimal": 1.5348,
-        "fair_prob": 0.6315,
+        "american": -186,
+        "decimal": 1.5376,
+        "fair_prob": 0.6337,
         "model_prob": 0.8063,
-        "blend_prob": 0.6752,
-        "edge": 0.0437
+        "blend_prob": 0.67685,
+        "edge": 0.04315
       }
     ]
   },
