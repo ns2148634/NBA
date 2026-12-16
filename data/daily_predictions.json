@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-16",
-  "generated_at": "2026-12-16T09:55:54+00:00",
-  "generated_at_taipei": "2026-12-16T17:55:54+08:00",
-  "ratings_generated_at": "2026-12-16T02:49:30+00:00",
+  "generated_at": "2026-12-16T21:28:44+00:00",
+  "generated_at_taipei": "2026-12-17T05:28:44+08:00",
+  "ratings_generated_at": "2026-12-16T17:47:15+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-16T04:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45AM.pdf",
+    "report_timestamp_et": "2026-12-16T16:15-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_15PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（498 人）。"
     ]
@@ -35,36 +35,36 @@
       "away_team_name": "Washington Wizards",
       "home_rating": 60.71,
       "away_rating": 42.45,
-      "home_injury_deduction": 1.53,
-      "away_injury_deduction": 1.57,
-      "home_effective_rating": 59.18,
-      "away_effective_rating": 40.88,
+      "home_injury_deduction": 1.7,
+      "away_injury_deduction": 1.16,
+      "home_effective_rating": 59.01,
+      "away_effective_rating": 41.29,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 20.9,
-      "predicted_home_score": 116.4,
-      "predicted_away_score": 95.5,
-      "predicted_total": 211.8,
-      "home_win_prob": 0.9592,
-      "away_win_prob": 0.0408,
+      "predicted_margin": 20.32,
+      "predicted_home_score": 116.1,
+      "predicted_away_score": 95.8,
+      "predicted_total": 211.9,
+      "home_win_prob": 0.9548,
+      "away_win_prob": 0.0452,
       "predicted_winner": "BOS",
       "predicted_winner_name": "Boston Celtics",
       "confidence": "high",
       "home_injuries": [
         {
           "player": "White, Derrick",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Rest",
           "category": "rest",
           "source": "nbainjuries",
-          "severity": 0.75,
+          "severity": 1.0,
           "impact_share": 0.1323,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 1.03
+          "deduction": 1.38
         },
         {
           "player": "Williams, Amari",
@@ -78,19 +78,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Pritchard, Payton",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Personal Reasons",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.1102,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.17
         },
         {
           "player": "Mitchell, Dillon",
@@ -119,19 +106,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.54
-        },
-        {
-          "player": "Sarr, Alex",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Foot Inflammation / Soreness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0866,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.41
         },
         {
           "player": "Vukcevic, Tristan",
@@ -166,9 +140,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 844
+      "lead_time_minutes": 151
     },
     {
       "game_id": "401910118",
@@ -194,9 +168,9 @@
       "home_b2b": false,
       "away_b2b": false,
       "predicted_margin": 4.24,
-      "predicted_home_score": 107.4,
+      "predicted_home_score": 107.3,
       "predicted_away_score": 103.1,
-      "predicted_total": 210.5,
+      "predicted_total": 210.4,
       "home_win_prob": 0.6381,
       "away_win_prob": 0.3619,
       "predicted_winner": "CHA",
@@ -355,9 +329,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 844
+      "lead_time_minutes": 151
     },
     {
       "game_id": "401910119",
@@ -374,20 +348,20 @@
       "away_team_name": "Phoenix Suns",
       "home_rating": 52.77,
       "away_rating": 47.45,
-      "home_injury_deduction": 3.95,
+      "home_injury_deduction": 4.34,
       "away_injury_deduction": 1.62,
-      "home_effective_rating": 48.82,
+      "home_effective_rating": 48.43,
       "away_effective_rating": 45.83,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 5.59,
-      "predicted_home_score": 110.9,
-      "predicted_away_score": 105.3,
-      "predicted_total": 216.1,
-      "home_win_prob": 0.6793,
-      "away_win_prob": 0.3207,
+      "predicted_margin": 5.2,
+      "predicted_home_score": 110.6,
+      "predicted_away_score": 105.4,
+      "predicted_total": 215.9,
+      "home_win_prob": 0.6676,
+      "away_win_prob": 0.3324,
       "predicted_winner": "DET",
       "predicted_winner_name": "Detroit Pistons",
       "confidence": "medium",
@@ -417,6 +391,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.85
+        },
+        {
+          "player": "Joe, Isaiah",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Illness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0833,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.39
         },
         {
           "player": "Green, Javonte",
@@ -531,9 +518,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 844
+      "lead_time_minutes": 151
     },
     {
       "game_id": "401910120",
@@ -551,19 +538,19 @@
       "home_rating": 52.34,
       "away_rating": 50.52,
       "home_injury_deduction": 1.72,
-      "away_injury_deduction": 1.29,
+      "away_injury_deduction": 2.18,
       "home_effective_rating": 50.62,
-      "away_effective_rating": 49.23,
+      "away_effective_rating": 48.34,
       "home_rest_days": 2,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 4.24,
-      "predicted_home_score": 115.6,
-      "predicted_away_score": 111.4,
-      "predicted_total": 227.0,
-      "home_win_prob": 0.6381,
-      "away_win_prob": 0.3619,
+      "predicted_margin": 5.13,
+      "predicted_home_score": 115.8,
+      "predicted_away_score": 110.7,
+      "predicted_total": 226.5,
+      "home_win_prob": 0.6655,
+      "away_win_prob": 0.3345,
       "predicted_winner": "IND",
       "predicted_winner_name": "Indiana Pacers",
       "confidence": "medium",
@@ -623,6 +610,19 @@
       ],
       "away_injuries": [
         {
+          "player": "Curry, Stephen",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Right Elbow Inflammation / Soreness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.1896,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.89
+        },
+        {
           "player": "Green, Draymond",
           "status": "questionable",
           "status_raw": "Questionable",
@@ -681,9 +681,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 844
+      "lead_time_minutes": 151
     },
     {
       "game_id": "401910121",
@@ -699,21 +699,21 @@
       "away_team": "CLE",
       "away_team_name": "Cleveland Cavaliers",
       "home_rating": 55.18,
-      "away_rating": 41.62,
+      "away_rating": 42.04,
       "home_injury_deduction": 4.73,
-      "away_injury_deduction": 0.0,
+      "away_injury_deduction": 0.35,
       "home_effective_rating": 50.45,
-      "away_effective_rating": 41.62,
+      "away_effective_rating": 41.69,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": 12.63,
-      "predicted_home_score": 117.8,
-      "predicted_away_score": 105.1,
-      "predicted_total": 222.9,
-      "home_win_prob": 0.8537,
-      "away_win_prob": 0.1463,
+      "predicted_margin": 12.56,
+      "predicted_home_score": 117.6,
+      "predicted_away_score": 105.0,
+      "predicted_total": 222.6,
+      "home_win_prob": 0.8524,
+      "away_win_prob": 0.1476,
       "predicted_winner": "ORL",
       "predicted_winner_name": "Orlando Magic",
       "confidence": "high",
@@ -784,16 +784,69 @@
           "deduction": 0.31
         }
       ],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "player": "Tomlin, Nae'Qwan",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Low Back Stress Reaction",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
+          "player": "Austin, Zack",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0031,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.03
+        },
+        {
+          "player": "Diop, Khalifa",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - On Assignment",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0001,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.0
+        },
+        {
+          "player": "Udeh Jr., Ernest",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0002,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.0
+        }
+      ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
         "away_rest_adjustment": -1.2,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 844
+      "lead_time_minutes": 151
     },
     {
       "game_id": "401910122",
@@ -810,23 +863,23 @@
       "away_team_name": "Dallas Mavericks",
       "home_rating": 47.22,
       "away_rating": 54.35,
-      "home_injury_deduction": 1.79,
-      "away_injury_deduction": 2.5,
-      "home_effective_rating": 45.43,
-      "away_effective_rating": 51.85,
+      "home_injury_deduction": 1.63,
+      "away_injury_deduction": 2.09,
+      "home_effective_rating": 45.59,
+      "away_effective_rating": 52.26,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -3.82,
+      "predicted_margin": -4.07,
       "predicted_home_score": 110.3,
-      "predicted_away_score": 114.1,
-      "predicted_total": 224.4,
-      "home_win_prob": 0.3751,
-      "away_win_prob": 0.6249,
+      "predicted_away_score": 114.4,
+      "predicted_total": 224.6,
+      "home_win_prob": 0.3672,
+      "away_win_prob": 0.6328,
       "predicted_winner": "DAL",
       "predicted_winner_name": "Dallas Mavericks",
-      "confidence": "low",
+      "confidence": "medium",
       "home_injuries": [
         {
           "player": "Traore, Nolan",
@@ -868,19 +921,6 @@
           "deduction": 0.31
         },
         {
-          "player": "Sharpe, Day'Ron",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Left Knee Soreness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.1022,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.16
-        },
-        {
           "player": "Saraf, Ben",
           "status": "out",
           "status_raw": "Out",
@@ -910,29 +950,16 @@
       "away_injuries": [
         {
           "player": "Washington, P.J.",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Left Fourth Finger Sprain",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.75,
+          "severity": 1.0,
           "impact_share": 0.1219,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.95
-        },
-        {
-          "player": "Irving, Kyrie",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Thumb Splint",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1711,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.8
+          "deduction": 1.27
         },
         {
           "player": "Biberovic, Tarik",
@@ -962,25 +989,38 @@
         },
         {
           "player": "de Larrea, Sergio",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Knee Sprain",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.75,
+          "severity": 1.0,
           "impact_share": 0.0156,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.12
+          "deduction": 0.16
+        },
+        {
+          "player": "Lawal, Tobi",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Ankle Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0024,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.03
         },
         {
           "player": "Howard, Jett",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Knee Sprain",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.0013,
           "matched": true,
           "match_score": 1.0,
@@ -993,9 +1033,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 874
+      "lead_time_minutes": 181
     },
     {
       "game_id": "401910123",
@@ -1011,24 +1051,24 @@
       "away_team": "SAS",
       "away_team_name": "San Antonio Spurs",
       "home_rating": 50.69,
-      "away_rating": 57.38,
-      "home_injury_deduction": 2.03,
-      "away_injury_deduction": 0.0,
-      "home_effective_rating": 48.66,
-      "away_effective_rating": 57.38,
+      "away_rating": 56.79,
+      "home_injury_deduction": 2.18,
+      "away_injury_deduction": 4.47,
+      "home_effective_rating": 48.51,
+      "away_effective_rating": 52.32,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -4.92,
-      "predicted_home_score": 107.8,
-      "predicted_away_score": 112.7,
-      "predicted_total": 220.4,
-      "home_win_prob": 0.3409,
-      "away_win_prob": 0.6591,
+      "predicted_margin": -0.01,
+      "predicted_home_score": 109.2,
+      "predicted_away_score": 109.2,
+      "predicted_total": 218.4,
+      "home_win_prob": 0.4997,
+      "away_win_prob": 0.5003,
       "predicted_winner": "SAS",
       "predicted_winner_name": "San Antonio Spurs",
-      "confidence": "medium",
+      "confidence": "low",
       "home_injuries": [
         {
           "player": "Leonard, Kawhi",
@@ -1070,6 +1110,19 @@
           "deduction": 0.29
         },
         {
+          "player": "Battle, Jamison",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Low Back Tightness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0385,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.18
+        },
+        {
           "player": "Jackson-Davis, Trayce",
           "status": "out",
           "status_raw": "Out",
@@ -1084,16 +1137,16 @@
         },
         {
           "player": "Smith, Malachi",
-          "status": "out",
-          "status_raw": "Out",
+          "status": "questionable",
+          "status_raw": "Questionable",
           "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 1.0,
+          "severity": 0.45,
           "impact_share": 0.0062,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.06
+          "deduction": 0.03
         },
         {
           "player": "Bradley, Jaden",
@@ -1109,16 +1162,108 @@
           "deduction": 0.02
         }
       ],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "player": "Wembanyama, Victor",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Right Glute Contusion",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.2559,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.2
+        },
+        {
+          "player": "Fox, De'Aaron",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1038,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.08
+        },
+        {
+          "player": "Harper, Dylan",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Right Ankle Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.1297,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.61
+        },
+        {
+          "player": "Johnson, Keldon",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0556,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.58
+        },
+        {
+          "player": "Harris, Tobias",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Calf Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0463,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.48
+        },
+        {
+          "player": "Quaintance, Jayden",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Knee Surgery",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
+          "player": "Kornet, Luke",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Personal Reasons",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0209,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.22
+        }
+      ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
         "away_rest_adjustment": -1.2,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 874
+      "lead_time_minutes": 181
     },
     {
       "game_id": "401910124",
@@ -1135,20 +1280,20 @@
       "away_team_name": "Utah Jazz",
       "home_rating": 46.82,
       "away_rating": 46.83,
-      "home_injury_deduction": 1.97,
+      "home_injury_deduction": 1.87,
       "away_injury_deduction": 2.1,
-      "home_effective_rating": 44.85,
+      "home_effective_rating": 44.95,
       "away_effective_rating": 44.73,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 2.72,
-      "predicted_home_score": 118.0,
+      "predicted_margin": 2.82,
+      "predicted_home_score": 118.1,
       "predicted_away_score": 115.3,
       "predicted_total": 233.3,
-      "home_win_prob": 0.5897,
-      "away_win_prob": 0.4103,
+      "home_win_prob": 0.5929,
+      "away_win_prob": 0.4071,
       "predicted_winner": "CHI",
       "predicted_winner_name": "Chicago Bulls",
       "confidence": "low",
@@ -1191,19 +1336,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.15
-        },
-        {
-          "player": "Miller, Leonard",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Illness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0223,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.1
         }
       ],
       "away_injuries": [
@@ -1279,9 +1411,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 904
+      "lead_time_minutes": 211
     },
     {
       "game_id": "401910125",
@@ -1299,19 +1431,19 @@
       "home_rating": 55.9,
       "away_rating": 54.68,
       "home_injury_deduction": 3.8,
-      "away_injury_deduction": 0.11,
+      "away_injury_deduction": 0.0,
       "home_effective_rating": 52.1,
-      "away_effective_rating": 54.57,
+      "away_effective_rating": 54.68,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 0.13,
-      "predicted_home_score": 116.8,
-      "predicted_away_score": 116.6,
+      "predicted_margin": 0.02,
+      "predicted_home_score": 116.7,
+      "predicted_away_score": 116.7,
       "predicted_total": 233.4,
-      "home_win_prob": 0.5043,
-      "away_win_prob": 0.4957,
+      "home_win_prob": 0.5007,
+      "away_win_prob": 0.4993,
       "predicted_winner": "MEM",
       "predicted_winner_name": "Memphis Grizzlies",
       "confidence": "low",
@@ -1382,30 +1514,16 @@
           "deduction": 0.01
         }
       ],
-      "away_injuries": [
-        {
-          "player": "Jovic, Nikola",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Elbow Inflammation / Soreness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0245,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.11
-        }
-      ],
+      "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 904
+      "lead_time_minutes": 211
     },
     {
       "game_id": "401910126",
@@ -1433,7 +1551,7 @@
       "predicted_margin": -2.3,
       "predicted_home_score": 110.6,
       "predicted_away_score": 112.9,
-      "predicted_total": 223.6,
+      "predicted_total": 223.5,
       "home_win_prob": 0.424,
       "away_win_prob": 0.576,
       "predicted_winner": "NYK",
@@ -1566,9 +1684,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 904
+      "lead_time_minutes": 211
     },
     {
       "game_id": "401910127",
@@ -1586,19 +1704,19 @@
       "home_rating": 51.59,
       "away_rating": 39.05,
       "home_injury_deduction": 3.26,
-      "away_injury_deduction": 1.27,
+      "away_injury_deduction": 0.8,
       "home_effective_rating": 48.33,
-      "away_effective_rating": 37.78,
+      "away_effective_rating": 38.25,
       "home_rest_days": 2,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 13.15,
-      "predicted_home_score": 117.2,
-      "predicted_away_score": 104.1,
-      "predicted_total": 221.3,
-      "home_win_prob": 0.8634,
-      "away_win_prob": 0.1366,
+      "predicted_margin": 12.68,
+      "predicted_home_score": 117.1,
+      "predicted_away_score": 104.4,
+      "predicted_total": 221.5,
+      "home_win_prob": 0.8547,
+      "away_win_prob": 0.1453,
       "predicted_winner": "OKC",
       "predicted_winner_name": "Oklahoma City Thunder",
       "confidence": "high",
@@ -1671,19 +1789,6 @@
       ],
       "away_injuries": [
         {
-          "player": "Murray, Keegan",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Ankle Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1001,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.47
-        },
-        {
           "player": "Pedulla, Sean",
           "status": "out",
           "status_raw": "Out",
@@ -1729,9 +1834,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 904
+      "lead_time_minutes": 211
     },
     {
       "game_id": "401910128",
@@ -1749,19 +1854,19 @@
       "home_rating": 57.03,
       "away_rating": 39.94,
       "home_injury_deduction": 1.61,
-      "away_injury_deduction": 3.35,
+      "away_injury_deduction": 3.9,
       "home_effective_rating": 55.42,
-      "away_effective_rating": 36.59,
+      "away_effective_rating": 36.04,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 21.43,
-      "predicted_home_score": 126.1,
-      "predicted_away_score": 104.7,
-      "predicted_total": 230.7,
-      "home_win_prob": 0.9629,
-      "away_win_prob": 0.0371,
+      "predicted_margin": 21.98,
+      "predicted_home_score": 126.2,
+      "predicted_away_score": 104.2,
+      "predicted_total": 230.4,
+      "home_win_prob": 0.9665,
+      "away_win_prob": 0.0335,
       "predicted_winner": "HOU",
       "predicted_winner_name": "Houston Rockets",
       "confidence": "high",
@@ -1834,6 +1939,19 @@
           "deduction": 0.99
         },
         {
+          "player": "Kuzma, Kyle",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Right Adductor Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.1057,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.49
+        },
+        {
           "player": "Jakucionis, Kasparas",
           "status": "out",
           "status_raw": "Out",
@@ -1847,6 +1965,19 @@
           "deduction": 0.46
         },
         {
+          "player": "Ament, Nate",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Lumbar Spine Spasm",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0387,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.4
+        },
+        {
           "player": "Jones, Kam",
           "status": "out",
           "status_raw": "Out",
@@ -1858,32 +1989,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Ament, Nate",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Lumbar Spine Spasm",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0387,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.18
-        },
-        {
-          "player": "Kuzma, Kyle",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Right Adductor Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.1057,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.16
         },
         {
           "player": "Markovic, Bogoljub",
@@ -1905,9 +2010,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 934
+      "lead_time_minutes": 241
     },
     {
       "game_id": "401910129",
@@ -1924,23 +2029,23 @@
       "away_team_name": "Los Angeles Lakers",
       "home_rating": 57.38,
       "away_rating": 53.9,
-      "home_injury_deduction": 3.28,
+      "home_injury_deduction": 3.78,
       "away_injury_deduction": 1.36,
-      "home_effective_rating": 54.1,
+      "home_effective_rating": 53.6,
       "away_effective_rating": 52.54,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 4.16,
-      "predicted_home_score": 114.1,
-      "predicted_away_score": 110.0,
-      "predicted_total": 224.1,
-      "home_win_prob": 0.6356,
-      "away_win_prob": 0.3644,
+      "predicted_margin": 3.66,
+      "predicted_home_score": 113.7,
+      "predicted_away_score": 110.1,
+      "predicted_total": 223.8,
+      "home_win_prob": 0.6198,
+      "away_win_prob": 0.3802,
       "predicted_winner": "MIN",
       "predicted_winner_name": "Minnesota Timberwolves",
-      "confidence": "medium",
+      "confidence": "low",
       "home_injuries": [
         {
           "player": "Edwards, Anthony",
@@ -1956,6 +2061,32 @@
           "deduction": 2.11
         },
         {
+          "player": "Shannon Jr, Terrence",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Wrist Contusion",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0672,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.7
+        },
+        {
+          "player": "Beringer, Joan",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Knee Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0346,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.36
+        },
+        {
           "player": "DiVincenzo, Donte",
           "status": "out",
           "status_raw": "Out",
@@ -1969,43 +2100,17 @@
           "deduction": 0.31
         },
         {
-          "player": "Zikarsky, Rocco",
-          "status": "out",
-          "status_raw": "Out",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 1.0,
-          "impact_share": 0.03,
-          "matched": false,
-          "match_score": 0.0,
-          "deduction": 0.31
-        },
-        {
-          "player": "Shannon Jr, Terrence",
+          "player": "Hyland, Bones",
           "status": "questionable",
           "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Wrist Contusion",
+          "reason": "Injury/Illness - Right Shin / Tibia Contusion",
           "category": "injury",
           "source": "nbainjuries",
           "severity": 0.45,
-          "impact_share": 0.0672,
+          "impact_share": 0.0487,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.31
-        },
-        {
-          "player": "Beringer, Joan",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Knee Sprain",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0346,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.16
+          "deduction": 0.23
         },
         {
           "player": "Clark, Jaylen",
@@ -2055,9 +2160,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T09:55:54+00:00",
+      "generated_at": "2026-12-16T21:28:44+00:00",
       "post_game": false,
-      "lead_time_minutes": 994
+      "lead_time_minutes": 301
     }
   ]
 }
