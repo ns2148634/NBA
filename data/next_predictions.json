@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-17",
-  "generated_at": "2026-12-16T06:13:40+00:00",
-  "generated_at_taipei": "2026-12-16T14:13:40+08:00",
+  "generated_at": "2026-12-16T07:49:45+00:00",
+  "generated_at_taipei": "2026-12-16T15:49:45+08:00",
   "ratings_generated_at": "2026-12-16T02:49:30+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-16T01:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00AM.pdf",
+    "report_timestamp_et": "2026-12-16T02:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_45AM.pdf",
     "warnings": [
       "最新傷病報告只有其他比賽日期（2026-12-16），沒有 2026-12-17；仍保留 10 筆當日出賽球隊的傷兵，請留意狀態可能已過時。",
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（498 人）。"
@@ -42,18 +42,18 @@
       "home_effective_rating": 50.62,
       "away_effective_rating": 49.61,
       "home_rest_days": 3,
-      "away_rest_days": 4,
+      "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 3.36,
-      "predicted_home_score": 114.5,
-      "predicted_away_score": 111.2,
+      "predicted_margin": 4.11,
+      "predicted_home_score": 114.9,
+      "predicted_away_score": 110.8,
       "predicted_total": 225.7,
-      "home_win_prob": 0.6103,
-      "away_win_prob": 0.3897,
+      "home_win_prob": 0.634,
+      "away_win_prob": 0.366,
       "predicted_winner": "IND",
       "predicted_winner_name": "Indiana Pacers",
-      "confidence": "low",
+      "confidence": "medium",
       "home_injuries": [
         {
           "player": "Haliburton, Tyrese",
@@ -112,12 +112,12 @@
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 3.1,
-        "away_rest_adjustment": 0.75,
+        "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T06:13:40+00:00",
+      "generated_at": "2026-12-16T07:49:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 2506
+      "lead_time_minutes": 2410
     },
     {
       "game_id": "401910131",
@@ -238,9 +238,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T06:13:40+00:00",
+      "generated_at": "2026-12-16T07:49:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 2506
+      "lead_time_minutes": 2410
     },
     {
       "game_id": "401910132",
@@ -261,30 +261,30 @@
       "away_injury_deduction": 0.0,
       "home_effective_rating": 47.91,
       "away_effective_rating": 50.94,
-      "home_rest_days": 4,
+      "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 0.07,
-      "predicted_home_score": 116.2,
-      "predicted_away_score": 116.2,
+      "predicted_margin": -0.68,
+      "predicted_home_score": 115.9,
+      "predicted_away_score": 116.5,
       "predicted_total": 232.4,
-      "home_win_prob": 0.5023,
-      "away_win_prob": 0.4977,
-      "predicted_winner": "DEN",
-      "predicted_winner_name": "Denver Nuggets",
+      "home_win_prob": 0.4774,
+      "away_win_prob": 0.5226,
+      "predicted_winner": "ATL",
+      "predicted_winner_name": "Atlanta Hawks",
       "confidence": "low",
       "home_injuries": [],
       "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
-        "home_rest_adjustment": 3.35,
+        "home_rest_adjustment": 2.6,
         "away_rest_adjustment": 0.25,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T06:13:40+00:00",
+      "generated_at": "2026-12-16T07:49:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 2626
+      "lead_time_minutes": 2530
     }
   ]
 }
