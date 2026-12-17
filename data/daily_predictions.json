@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-16",
-  "generated_at": "2026-12-16T23:18:21+00:00",
-  "generated_at_taipei": "2026-12-17T07:18:21+08:00",
+  "generated_at": "2026-12-17T02:38:38+00:00",
+  "generated_at_taipei": "2026-12-17T10:38:38+08:00",
   "ratings_generated_at": "2026-12-16T17:47:15+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-16T18:15-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf",
+    "report_timestamp_et": "2026-12-16T21:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（498 人）。"
     ]
   },
   "games_count": 13,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（498 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（498 人）。",
+    "2026-12-16 有 12 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -2017,10 +2018,10 @@
     {
       "game_id": "401910129",
       "game_date": "2026-12-16",
-      "game_time_et": "21:30",
-      "game_time_taipei": "2026-12-17T10:30+08:00",
+      "game_time_et": "21:47",
+      "game_time_taipei": "2026-12-17T10:47+08:00",
       "status": 1,
-      "status_text": "Wed, December 16th at 9:30 PM EST",
+      "status_text": "Wed, December 16th at 9:47 PM EST",
       "venue": "Target Center",
       "is_neutral": false,
       "home_team": "MIN",
@@ -2029,20 +2030,20 @@
       "away_team_name": "Los Angeles Lakers",
       "home_rating": 57.38,
       "away_rating": 53.9,
-      "home_injury_deduction": 3.78,
-      "away_injury_deduction": 1.36,
-      "home_effective_rating": 53.6,
-      "away_effective_rating": 52.54,
+      "home_injury_deduction": 3.99,
+      "away_injury_deduction": 0.04,
+      "home_effective_rating": 53.39,
+      "away_effective_rating": 53.86,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 3.66,
-      "predicted_home_score": 113.7,
-      "predicted_away_score": 110.1,
-      "predicted_total": 223.8,
-      "home_win_prob": 0.6198,
-      "away_win_prob": 0.3802,
+      "predicted_margin": 2.13,
+      "predicted_home_score": 113.3,
+      "predicted_away_score": 111.1,
+      "predicted_total": 224.4,
+      "home_win_prob": 0.5704,
+      "away_win_prob": 0.4296,
       "predicted_winner": "MIN",
       "predicted_winner_name": "Minnesota Timberwolves",
       "confidence": "low",
@@ -2074,6 +2075,19 @@
           "deduction": 0.7
         },
         {
+          "player": "Hyland, Bones",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Shin / Tibia Contusion",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0487,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.51
+        },
+        {
           "player": "Beringer, Joan",
           "status": "out",
           "status_raw": "Out",
@@ -2098,47 +2112,21 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Hyland, Bones",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Shin / Tibia Contusion",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0487,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.23
-        },
-        {
-          "player": "Clark, Jaylen",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Hamstring Strain",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0162,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.08
         }
       ],
       "away_injuries": [
         {
-          "player": "Doncic, Luka",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Calf Contusion",
+          "player": "Carr, Cameron",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Illness",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.2889,
+          "severity": 1.0,
+          "impact_share": 0.0031,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 1.35
+          "deduction": 0.03
         },
         {
           "player": "James, Bronny",
@@ -2160,9 +2148,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.62
       },
-      "generated_at": "2026-12-16T23:18:21+00:00",
+      "generated_at": "2026-12-17T02:38:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 192
+      "lead_time_minutes": 8
     }
   ]
 }
