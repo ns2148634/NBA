@@ -2,30 +2,70 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-16",
-  "fetched_at": "2026-12-17T02:38:39+00:00",
-  "warnings": [
-    "Pinnacle 找不到對應賽事：WAS @ BOS、LAC @ CHA、PHX @ DET、GSW @ IND、CLE @ ORL、DAL @ BKN、SAS @ TOR、UTA @ CHI、MIA @ MEM、NYK @ NOP、SAC @ OKC、MIL @ HOU"
-  ],
+  "game_date": "2026-12-17",
+  "fetched_at": "2026-12-17T18:09:56+00:00",
+  "warnings": [],
   "games": [
     {
-      "game_id": "401910129",
-      "pinnacle_id": 1641978820,
-      "home_team": "MIN",
-      "away_team": "LAL",
-      "start_time_utc": "2026-12-17T02:40:00+00:00",
+      "game_id": "401910130",
+      "pinnacle_id": 1642008723,
+      "home_team": "IND",
+      "away_team": "POR",
+      "start_time_utc": "2026-12-18T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0201,
+        "vig": 0.0244,
         "home": {
-          "american": 107,
-          "decimal": 2.07,
-          "fair_prob": 0.4736
+          "american": 116,
+          "decimal": 2.16,
+          "fair_prob": 0.452
         },
         "away": {
-          "american": -116,
-          "decimal": 1.8621,
-          "fair_prob": 0.5264
+          "american": -128,
+          "decimal": 1.7812,
+          "fair_prob": 0.548
+        }
+      }
+    },
+    {
+      "game_id": "401910131",
+      "pinnacle_id": 1642023083,
+      "home_team": "PHI",
+      "away_team": "DAL",
+      "start_time_utc": "2026-12-18T00:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0359,
+        "home": {
+          "american": -320,
+          "decimal": 1.3125,
+          "fair_prob": 0.7355
+        },
+        "away": {
+          "american": 265,
+          "decimal": 3.65,
+          "fair_prob": 0.2645
+        }
+      }
+    },
+    {
+      "game_id": "401910132",
+      "pinnacle_id": 1642029287,
+      "home_team": "DEN",
+      "away_team": "ATL",
+      "start_time_utc": "2026-12-18T02:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0259,
+        "home": {
+          "american": -173,
+          "decimal": 1.578,
+          "fair_prob": 0.6177
+        },
+        "away": {
+          "american": 155,
+          "decimal": 2.55,
+          "fair_prob": 0.3823
         }
       }
     }
