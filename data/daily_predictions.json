@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-17",
-  "generated_at": "2026-12-17T18:09:55+00:00",
-  "generated_at_taipei": "2026-12-18T02:09:55+08:00",
+  "generated_at": "2026-12-17T20:52:58+00:00",
+  "generated_at_taipei": "2026-12-18T04:52:58+08:00",
   "ratings_generated_at": "2026-12-17T13:59:07+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-17T13:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00PM.pdf",
+    "report_timestamp_et": "2026-12-17T15:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_45PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
     ]
@@ -192,9 +192,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.63
       },
-      "generated_at": "2026-12-17T18:09:55+00:00",
+      "generated_at": "2026-12-17T20:52:58+00:00",
       "post_game": false,
-      "lead_time_minutes": 350
+      "lead_time_minutes": 187
     },
     {
       "game_id": "401910131",
@@ -394,9 +394,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.63
       },
-      "generated_at": "2026-12-17T18:09:55+00:00",
+      "generated_at": "2026-12-17T20:52:58+00:00",
       "post_game": false,
-      "lead_time_minutes": 350
+      "lead_time_minutes": 187
     },
     {
       "game_id": "401910132",
@@ -413,24 +413,63 @@
       "away_team_name": "Atlanta Hawks",
       "home_rating": 48.66,
       "away_rating": 50.94,
-      "home_injury_deduction": 0.45,
+      "home_injury_deduction": 3.29,
       "away_injury_deduction": 3.85,
-      "home_effective_rating": 48.21,
+      "home_effective_rating": 45.37,
       "away_effective_rating": 47.09,
       "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 3.47,
-      "predicted_home_score": 116.8,
-      "predicted_away_score": 113.4,
-      "predicted_total": 230.2,
-      "home_win_prob": 0.6138,
-      "away_win_prob": 0.3862,
+      "predicted_margin": 0.63,
+      "predicted_home_score": 114.7,
+      "predicted_away_score": 114.1,
+      "predicted_total": 228.8,
+      "home_win_prob": 0.5209,
+      "away_win_prob": 0.4791,
       "predicted_winner": "DEN",
       "predicted_winner_name": "Denver Nuggets",
       "confidence": "low",
       "home_injuries": [
+        {
+          "player": "Hachimura, Rui",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1238,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.29
+        },
+        {
+          "player": "Jones Jr., Derrick",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0939,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.98
+        },
+        {
+          "player": "Dunn, Kris",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0698,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.73
+        },
         {
           "player": "Jones, Spencer",
           "status": "out",
@@ -445,19 +484,6 @@
           "deduction": 0.2
         },
         {
-          "player": "Hopkins, Bryce",
-          "status": "out",
-          "status_raw": "Out",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 1.0,
-          "impact_share": 0.0138,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.14
-        },
-        {
           "player": "Whitmore, Cam",
           "status": "out",
           "status_raw": "Out",
@@ -469,19 +495,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.1
-        },
-        {
-          "player": "Holmes II, DaRon",
-          "status": "out",
-          "status_raw": "Out",
-          "reason": "G League - On Assignment",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 1.0,
-          "impact_share": 0.0006,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.01
         }
       ],
       "away_injuries": [
@@ -570,9 +583,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.63
       },
-      "generated_at": "2026-12-17T18:09:55+00:00",
+      "generated_at": "2026-12-17T20:52:58+00:00",
       "post_game": false,
-      "lead_time_minutes": 470
+      "lead_time_minutes": 307
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-17",
-  "generated_at": "2026-12-17T18:09:56+00:00",
-  "odds_fetched_at": "2026-12-17T18:09:56+00:00",
+  "generated_at": "2026-12-17T20:52:58+00:00",
+  "odds_fetched_at": "2026-12-17T20:52:58+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -27,12 +27,12 @@
       "opponent": "POR",
       "is_home": true,
       "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 2.16,
-      "american": 116,
-      "fair_prob": 0.452,
+      "decimal": 2.14,
+      "american": 114,
+      "fair_prob": 0.456,
       "model_prob": 0.7299,
-      "blend_prob": 0.521475,
-      "edge": 0.069475,
+      "blend_prob": 0.524475,
+      "edge": 0.068475,
       "same_direction": false
     },
     {
@@ -43,12 +43,12 @@
       "opponent": "IND",
       "is_home": false,
       "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 1.7812,
-      "american": -128,
-      "fair_prob": 0.548,
+      "decimal": 1.7937,
+      "american": -126,
+      "fair_prob": 0.544,
       "model_prob": 0.2701,
-      "blend_prob": 0.478525,
-      "edge": -0.069475,
+      "blend_prob": 0.475525,
+      "edge": -0.068475,
       "same_direction": false
     },
     {
@@ -59,12 +59,12 @@
       "opponent": "DAL",
       "is_home": true,
       "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 1.3125,
-      "american": -320,
-      "fair_prob": 0.7355,
+      "decimal": 1.3247,
+      "american": -308,
+      "fair_prob": 0.7332,
       "model_prob": 0.3856,
-      "blend_prob": 0.648025,
-      "edge": -0.087475,
+      "blend_prob": 0.6463,
+      "edge": -0.0869,
       "same_direction": false
     },
     {
@@ -75,12 +75,12 @@
       "opponent": "PHI",
       "is_home": false,
       "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 3.65,
-      "american": 265,
-      "fair_prob": 0.2645,
+      "decimal": 3.64,
+      "american": 264,
+      "fair_prob": 0.2668,
       "model_prob": 0.6144,
-      "blend_prob": 0.351975,
-      "edge": 0.087475,
+      "blend_prob": 0.3537,
+      "edge": 0.0869,
       "same_direction": false
     },
     {
@@ -91,12 +91,12 @@
       "opponent": "ATL",
       "is_home": true,
       "start_time_utc": "2026-12-18T02:10:00+00:00",
-      "decimal": 1.578,
-      "american": -173,
-      "fair_prob": 0.6177,
-      "model_prob": 0.6138,
-      "blend_prob": 0.616725,
-      "edge": -0.000975,
+      "decimal": 1.5848,
+      "american": -171,
+      "fair_prob": 0.6149,
+      "model_prob": 0.5209,
+      "blend_prob": 0.5914,
+      "edge": -0.0235,
       "same_direction": true
     },
     {
@@ -107,12 +107,12 @@
       "opponent": "DEN",
       "is_home": false,
       "start_time_utc": "2026-12-18T02:10:00+00:00",
-      "decimal": 2.55,
-      "american": 155,
-      "fair_prob": 0.3823,
-      "model_prob": 0.3862,
-      "blend_prob": 0.383275,
-      "edge": 0.000975,
+      "decimal": 2.53,
+      "american": 153,
+      "fair_prob": 0.3851,
+      "model_prob": 0.4791,
+      "blend_prob": 0.4086,
+      "edge": 0.0235,
       "same_direction": true
     }
   ],
@@ -124,15 +124,29 @@
         "opponent": "ATL",
         "side": "home",
         "is_home": true,
-        "american": -173,
-        "decimal": 1.578,
-        "fair_prob": 0.6177,
-        "model_prob": 0.6138,
-        "blend_prob": 0.616725,
-        "edge": -0.000975
+        "american": -171,
+        "decimal": 1.5848,
+        "fair_prob": 0.6149,
+        "model_prob": 0.5209,
+        "blend_prob": 0.5914,
+        "edge": -0.0235
       }
     ],
-    "value": []
+    "value": [
+      {
+        "game_id": "401910132",
+        "team": "ATL",
+        "opponent": "DEN",
+        "side": "away",
+        "is_home": false,
+        "american": 153,
+        "decimal": 2.53,
+        "fair_prob": 0.3851,
+        "model_prob": 0.4791,
+        "blend_prob": 0.4086,
+        "edge": 0.0235
+      }
+    ]
   },
   "suggestions": {
     "2": {
@@ -145,8 +159,9 @@
     }
   },
   "warnings": [
-    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
     "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
-    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
+    "2 關 value：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。",
+    "3 關 value：只有 1 條合格腿，湊不成 3 關。"
   ]
 }
