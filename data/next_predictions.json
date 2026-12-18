@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-19",
-  "generated_at": "2026-12-18T17:57:14+00:00",
-  "generated_at_taipei": "2026-12-19T01:57:14+08:00",
+  "generated_at": "2026-12-18T20:53:45+00:00",
+  "generated_at_taipei": "2026-12-19T04:53:45+08:00",
   "ratings_generated_at": "2026-12-18T13:39:51+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-18T12:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+    "report_timestamp_et": "2026-12-18T15:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_03_45PM.pdf",
     "warnings": [
       "最新傷病報告只有其他比賽日期（2026-12-18），沒有 2026-12-19；仍保留 21 筆當日出賽球隊的傷兵，請留意狀態可能已過時。",
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
@@ -154,9 +154,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T17:57:14+00:00",
+      "generated_at": "2026-12-18T20:53:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 1743
+      "lead_time_minutes": 1566
     },
     {
       "game_id": "401910146",
@@ -277,9 +277,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T17:57:14+00:00",
+      "generated_at": "2026-12-18T20:53:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 1803
+      "lead_time_minutes": 1626
     },
     {
       "game_id": "401910147",
@@ -400,9 +400,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T17:57:14+00:00",
+      "generated_at": "2026-12-18T20:53:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 1863
+      "lead_time_minutes": 1686
     },
     {
       "game_id": "401910148",
@@ -471,9 +471,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T17:57:14+00:00",
+      "generated_at": "2026-12-18T20:53:45+00:00",
       "post_game": false,
-      "lead_time_minutes": 1923
+      "lead_time_minutes": 1746
     }
   ]
 }

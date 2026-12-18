@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-18",
-  "generated_at": "2026-12-18T17:57:29+00:00",
-  "odds_fetched_at": "2026-12-18T17:57:29+00:00",
+  "generated_at": "2026-12-18T20:54:00+00:00",
+  "odds_fetched_at": "2026-12-18T20:54:00+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -27,12 +27,12 @@
       "opponent": "OKC",
       "is_home": true,
       "start_time_utc": "2026-12-19T00:10:00+00:00",
-      "decimal": 2.46,
-      "american": 146,
-      "fair_prob": 0.3967,
+      "decimal": 2.47,
+      "american": 147,
+      "fair_prob": 0.3968,
       "model_prob": 0.5352,
-      "blend_prob": 0.431325,
-      "edge": 0.034625,
+      "blend_prob": 0.4314,
+      "edge": 0.0346,
       "same_direction": false
     },
     {
@@ -43,12 +43,12 @@
       "opponent": "CHA",
       "is_home": false,
       "start_time_utc": "2026-12-19T00:10:00+00:00",
-      "decimal": 1.6173,
-      "american": -162,
-      "fair_prob": 0.6033,
+      "decimal": 1.625,
+      "american": -160,
+      "fair_prob": 0.6032,
       "model_prob": 0.4648,
-      "blend_prob": 0.568675,
-      "edge": -0.034625,
+      "blend_prob": 0.5686,
+      "edge": -0.0346,
       "same_direction": false
     },
     {
@@ -59,12 +59,12 @@
       "opponent": "NYK",
       "is_home": true,
       "start_time_utc": "2026-12-19T00:10:00+00:00",
-      "decimal": 3.16,
-      "american": 216,
-      "fair_prob": 0.3078,
+      "decimal": 3.21,
+      "american": 221,
+      "fair_prob": 0.3027,
       "model_prob": 0.2892,
-      "blend_prob": 0.30315,
-      "edge": -0.00465,
+      "blend_prob": 0.299325,
+      "edge": -0.003375,
       "same_direction": true
     },
     {
@@ -75,12 +75,12 @@
       "opponent": "WAS",
       "is_home": false,
       "start_time_utc": "2026-12-19T00:10:00+00:00",
-      "decimal": 1.4049,
-      "american": -247,
-      "fair_prob": 0.6922,
+      "decimal": 1.3937,
+      "american": -254,
+      "fair_prob": 0.6973,
       "model_prob": 0.7108,
-      "blend_prob": 0.69685,
-      "edge": 0.00465,
+      "blend_prob": 0.700675,
+      "edge": 0.003375,
       "same_direction": true
     },
     {
@@ -91,12 +91,12 @@
       "opponent": "GSW",
       "is_home": true,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 2.19,
-      "american": 119,
-      "fair_prob": 0.4429,
+      "decimal": 2.23,
+      "american": 123,
+      "fair_prob": 0.4354,
       "model_prob": 0.5471,
-      "blend_prob": 0.46895,
-      "edge": 0.02605,
+      "blend_prob": 0.463325,
+      "edge": 0.027925,
       "same_direction": false
     },
     {
@@ -107,12 +107,12 @@
       "opponent": "TOR",
       "is_home": false,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 1.7407,
-      "american": -135,
-      "fair_prob": 0.5571,
+      "decimal": 1.7194,
+      "american": -139,
+      "fair_prob": 0.5646,
       "model_prob": 0.4529,
-      "blend_prob": 0.53105,
-      "edge": -0.02605,
+      "blend_prob": 0.536675,
+      "edge": -0.027925,
       "same_direction": false
     },
     {
@@ -123,12 +123,12 @@
       "opponent": "UTA",
       "is_home": true,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 1.1779,
-      "american": -562,
-      "fair_prob": 0.8228,
+      "decimal": 1.1764,
+      "american": -567,
+      "fair_prob": 0.8238,
       "model_prob": 0.9492,
-      "blend_prob": 0.8544,
-      "edge": 0.0316,
+      "blend_prob": 0.85515,
+      "edge": 0.03135,
       "same_direction": true
     },
     {
@@ -139,12 +139,12 @@
       "opponent": "BOS",
       "is_home": false,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 5.47,
-      "american": 447,
-      "fair_prob": 0.1772,
+      "decimal": 5.5,
+      "american": 450,
+      "fair_prob": 0.1762,
       "model_prob": 0.0508,
-      "blend_prob": 0.1456,
-      "edge": -0.0316,
+      "blend_prob": 0.14485,
+      "edge": -0.03135,
       "same_direction": true
     },
     {
@@ -155,12 +155,12 @@
       "opponent": "ORL",
       "is_home": true,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 2.52,
-      "american": 152,
-      "fair_prob": 0.3871,
+      "decimal": 2.5,
+      "american": 150,
+      "fair_prob": 0.3901,
       "model_prob": 0.5345,
-      "blend_prob": 0.42395,
-      "edge": 0.03685,
+      "blend_prob": 0.4262,
+      "edge": 0.0361,
       "same_direction": false
     },
     {
@@ -171,12 +171,12 @@
       "opponent": "BKN",
       "is_home": false,
       "start_time_utc": "2026-12-19T00:40:00+00:00",
-      "decimal": 1.5917,
-      "american": -169,
-      "fair_prob": 0.6129,
+      "decimal": 1.5988,
+      "american": -167,
+      "fair_prob": 0.6099,
       "model_prob": 0.4655,
-      "blend_prob": 0.57605,
-      "edge": -0.03685,
+      "blend_prob": 0.5738,
+      "edge": -0.0361,
       "same_direction": false
     },
     {
@@ -219,12 +219,12 @@
       "opponent": "LAC",
       "is_home": true,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 1.2123,
-      "american": -471,
-      "fair_prob": 0.7997,
-      "model_prob": 0.8841,
-      "blend_prob": 0.8208,
-      "edge": 0.0211,
+      "decimal": 1.2551,
+      "american": -392,
+      "fair_prob": 0.7728,
+      "model_prob": 0.843,
+      "blend_prob": 0.79035,
+      "edge": 0.01755,
       "same_direction": true
     },
     {
@@ -235,12 +235,12 @@
       "opponent": "MIA",
       "is_home": false,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 4.84,
-      "american": 384,
-      "fair_prob": 0.2003,
-      "model_prob": 0.1159,
-      "blend_prob": 0.1792,
-      "edge": -0.0211,
+      "decimal": 4.27,
+      "american": 327,
+      "fair_prob": 0.2272,
+      "model_prob": 0.157,
+      "blend_prob": 0.20965,
+      "edge": -0.01755,
       "same_direction": true
     },
     {
@@ -251,12 +251,12 @@
       "opponent": "HOU",
       "is_home": true,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 2.78,
-      "american": 178,
-      "fair_prob": 0.3501,
+      "decimal": 2.84,
+      "american": 184,
+      "fair_prob": 0.3431,
       "model_prob": 0.4129,
-      "blend_prob": 0.3658,
-      "edge": 0.0157,
+      "blend_prob": 0.36055,
+      "edge": 0.01745,
       "same_direction": true
     },
     {
@@ -267,12 +267,12 @@
       "opponent": "MEM",
       "is_home": false,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 1.4975,
-      "american": -201,
-      "fair_prob": 0.6499,
+      "decimal": 1.4831,
+      "american": -207,
+      "fair_prob": 0.6569,
       "model_prob": 0.5871,
-      "blend_prob": 0.6342,
-      "edge": -0.0157,
+      "blend_prob": 0.63945,
+      "edge": -0.01745,
       "same_direction": true
     },
     {
@@ -283,12 +283,12 @@
       "opponent": "PHX",
       "is_home": true,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 3.0,
-      "american": 200,
-      "fair_prob": 0.3224,
-      "model_prob": 0.2274,
-      "blend_prob": 0.29865,
-      "edge": -0.02375,
+      "decimal": 2.99,
+      "american": 199,
+      "fair_prob": 0.3237,
+      "model_prob": 0.2276,
+      "blend_prob": 0.299675,
+      "edge": -0.024025,
       "same_direction": true
     },
     {
@@ -299,12 +299,12 @@
       "opponent": "MIL",
       "is_home": false,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 1.4274,
-      "american": -234,
-      "fair_prob": 0.6776,
-      "model_prob": 0.7726,
-      "blend_prob": 0.70135,
-      "edge": 0.02375,
+      "decimal": 1.431,
+      "american": -232,
+      "fair_prob": 0.6763,
+      "model_prob": 0.7724,
+      "blend_prob": 0.700325,
+      "edge": 0.024025,
       "same_direction": true
     },
     {
@@ -315,12 +315,12 @@
       "opponent": "LAL",
       "is_home": true,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 1.6849,
-      "american": -146,
-      "fair_prob": 0.5761,
+      "decimal": 1.9174,
+      "american": -109,
+      "fair_prob": 0.5093,
       "model_prob": 0.5636,
-      "blend_prob": 0.572975,
-      "edge": -0.003125,
+      "blend_prob": 0.522875,
+      "edge": 0.013575,
       "same_direction": true
     },
     {
@@ -331,12 +331,12 @@
       "opponent": "MIN",
       "is_home": false,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 2.29,
-      "american": 129,
-      "fair_prob": 0.4239,
+      "decimal": 1.9901,
+      "american": -101,
+      "fair_prob": 0.4907,
       "model_prob": 0.4364,
-      "blend_prob": 0.427025,
-      "edge": 0.003125,
+      "blend_prob": 0.477125,
+      "edge": -0.013575,
       "same_direction": true
     },
     {
@@ -350,9 +350,9 @@
       "decimal": 1.3401,
       "american": -294,
       "fair_prob": 0.7248,
-      "model_prob": 0.8385,
-      "blend_prob": 0.753225,
-      "edge": 0.028425,
+      "model_prob": 0.8358,
+      "blend_prob": 0.75255,
+      "edge": 0.02775,
       "same_direction": true
     },
     {
@@ -366,9 +366,9 @@
       "decimal": 3.53,
       "american": 253,
       "fair_prob": 0.2752,
-      "model_prob": 0.1615,
-      "blend_prob": 0.246775,
-      "edge": -0.028425,
+      "model_prob": 0.1642,
+      "blend_prob": 0.24745,
+      "edge": -0.02775,
       "same_direction": true
     },
     {
@@ -379,12 +379,12 @@
       "opponent": "CHI",
       "is_home": true,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 1.1776,
-      "american": -563,
-      "fair_prob": 0.8229,
+      "decimal": 1.1786,
+      "american": -560,
+      "fair_prob": 0.8222,
       "model_prob": 0.7927,
-      "blend_prob": 0.81535,
-      "edge": -0.00755,
+      "blend_prob": 0.814825,
+      "edge": -0.007375,
       "same_direction": true
     },
     {
@@ -395,42 +395,42 @@
       "opponent": "SAS",
       "is_home": false,
       "start_time_utc": "2026-12-19T01:10:00+00:00",
-      "decimal": 5.47,
-      "american": 447,
-      "fair_prob": 0.1771,
+      "decimal": 5.45,
+      "american": 445,
+      "fair_prob": 0.1778,
       "model_prob": 0.2073,
-      "blend_prob": 0.18465,
-      "edge": 0.00755,
+      "blend_prob": 0.185175,
+      "edge": 0.007375,
       "same_direction": true
     }
   ],
   "candidates": {
     "safe": [
       {
-        "game_id": "401910144",
-        "team": "SAS",
-        "opponent": "CHI",
-        "side": "home",
-        "is_home": true,
-        "american": -563,
-        "decimal": 1.1776,
-        "fair_prob": 0.8229,
-        "model_prob": 0.7927,
-        "blend_prob": 0.81535,
-        "edge": -0.00755
-      },
-      {
         "game_id": "401910136",
         "team": "BOS",
         "opponent": "UTA",
         "side": "home",
         "is_home": true,
-        "american": -562,
-        "decimal": 1.1779,
-        "fair_prob": 0.8228,
+        "american": -567,
+        "decimal": 1.1764,
+        "fair_prob": 0.8238,
         "model_prob": 0.9492,
-        "blend_prob": 0.8544,
-        "edge": 0.0316
+        "blend_prob": 0.85515,
+        "edge": 0.03135
+      },
+      {
+        "game_id": "401910144",
+        "team": "SAS",
+        "opponent": "CHI",
+        "side": "home",
+        "is_home": true,
+        "american": -560,
+        "decimal": 1.1786,
+        "fair_prob": 0.8222,
+        "model_prob": 0.7927,
+        "blend_prob": 0.814825,
+        "edge": -0.007375
       },
       {
         "game_id": "401910134",
@@ -438,12 +438,12 @@
         "opponent": "LAC",
         "side": "home",
         "is_home": true,
-        "american": -471,
-        "decimal": 1.2123,
-        "fair_prob": 0.7997,
-        "model_prob": 0.8841,
-        "blend_prob": 0.8208,
-        "edge": 0.0211
+        "american": -392,
+        "decimal": 1.2551,
+        "fair_prob": 0.7728,
+        "model_prob": 0.843,
+        "blend_prob": 0.79035,
+        "edge": 0.01755
       },
       {
         "game_id": "401910143",
@@ -454,9 +454,9 @@
         "american": -294,
         "decimal": 1.3401,
         "fair_prob": 0.7248,
-        "model_prob": 0.8385,
-        "blend_prob": 0.753225,
-        "edge": 0.028425
+        "model_prob": 0.8358,
+        "blend_prob": 0.75255,
+        "edge": 0.02775
       },
       {
         "game_id": "401910135",
@@ -464,12 +464,12 @@
         "opponent": "WAS",
         "side": "away",
         "is_home": false,
-        "american": -247,
-        "decimal": 1.4049,
-        "fair_prob": 0.6922,
+        "american": -254,
+        "decimal": 1.3937,
+        "fair_prob": 0.6973,
         "model_prob": 0.7108,
-        "blend_prob": 0.69685,
-        "edge": 0.00465
+        "blend_prob": 0.700675,
+        "edge": 0.003375
       },
       {
         "game_id": "401910141",
@@ -477,12 +477,12 @@
         "opponent": "MIL",
         "side": "away",
         "is_home": false,
-        "american": -234,
-        "decimal": 1.4274,
-        "fair_prob": 0.6776,
-        "model_prob": 0.7726,
-        "blend_prob": 0.70135,
-        "edge": 0.02375
+        "american": -232,
+        "decimal": 1.431,
+        "fair_prob": 0.6763,
+        "model_prob": 0.7724,
+        "blend_prob": 0.700325,
+        "edge": 0.024025
       },
       {
         "game_id": "401910140",
@@ -490,25 +490,12 @@
         "opponent": "MEM",
         "side": "away",
         "is_home": false,
-        "american": -201,
-        "decimal": 1.4975,
-        "fair_prob": 0.6499,
+        "american": -207,
+        "decimal": 1.4831,
+        "fair_prob": 0.6569,
         "model_prob": 0.5871,
-        "blend_prob": 0.6342,
-        "edge": -0.0157
-      },
-      {
-        "game_id": "401910142",
-        "team": "MIN",
-        "opponent": "LAL",
-        "side": "home",
-        "is_home": true,
-        "american": -146,
-        "decimal": 1.6849,
-        "fair_prob": 0.5761,
-        "model_prob": 0.5636,
-        "blend_prob": 0.572975,
-        "edge": -0.003125
+        "blend_prob": 0.63945,
+        "edge": -0.01745
       }
     ],
     "value": [
@@ -518,12 +505,12 @@
         "opponent": "UTA",
         "side": "home",
         "is_home": true,
-        "american": -562,
-        "decimal": 1.1779,
-        "fair_prob": 0.8228,
+        "american": -567,
+        "decimal": 1.1764,
+        "fair_prob": 0.8238,
         "model_prob": 0.9492,
-        "blend_prob": 0.8544,
-        "edge": 0.0316
+        "blend_prob": 0.85515,
+        "edge": 0.03135
       },
       {
         "game_id": "401910143",
@@ -534,9 +521,9 @@
         "american": -294,
         "decimal": 1.3401,
         "fair_prob": 0.7248,
-        "model_prob": 0.8385,
-        "blend_prob": 0.753225,
-        "edge": 0.028425
+        "model_prob": 0.8358,
+        "blend_prob": 0.75255,
+        "edge": 0.02775
       },
       {
         "game_id": "401910141",
@@ -544,25 +531,12 @@
         "opponent": "MIL",
         "side": "away",
         "is_home": false,
-        "american": -234,
-        "decimal": 1.4274,
-        "fair_prob": 0.6776,
-        "model_prob": 0.7726,
-        "blend_prob": 0.70135,
-        "edge": 0.02375
-      },
-      {
-        "game_id": "401910134",
-        "team": "MIA",
-        "opponent": "LAC",
-        "side": "home",
-        "is_home": true,
-        "american": -471,
-        "decimal": 1.2123,
-        "fair_prob": 0.7997,
-        "model_prob": 0.8841,
-        "blend_prob": 0.8208,
-        "edge": 0.0211
+        "american": -232,
+        "decimal": 1.431,
+        "fair_prob": 0.6763,
+        "model_prob": 0.7724,
+        "blend_prob": 0.700325,
+        "edge": 0.024025
       }
     ]
   },
@@ -579,12 +553,49 @@
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
+            },
+            {
+              "game_id": "401910144",
+              "team": "SAS",
+              "opponent": "CHI",
+              "side": "home",
+              "is_home": true,
+              "american": -560,
+              "decimal": 1.1786,
+              "fair_prob": 0.8222,
+              "model_prob": 0.7927,
+              "blend_prob": 0.814825,
+              "edge": -0.007375
+            }
+          ],
+          "decimal": 1.3865,
+          "joint_prob": 0.696798,
+          "ev": -0.033887,
+          "kelly": 0.0,
+          "stake_fraction": 0.0
+        },
+        {
+          "mode": "safe",
+          "legs": 2,
+          "picks": [
+            {
+              "game_id": "401910136",
+              "team": "BOS",
+              "opponent": "UTA",
+              "side": "home",
+              "is_home": true,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
+              "model_prob": 0.9492,
+              "blend_prob": 0.85515,
+              "edge": 0.03135
             },
             {
               "game_id": "401910134",
@@ -592,54 +603,17 @@
               "opponent": "LAC",
               "side": "home",
               "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
+              "american": -392,
+              "decimal": 1.2551,
+              "fair_prob": 0.7728,
+              "model_prob": 0.843,
+              "blend_prob": 0.79035,
+              "edge": 0.01755
             }
           ],
-          "decimal": 1.428,
-          "joint_prob": 0.701292,
-          "ev": 0.001422,
-          "kelly": 0.003323,
-          "stake_fraction": 0.000831
-        },
-        {
-          "mode": "safe",
-          "legs": 2,
-          "picks": [
-            {
-              "game_id": "401910144",
-              "team": "SAS",
-              "opponent": "CHI",
-              "side": "home",
-              "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
-              "model_prob": 0.7927,
-              "blend_prob": 0.81535,
-              "edge": -0.00755
-            },
-            {
-              "game_id": "401910136",
-              "team": "BOS",
-              "opponent": "UTA",
-              "side": "home",
-              "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
-              "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
-            }
-          ],
-          "decimal": 1.3871,
-          "joint_prob": 0.696635,
-          "ev": -0.033701,
+          "decimal": 1.4765,
+          "joint_prob": 0.675868,
+          "ev": -0.002081,
           "kelly": 0.0,
           "stake_fraction": 0.0
         },
@@ -653,12 +627,12 @@
               "opponent": "CHI",
               "side": "home",
               "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
+              "american": -560,
+              "decimal": 1.1786,
+              "fair_prob": 0.8222,
               "model_prob": 0.7927,
-              "blend_prob": 0.81535,
-              "edge": -0.00755
+              "blend_prob": 0.814825,
+              "edge": -0.007375
             },
             {
               "game_id": "401910134",
@@ -666,17 +640,17 @@
               "opponent": "LAC",
               "side": "home",
               "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
+              "american": -392,
+              "decimal": 1.2551,
+              "fair_prob": 0.7728,
+              "model_prob": 0.843,
+              "blend_prob": 0.79035,
+              "edge": 0.01755
             }
           ],
-          "decimal": 1.4276,
-          "joint_prob": 0.669239,
-          "ev": -0.044591,
+          "decimal": 1.4793,
+          "joint_prob": 0.643997,
+          "ev": -0.047361,
           "kelly": 0.0,
           "stake_fraction": 0.0
         }
@@ -692,12 +666,12 @@
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
             },
             {
               "game_id": "401910143",
@@ -708,16 +682,16 @@
               "american": -294,
               "decimal": 1.3401,
               "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
+              "model_prob": 0.8358,
+              "blend_prob": 0.75255,
+              "edge": 0.02775
             }
           ],
-          "decimal": 1.5785,
-          "joint_prob": 0.643555,
-          "ev": 0.015855,
-          "kelly": 0.027406,
-          "stake_fraction": 0.006852
+          "decimal": 1.5765,
+          "joint_prob": 0.643543,
+          "ev": 0.014542,
+          "kelly": 0.025224,
+          "stake_fraction": 0.006306
         },
         {
           "mode": "value",
@@ -732,9 +706,9 @@
               "american": -294,
               "decimal": 1.3401,
               "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
+              "model_prob": 0.8358,
+              "blend_prob": 0.75255,
+              "edge": 0.02775
             },
             {
               "game_id": "401910141",
@@ -742,19 +716,19 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -234,
-              "decimal": 1.4274,
-              "fair_prob": 0.6776,
-              "model_prob": 0.7726,
-              "blend_prob": 0.70135,
-              "edge": 0.02375
+              "american": -232,
+              "decimal": 1.431,
+              "fair_prob": 0.6763,
+              "model_prob": 0.7724,
+              "blend_prob": 0.700325,
+              "edge": 0.024025
             }
           ],
-          "decimal": 1.9129,
-          "joint_prob": 0.528274,
-          "ev": 0.010514,
-          "kelly": 0.011518,
-          "stake_fraction": 0.002879
+          "decimal": 1.9177,
+          "joint_prob": 0.52703,
+          "ev": 0.010676,
+          "kelly": 0.011633,
+          "stake_fraction": 0.002908
         },
         {
           "mode": "value",
@@ -766,12 +740,12 @@
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
             },
             {
               "game_id": "401910141",
@@ -779,19 +753,19 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -234,
-              "decimal": 1.4274,
-              "fair_prob": 0.6776,
-              "model_prob": 0.7726,
-              "blend_prob": 0.70135,
-              "edge": 0.02375
+              "american": -232,
+              "decimal": 1.431,
+              "fair_prob": 0.6763,
+              "model_prob": 0.7724,
+              "blend_prob": 0.700325,
+              "edge": 0.024025
             }
           ],
-          "decimal": 1.6813,
-          "joint_prob": 0.599233,
-          "ev": 0.007512,
-          "kelly": 0.011025,
-          "stake_fraction": 0.002756
+          "decimal": 1.6834,
+          "joint_prob": 0.598883,
+          "ev": 0.008177,
+          "kelly": 0.011964,
+          "stake_fraction": 0.002991
         }
       ]
     },
@@ -802,30 +776,30 @@
           "legs": 3,
           "picks": [
             {
-              "game_id": "401910144",
-              "team": "SAS",
-              "opponent": "CHI",
-              "side": "home",
-              "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
-              "model_prob": 0.7927,
-              "blend_prob": 0.81535,
-              "edge": -0.00755
-            },
-            {
               "game_id": "401910136",
               "team": "BOS",
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
+            },
+            {
+              "game_id": "401910144",
+              "team": "SAS",
+              "opponent": "CHI",
+              "side": "home",
+              "is_home": true,
+              "american": -560,
+              "decimal": 1.1786,
+              "fair_prob": 0.8222,
+              "model_prob": 0.7927,
+              "blend_prob": 0.814825,
+              "edge": -0.007375
             },
             {
               "game_id": "401910134",
@@ -833,17 +807,17 @@
               "opponent": "LAC",
               "side": "home",
               "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
+              "american": -392,
+              "decimal": 1.2551,
+              "fair_prob": 0.7728,
+              "model_prob": 0.843,
+              "blend_prob": 0.79035,
+              "edge": 0.01755
             }
           ],
-          "decimal": 1.6816,
-          "joint_prob": 0.571798,
-          "ev": -0.038479,
+          "decimal": 1.7402,
+          "joint_prob": 0.550714,
+          "ev": -0.041646,
           "kelly": 0.0,
           "stake_fraction": 0.0
         },
@@ -857,12 +831,62 @@
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
+            },
+            {
+              "game_id": "401910144",
+              "team": "SAS",
+              "opponent": "CHI",
+              "side": "home",
+              "is_home": true,
+              "american": -560,
+              "decimal": 1.1786,
+              "fair_prob": 0.8222,
+              "model_prob": 0.7927,
+              "blend_prob": 0.814825,
+              "edge": -0.007375
+            },
+            {
+              "game_id": "401910143",
+              "team": "NOP",
+              "opponent": "SAC",
+              "side": "home",
+              "is_home": true,
+              "american": -294,
+              "decimal": 1.3401,
+              "fair_prob": 0.7248,
+              "model_prob": 0.8358,
+              "blend_prob": 0.75255,
+              "edge": 0.02775
+            }
+          ],
+          "decimal": 1.8581,
+          "joint_prob": 0.524375,
+          "ev": -0.025682,
+          "kelly": 0.0,
+          "stake_fraction": 0.0
+        },
+        {
+          "mode": "safe",
+          "legs": 3,
+          "picks": [
+            {
+              "game_id": "401910136",
+              "team": "BOS",
+              "opponent": "UTA",
+              "side": "home",
+              "is_home": true,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
+              "model_prob": 0.9492,
+              "blend_prob": 0.85515,
+              "edge": 0.03135
             },
             {
               "game_id": "401910134",
@@ -870,12 +894,12 @@
               "opponent": "LAC",
               "side": "home",
               "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
+              "american": -392,
+              "decimal": 1.2551,
+              "fair_prob": 0.7728,
+              "model_prob": 0.843,
+              "blend_prob": 0.79035,
+              "edge": 0.01755
             },
             {
               "game_id": "401910143",
@@ -886,66 +910,16 @@
               "american": -294,
               "decimal": 1.3401,
               "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
+              "model_prob": 0.8358,
+              "blend_prob": 0.75255,
+              "edge": 0.02775
             }
           ],
-          "decimal": 1.9136,
-          "joint_prob": 0.52823,
-          "ev": 0.010832,
-          "kelly": 0.011856,
-          "stake_fraction": 0.002964
-        },
-        {
-          "mode": "safe",
-          "legs": 3,
-          "picks": [
-            {
-              "game_id": "401910144",
-              "team": "SAS",
-              "opponent": "CHI",
-              "side": "home",
-              "is_home": true,
-              "american": -563,
-              "decimal": 1.1776,
-              "fair_prob": 0.8229,
-              "model_prob": 0.7927,
-              "blend_prob": 0.81535,
-              "edge": -0.00755
-            },
-            {
-              "game_id": "401910136",
-              "team": "BOS",
-              "opponent": "UTA",
-              "side": "home",
-              "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
-              "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
-            },
-            {
-              "game_id": "401910143",
-              "team": "NOP",
-              "opponent": "SAC",
-              "side": "home",
-              "is_home": true,
-              "american": -294,
-              "decimal": 1.3401,
-              "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
-            }
-          ],
-          "decimal": 1.8588,
-          "joint_prob": 0.524723,
-          "ev": -0.024621,
-          "kelly": 0.0,
-          "stake_fraction": 0.0
+          "decimal": 1.9787,
+          "joint_prob": 0.508624,
+          "ev": 0.006393,
+          "kelly": 0.006533,
+          "stake_fraction": 0.001633
         }
       ],
       "value": [
@@ -959,12 +933,12 @@
               "opponent": "UTA",
               "side": "home",
               "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
+              "american": -567,
+              "decimal": 1.1764,
+              "fair_prob": 0.8238,
               "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
+              "blend_prob": 0.85515,
+              "edge": 0.03135
             },
             {
               "game_id": "401910143",
@@ -975,9 +949,9 @@
               "american": -294,
               "decimal": 1.3401,
               "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
+              "model_prob": 0.8358,
+              "blend_prob": 0.75255,
+              "edge": 0.02775
             },
             {
               "game_id": "401910141",
@@ -985,119 +959,19 @@
               "opponent": "MIL",
               "side": "away",
               "is_home": false,
-              "american": -234,
-              "decimal": 1.4274,
-              "fair_prob": 0.6776,
-              "model_prob": 0.7726,
-              "blend_prob": 0.70135,
-              "edge": 0.02375
+              "american": -232,
+              "decimal": 1.431,
+              "fair_prob": 0.6763,
+              "model_prob": 0.7724,
+              "blend_prob": 0.700325,
+              "edge": 0.024025
             }
           ],
-          "decimal": 2.2532,
-          "joint_prob": 0.451358,
-          "ev": 0.016979,
-          "kelly": 0.013549,
-          "stake_fraction": 0.003387
-        },
-        {
-          "mode": "value",
-          "legs": 3,
-          "picks": [
-            {
-              "game_id": "401910136",
-              "team": "BOS",
-              "opponent": "UTA",
-              "side": "home",
-              "is_home": true,
-              "american": -562,
-              "decimal": 1.1779,
-              "fair_prob": 0.8228,
-              "model_prob": 0.9492,
-              "blend_prob": 0.8544,
-              "edge": 0.0316
-            },
-            {
-              "game_id": "401910143",
-              "team": "NOP",
-              "opponent": "SAC",
-              "side": "home",
-              "is_home": true,
-              "american": -294,
-              "decimal": 1.3401,
-              "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
-            },
-            {
-              "game_id": "401910134",
-              "team": "MIA",
-              "opponent": "LAC",
-              "side": "home",
-              "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
-            }
-          ],
-          "decimal": 1.9136,
-          "joint_prob": 0.52823,
-          "ev": 0.010832,
-          "kelly": 0.011856,
-          "stake_fraction": 0.002964
-        },
-        {
-          "mode": "value",
-          "legs": 3,
-          "picks": [
-            {
-              "game_id": "401910143",
-              "team": "NOP",
-              "opponent": "SAC",
-              "side": "home",
-              "is_home": true,
-              "american": -294,
-              "decimal": 1.3401,
-              "fair_prob": 0.7248,
-              "model_prob": 0.8385,
-              "blend_prob": 0.753225,
-              "edge": 0.028425
-            },
-            {
-              "game_id": "401910141",
-              "team": "PHX",
-              "opponent": "MIL",
-              "side": "away",
-              "is_home": false,
-              "american": -234,
-              "decimal": 1.4274,
-              "fair_prob": 0.6776,
-              "model_prob": 0.7726,
-              "blend_prob": 0.70135,
-              "edge": 0.02375
-            },
-            {
-              "game_id": "401910134",
-              "team": "MIA",
-              "opponent": "LAC",
-              "side": "home",
-              "is_home": true,
-              "american": -471,
-              "decimal": 1.2123,
-              "fair_prob": 0.7997,
-              "model_prob": 0.8841,
-              "blend_prob": 0.8208,
-              "edge": 0.0211
-            }
-          ],
-          "decimal": 2.319,
-          "joint_prob": 0.433608,
-          "ev": 0.005518,
-          "kelly": 0.004184,
-          "stake_fraction": 0.001046
+          "decimal": 2.256,
+          "joint_prob": 0.450689,
+          "ev": 0.016738,
+          "kelly": 0.013327,
+          "stake_fraction": 0.003332
         }
       ]
     }
