@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-17",
-  "generated_at": "2026-12-17T20:52:58+00:00",
-  "generated_at_taipei": "2026-12-18T04:52:58+08:00",
+  "generated_at": "2026-12-18T00:00:39+00:00",
+  "generated_at_taipei": "2026-12-18T08:00:39+08:00",
   "ratings_generated_at": "2026-12-17T13:59:07+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-17T15:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_45PM.pdf",
+    "report_timestamp_et": "2026-12-17T19:00-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_07_00PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
     ]
   },
   "games_count": 3,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。",
+    "2026-12-17 有 2 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -414,19 +415,19 @@
       "home_rating": 48.66,
       "away_rating": 50.94,
       "home_injury_deduction": 3.29,
-      "away_injury_deduction": 3.85,
+      "away_injury_deduction": 3.93,
       "home_effective_rating": 45.37,
-      "away_effective_rating": 47.09,
+      "away_effective_rating": 47.01,
       "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 0.63,
+      "predicted_margin": 0.71,
       "predicted_home_score": 114.7,
-      "predicted_away_score": 114.1,
-      "predicted_total": 228.8,
-      "home_win_prob": 0.5209,
-      "away_win_prob": 0.4791,
+      "predicted_away_score": 114.0,
+      "predicted_total": 228.7,
+      "home_win_prob": 0.5236,
+      "away_win_prob": 0.4764,
       "predicted_winner": "DEN",
       "predicted_winner_name": "Denver Nuggets",
       "confidence": "low",
@@ -525,6 +526,19 @@
           "deduction": 1.0
         },
         {
+          "player": "Castro, Rafael",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
           "player": "Gueye, Mouhamed",
           "status": "out",
           "status_raw": "Out",
@@ -551,19 +565,6 @@
           "deduction": 0.31
         },
         {
-          "player": "Castro, Rafael",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.75,
-          "impact_share": 0.03,
-          "matched": false,
-          "match_score": 0.0,
-          "deduction": 0.23
-        },
-        {
           "player": "Newell, Asa",
           "status": "out",
           "status_raw": "Out",
@@ -583,9 +584,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.63
       },
-      "generated_at": "2026-12-17T20:52:58+00:00",
+      "generated_at": "2026-12-18T00:00:39+00:00",
       "post_game": false,
-      "lead_time_minutes": 307
+      "lead_time_minutes": 119
     }
   ]
 }
