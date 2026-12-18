@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-17",
-  "generated_at": "2026-12-18T00:00:39+00:00",
-  "odds_fetched_at": "2026-12-18T00:00:39+00:00",
+  "generated_at": "2026-12-18T01:38:11+00:00",
+  "odds_fetched_at": "2026-12-18T01:38:11+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,70 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401910130",
-      "pinnacle_id": 1642008723,
-      "side": "home",
-      "team": "IND",
-      "opponent": "POR",
-      "is_home": true,
-      "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 2.13,
-      "american": 113,
-      "fair_prob": 0.458,
-      "model_prob": 0.7299,
-      "blend_prob": 0.525975,
-      "edge": 0.067975,
-      "same_direction": false
-    },
-    {
-      "game_id": "401910130",
-      "pinnacle_id": 1642008723,
-      "side": "away",
-      "team": "POR",
-      "opponent": "IND",
-      "is_home": false,
-      "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 1.8,
-      "american": -125,
-      "fair_prob": 0.542,
-      "model_prob": 0.2701,
-      "blend_prob": 0.474025,
-      "edge": -0.067975,
-      "same_direction": false
-    },
-    {
-      "game_id": "401910131",
-      "pinnacle_id": 1642023083,
-      "side": "home",
-      "team": "PHI",
-      "opponent": "DAL",
-      "is_home": true,
-      "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 1.3401,
-      "american": -294,
-      "fair_prob": 0.7248,
-      "model_prob": 0.3856,
-      "blend_prob": 0.64,
-      "edge": -0.0848,
-      "same_direction": false
-    },
-    {
-      "game_id": "401910131",
-      "pinnacle_id": 1642023083,
-      "side": "away",
-      "team": "DAL",
-      "opponent": "PHI",
-      "is_home": false,
-      "start_time_utc": "2026-12-18T00:10:00+00:00",
-      "decimal": 3.53,
-      "american": 253,
-      "fair_prob": 0.2752,
-      "model_prob": 0.6144,
-      "blend_prob": 0.36,
-      "edge": 0.0848,
-      "same_direction": false
-    },
-    {
       "game_id": "401910132",
       "pinnacle_id": 1642029287,
       "side": "home",
@@ -91,12 +27,12 @@
       "opponent": "ATL",
       "is_home": true,
       "start_time_utc": "2026-12-18T02:10:00+00:00",
-      "decimal": 1.5747,
-      "american": -174,
-      "fair_prob": 0.6191,
+      "decimal": 1.5917,
+      "american": -169,
+      "fair_prob": 0.6119,
       "model_prob": 0.5236,
-      "blend_prob": 0.595225,
-      "edge": -0.023875,
+      "blend_prob": 0.589825,
+      "edge": -0.022075,
       "same_direction": true
     },
     {
@@ -107,12 +43,12 @@
       "opponent": "DEN",
       "is_home": false,
       "start_time_utc": "2026-12-18T02:10:00+00:00",
-      "decimal": 2.56,
-      "american": 156,
-      "fair_prob": 0.3809,
+      "decimal": 2.51,
+      "american": 151,
+      "fair_prob": 0.3881,
       "model_prob": 0.4764,
-      "blend_prob": 0.404775,
-      "edge": 0.023875,
+      "blend_prob": 0.410175,
+      "edge": 0.022075,
       "same_direction": true
     }
   ],
@@ -124,12 +60,12 @@
         "opponent": "ATL",
         "side": "home",
         "is_home": true,
-        "american": -174,
-        "decimal": 1.5747,
-        "fair_prob": 0.6191,
+        "american": -169,
+        "decimal": 1.5917,
+        "fair_prob": 0.6119,
         "model_prob": 0.5236,
-        "blend_prob": 0.595225,
-        "edge": -0.023875
+        "blend_prob": 0.589825,
+        "edge": -0.022075
       }
     ],
     "value": [
@@ -139,12 +75,12 @@
         "opponent": "DEN",
         "side": "away",
         "is_home": false,
-        "american": 156,
-        "decimal": 2.56,
-        "fair_prob": 0.3809,
+        "american": 151,
+        "decimal": 2.51,
+        "fair_prob": 0.3881,
         "model_prob": 0.4764,
-        "blend_prob": 0.404775,
-        "edge": 0.023875
+        "blend_prob": 0.410175,
+        "edge": 0.022075
       }
     ]
   },
@@ -159,6 +95,7 @@
     }
   },
   "warnings": [
+    "Pinnacle 找不到對應賽事：POR @ IND、DAL @ PHI",
     "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
     "2 關 value：只有 1 條合格腿，湊不成 2 關。",
     "3 關 safe：只有 1 條合格腿，湊不成 3 關。",
