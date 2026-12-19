@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-20",
-  "generated_at": "2026-12-19T17:24:56+00:00",
-  "generated_at_taipei": "2026-12-20T01:24:56+08:00",
+  "generated_at": "2026-12-19T20:00:13+00:00",
+  "generated_at_taipei": "2026-12-20T04:00:13+08:00",
   "ratings_generated_at": "2026-12-19T12:57:09+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-19T12:15-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_12_15PM.pdf",
+    "report_timestamp_et": "2026-12-19T15:00-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_00PM.pdf",
     "warnings": [
       "最新傷病報告只有其他比賽日期（2026-12-19），沒有 2026-12-20；仍保留 7 筆當日出賽球隊的傷兵，請留意狀態可能已過時。",
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
@@ -62,9 +62,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1595
+      "lead_time_minutes": 1440
     },
     {
       "game_id": "401910150",
@@ -106,9 +106,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1625
+      "lead_time_minutes": 1470
     },
     {
       "game_id": "401910151",
@@ -150,9 +150,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1655
+      "lead_time_minutes": 1500
     },
     {
       "game_id": "401910152",
@@ -194,9 +194,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1775
+      "lead_time_minutes": 1620
     },
     {
       "game_id": "401910153",
@@ -238,9 +238,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1775
+      "lead_time_minutes": 1620
     },
     {
       "game_id": "401910154",
@@ -257,20 +257,20 @@
       "away_team_name": "Oklahoma City Thunder",
       "home_rating": 51.23,
       "away_rating": 51.2,
-      "home_injury_deduction": 4.55,
+      "home_injury_deduction": 4.64,
       "away_injury_deduction": 0.0,
-      "home_effective_rating": 46.68,
+      "home_effective_rating": 46.59,
       "away_effective_rating": 51.2,
       "home_rest_days": 2,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -1.67,
-      "predicted_home_score": 110.5,
+      "predicted_margin": -1.76,
+      "predicted_home_score": 110.4,
       "predicted_away_score": 112.2,
       "predicted_total": 222.6,
-      "home_win_prob": 0.4447,
-      "away_win_prob": 0.5553,
+      "home_win_prob": 0.4417,
+      "away_win_prob": 0.5583,
       "predicted_winner": "OKC",
       "predicted_winner_name": "Oklahoma City Thunder",
       "confidence": "low",
@@ -342,16 +342,16 @@
         },
         {
           "player": "Castro, Rafael",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "doubtful",
+          "status_raw": "Doubtful",
           "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 0.75,
           "impact_share": 0.03,
           "matched": false,
           "match_score": 0.0,
-          "deduction": 0.14
+          "deduction": 0.23
         },
         {
           "player": "Newell, Asa",
@@ -374,9 +374,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1835
+      "lead_time_minutes": 1680
     },
     {
       "game_id": "401910155",
@@ -418,9 +418,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1835
+      "lead_time_minutes": 1680
     },
     {
       "game_id": "401910156",
@@ -462,9 +462,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1895
+      "lead_time_minutes": 1740
     },
     {
       "game_id": "401910157",
@@ -506,9 +506,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 1895
+      "lead_time_minutes": 1740
     },
     {
       "game_id": "401910158",
@@ -550,9 +550,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T17:24:56+00:00",
+      "generated_at": "2026-12-19T20:00:13+00:00",
       "post_game": false,
-      "lead_time_minutes": 2015
+      "lead_time_minutes": 1860
     }
   ]
 }
