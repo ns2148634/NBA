@@ -3,30 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-19",
-  "fetched_at": "2026-12-19T20:00:27+00:00",
-  "warnings": [],
+  "fetched_at": "2026-12-19T23:39:09+00:00",
+  "warnings": [
+    "Pinnacle 找不到對應賽事：POR @ CHA"
+  ],
   "games": [
-    {
-      "game_id": "401910145",
-      "pinnacle_id": 1642166481,
-      "home_team": "CHA",
-      "away_team": "POR",
-      "start_time_utc": "2026-12-19T23:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0245,
-        "home": {
-          "american": 140,
-          "decimal": 2.4,
-          "fair_prob": 0.4067
-        },
-        "away": {
-          "american": -155,
-          "decimal": 1.6452,
-          "fair_prob": 0.5933
-        }
-      }
-    },
     {
       "game_id": "401910146",
       "pinnacle_id": 1642170219,
@@ -35,16 +16,16 @@
       "start_time_utc": "2026-12-20T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0263,
+        "vig": 0.02,
         "home": {
-          "american": -163,
-          "decimal": 1.6135,
-          "fair_prob": 0.6039
+          "american": -151,
+          "decimal": 1.6623,
+          "fair_prob": 0.5898
         },
         "away": {
-          "american": 146,
-          "decimal": 2.46,
-          "fair_prob": 0.3961
+          "american": 139,
+          "decimal": 2.39,
+          "fair_prob": 0.4102
         }
       }
     },
@@ -56,16 +37,16 @@
       "start_time_utc": "2026-12-20T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0335,
+        "vig": 0.0275,
         "home": {
-          "american": -236,
-          "decimal": 1.4237,
-          "fair_prob": 0.6796
+          "american": -201,
+          "decimal": 1.4975,
+          "fair_prob": 0.6499
         },
         "away": {
-          "american": 202,
-          "decimal": 3.02,
-          "fair_prob": 0.3204
+          "american": 178,
+          "decimal": 2.78,
+          "fair_prob": 0.3501
         }
       }
     },
@@ -77,16 +58,16 @@
       "start_time_utc": "2026-12-20T02:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0318,
+        "vig": 0.0225,
         "home": {
-          "american": -205,
-          "decimal": 1.4878,
-          "fair_prob": 0.6514
+          "american": -246,
+          "decimal": 1.4065,
+          "fair_prob": 0.6953
         },
         "away": {
-          "american": 178,
-          "decimal": 2.78,
-          "fair_prob": 0.3486
+          "american": 221,
+          "decimal": 3.21,
+          "fair_prob": 0.3047
         }
       }
     }
