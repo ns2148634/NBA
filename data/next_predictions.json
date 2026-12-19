@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-19",
-  "generated_at": "2026-12-18T23:59:53+00:00",
-  "generated_at_taipei": "2026-12-19T07:59:53+08:00",
+  "generated_at": "2026-12-19T01:28:40+00:00",
+  "generated_at_taipei": "2026-12-19T09:28:40+08:00",
   "ratings_generated_at": "2026-12-18T13:39:51+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-18T18:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
+    "report_timestamp_et": "2026-12-18T20:15-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
     ]
@@ -152,9 +152,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T23:59:53+00:00",
+      "generated_at": "2026-12-19T01:28:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1380
+      "lead_time_minutes": 1291
     },
     {
       "game_id": "401910146",
@@ -288,9 +288,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T23:59:53+00:00",
+      "generated_at": "2026-12-19T01:28:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1440
+      "lead_time_minutes": 1351
     },
     {
       "game_id": "401910147",
@@ -411,9 +411,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T23:59:53+00:00",
+      "generated_at": "2026-12-19T01:28:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1500
+      "lead_time_minutes": 1411
     },
     {
       "game_id": "401910148",
@@ -430,24 +430,90 @@
       "away_team_name": "Los Angeles Lakers",
       "home_rating": 47.76,
       "away_rating": 54.35,
-      "home_injury_deduction": 0.0,
+      "home_injury_deduction": 1.8,
       "away_injury_deduction": 0.0,
-      "home_effective_rating": 47.76,
+      "home_effective_rating": 45.96,
       "away_effective_rating": 54.35,
       "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -4.24,
-      "predicted_home_score": 115.7,
-      "predicted_away_score": 119.9,
-      "predicted_total": 235.6,
-      "home_win_prob": 0.3619,
-      "away_win_prob": 0.6381,
+      "predicted_margin": -6.04,
+      "predicted_home_score": 114.3,
+      "predicted_away_score": 120.4,
+      "predicted_total": 234.7,
+      "home_win_prob": 0.3074,
+      "away_win_prob": 0.6926,
       "predicted_winner": "LAL",
       "predicted_winner_name": "Los Angeles Lakers",
       "confidence": "medium",
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "player": "Hachimura, Rui",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.1238,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.58
+        },
+        {
+          "player": "Jones Jr., Derrick",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0939,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.44
+        },
+        {
+          "player": "Brazile, Trevon",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Thumb Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0343,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.36
+        },
+        {
+          "player": "Dunn, Kris",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Trade Pending",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0698,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.33
+        },
+        {
+          "player": "Whitmore, Cam",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0097,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.1
+        }
+      ],
       "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
@@ -455,9 +521,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.61
       },
-      "generated_at": "2026-12-18T23:59:53+00:00",
+      "generated_at": "2026-12-19T01:28:40+00:00",
       "post_game": false,
-      "lead_time_minutes": 1560
+      "lead_time_minutes": 1471
     }
   ]
 }
