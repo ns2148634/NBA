@@ -2,12 +2,93 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-18",
-  "fetched_at": "2026-12-19T01:28:54+00:00",
-  "warnings": [
-    "Pinnacle 在 2026-12-18（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：OKC @ CHA、NYK @ WAS、GSW @ TOR、UTA @ BOS、ORL @ BKN、CLE @ DET、LAC @ MIA、HOU @ MEM、PHX @ MIL、LAL @ MIN、SAC @ NOP、CHI @ SAS",
-    "本次沒有任何比賽取得 Pinnacle 賠率。"
-  ],
-  "games": []
+  "game_date": "2026-12-19",
+  "fetched_at": "2026-12-19T17:25:10+00:00",
+  "warnings": [],
+  "games": [
+    {
+      "game_id": "401910145",
+      "pinnacle_id": 1642166481,
+      "home_team": "CHA",
+      "away_team": "POR",
+      "start_time_utc": "2026-12-19T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0316,
+        "home": {
+          "american": 164,
+          "decimal": 2.64,
+          "fair_prob": 0.3672
+        },
+        "away": {
+          "american": -188,
+          "decimal": 1.5319,
+          "fair_prob": 0.6328
+        }
+      }
+    },
+    {
+      "game_id": "401910146",
+      "pinnacle_id": 1642170219,
+      "home_team": "ATL",
+      "away_team": "ORL",
+      "start_time_utc": "2026-12-20T00:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0259,
+        "home": {
+          "american": -173,
+          "decimal": 1.578,
+          "fair_prob": 0.6177
+        },
+        "away": {
+          "american": 155,
+          "decimal": 2.55,
+          "fair_prob": 0.3823
+        }
+      }
+    },
+    {
+      "game_id": "401910147",
+      "pinnacle_id": 1642177259,
+      "home_team": "DAL",
+      "away_team": "CHI",
+      "start_time_utc": "2026-12-20T01:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0272,
+        "home": {
+          "american": -216,
+          "decimal": 1.463,
+          "fair_prob": 0.6655
+        },
+        "away": {
+          "american": 191,
+          "decimal": 2.91,
+          "fair_prob": 0.3345
+        }
+      }
+    },
+    {
+      "game_id": "401910148",
+      "pinnacle_id": 1642177258,
+      "home_team": "DEN",
+      "away_team": "LAL",
+      "start_time_utc": "2026-12-20T02:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0269,
+        "home": {
+          "american": -197,
+          "decimal": 1.5076,
+          "fair_prob": 0.6459
+        },
+        "away": {
+          "american": 175,
+          "decimal": 2.75,
+          "fair_prob": 0.3541
+        }
+      }
+    }
+  ]
 }

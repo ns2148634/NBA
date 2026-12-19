@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "source": "pinnacle",
-  "game_date": "2026-12-18",
-  "generated_at": "2026-12-19T01:28:54+00:00",
-  "odds_fetched_at": "2026-12-19T01:28:54+00:00",
+  "game_date": "2026-12-19",
+  "generated_at": "2026-12-19T17:25:10+00:00",
+  "odds_fetched_at": "2026-12-19T17:25:10+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -18,9 +18,152 @@
     "top_n": 3,
     "kelly_fraction": 0.25
   },
-  "legs": [],
+  "legs": [
+    {
+      "game_id": "401910145",
+      "pinnacle_id": 1642166481,
+      "side": "home",
+      "team": "CHA",
+      "opponent": "POR",
+      "is_home": true,
+      "start_time_utc": "2026-12-19T23:10:00+00:00",
+      "decimal": 2.64,
+      "american": 164,
+      "fair_prob": 0.3672,
+      "model_prob": 0.6718,
+      "blend_prob": 0.44335,
+      "edge": 0.07615,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910145",
+      "pinnacle_id": 1642166481,
+      "side": "away",
+      "team": "POR",
+      "opponent": "CHA",
+      "is_home": false,
+      "start_time_utc": "2026-12-19T23:10:00+00:00",
+      "decimal": 1.5319,
+      "american": -188,
+      "fair_prob": 0.6328,
+      "model_prob": 0.3282,
+      "blend_prob": 0.55665,
+      "edge": -0.07615,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910146",
+      "pinnacle_id": 1642170219,
+      "side": "home",
+      "team": "ATL",
+      "opponent": "ORL",
+      "is_home": true,
+      "start_time_utc": "2026-12-20T00:10:00+00:00",
+      "decimal": 1.578,
+      "american": -173,
+      "fair_prob": 0.6177,
+      "model_prob": 0.3984,
+      "blend_prob": 0.562875,
+      "edge": -0.054825,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910146",
+      "pinnacle_id": 1642170219,
+      "side": "away",
+      "team": "ORL",
+      "opponent": "ATL",
+      "is_home": false,
+      "start_time_utc": "2026-12-20T00:10:00+00:00",
+      "decimal": 2.55,
+      "american": 155,
+      "fair_prob": 0.3823,
+      "model_prob": 0.6016,
+      "blend_prob": 0.437125,
+      "edge": 0.054825,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910147",
+      "pinnacle_id": 1642177259,
+      "side": "home",
+      "team": "DAL",
+      "opponent": "CHI",
+      "is_home": true,
+      "start_time_utc": "2026-12-20T01:10:00+00:00",
+      "decimal": 1.463,
+      "american": -216,
+      "fair_prob": 0.6655,
+      "model_prob": 0.5893,
+      "blend_prob": 0.64645,
+      "edge": -0.01905,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910147",
+      "pinnacle_id": 1642177259,
+      "side": "away",
+      "team": "CHI",
+      "opponent": "DAL",
+      "is_home": false,
+      "start_time_utc": "2026-12-20T01:10:00+00:00",
+      "decimal": 2.91,
+      "american": 191,
+      "fair_prob": 0.3345,
+      "model_prob": 0.4107,
+      "blend_prob": 0.35355,
+      "edge": 0.01905,
+      "same_direction": true
+    },
+    {
+      "game_id": "401910148",
+      "pinnacle_id": 1642177258,
+      "side": "home",
+      "team": "DEN",
+      "opponent": "LAL",
+      "is_home": true,
+      "start_time_utc": "2026-12-20T02:10:00+00:00",
+      "decimal": 1.5076,
+      "american": -197,
+      "fair_prob": 0.6459,
+      "model_prob": 0.315,
+      "blend_prob": 0.563175,
+      "edge": -0.082725,
+      "same_direction": false
+    },
+    {
+      "game_id": "401910148",
+      "pinnacle_id": 1642177258,
+      "side": "away",
+      "team": "LAL",
+      "opponent": "DEN",
+      "is_home": false,
+      "start_time_utc": "2026-12-20T02:10:00+00:00",
+      "decimal": 2.75,
+      "american": 175,
+      "fair_prob": 0.3541,
+      "model_prob": 0.685,
+      "blend_prob": 0.436825,
+      "edge": 0.082725,
+      "same_direction": false
+    }
+  ],
   "candidates": {
-    "safe": [],
+    "safe": [
+      {
+        "game_id": "401910147",
+        "team": "DAL",
+        "opponent": "CHI",
+        "side": "home",
+        "is_home": true,
+        "american": -216,
+        "decimal": 1.463,
+        "fair_prob": 0.6655,
+        "model_prob": 0.5893,
+        "blend_prob": 0.64645,
+        "edge": -0.01905
+      }
+    ],
     "value": []
   },
   "suggestions": {
@@ -34,11 +177,8 @@
     }
   },
   "warnings": [
-    "Pinnacle 在 2026-12-18（ET）查無可用的 NBA 賽程。",
-    "Pinnacle 找不到對應賽事：OKC @ CHA、NYK @ WAS、GSW @ TOR、UTA @ BOS、ORL @ BKN、CLE @ DET、LAC @ MIA、HOU @ MEM、PHX @ MIL、LAL @ MIN、SAC @ NOP、CHI @ SAS",
-    "本次沒有任何比賽取得 Pinnacle 賠率。",
-    "沒有任何比賽同時具備預測與 Pinnacle 賠率，無法計算串關。",
-    "safe 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
-    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。"
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }
