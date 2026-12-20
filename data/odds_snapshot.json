@@ -2,51 +2,217 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-19",
-  "fetched_at": "2026-12-20T01:15:27+00:00",
-  "warnings": [
-    "Pinnacle 找不到對應賽事：POR @ CHA、ORL @ ATL"
-  ],
+  "game_date": "2026-12-20",
+  "fetched_at": "2026-12-20T17:35:01+00:00",
+  "warnings": [],
   "games": [
     {
-      "game_id": "401910147",
-      "pinnacle_id": 1642177259,
-      "home_team": "DAL",
-      "away_team": "CHI",
-      "start_time_utc": "2026-12-20T01:10:00+00:00",
+      "game_id": "401910149",
+      "pinnacle_id": 1642177261,
+      "home_team": "BKN",
+      "away_team": "WAS",
+      "start_time_utc": "2026-12-20T20:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0564,
+        "vig": 0.0298,
         "home": {
-          "american": -301,
-          "decimal": 1.3322,
-          "fair_prob": 0.7105
+          "american": -140,
+          "decimal": 1.7143,
+          "fair_prob": 0.5665
         },
         "away": {
-          "american": 227,
-          "decimal": 3.27,
-          "fair_prob": 0.2895
+          "american": 124,
+          "decimal": 2.24,
+          "fair_prob": 0.4335
         }
       }
     },
     {
-      "game_id": "401910148",
-      "pinnacle_id": 1642177258,
-      "home_team": "DEN",
-      "away_team": "LAL",
-      "start_time_utc": "2026-12-20T02:10:00+00:00",
+      "game_id": "401910150",
+      "pinnacle_id": 1642174808,
+      "home_team": "TOR",
+      "away_team": "HOU",
+      "start_time_utc": "2026-12-20T20:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0229,
+        "vig": 0.0293,
         "home": {
-          "american": -243,
-          "decimal": 1.4115,
-          "fair_prob": 0.6926
+          "american": 262,
+          "decimal": 3.62,
+          "fair_prob": 0.2684
         },
         "away": {
-          "american": 218,
-          "decimal": 3.18,
-          "fair_prob": 0.3074
+          "american": -305,
+          "decimal": 1.3279,
+          "fair_prob": 0.7316
+        }
+      }
+    },
+    {
+      "game_id": "401910151",
+      "pinnacle_id": 1642170281,
+      "home_team": "MEM",
+      "away_team": "PHX",
+      "start_time_utc": "2026-12-20T21:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0261,
+        "home": {
+          "american": -187,
+          "decimal": 1.5348,
+          "fair_prob": 0.635
+        },
+        "away": {
+          "american": 167,
+          "decimal": 2.67,
+          "fair_prob": 0.365
+        }
+      }
+    },
+    {
+      "game_id": "401910152",
+      "pinnacle_id": 1642197581,
+      "home_team": "CLE",
+      "away_team": "UTA",
+      "start_time_utc": "2026-12-20T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0289,
+        "home": {
+          "american": -277,
+          "decimal": 1.361,
+          "fair_prob": 0.7141
+        },
+        "away": {
+          "american": 240,
+          "decimal": 3.4,
+          "fair_prob": 0.2859
+        }
+      }
+    },
+    {
+      "game_id": "401910153",
+      "pinnacle_id": 1642197582,
+      "home_team": "MIA",
+      "away_team": "SAC",
+      "start_time_utc": "2026-12-20T23:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0321,
+        "home": {
+          "american": -654,
+          "decimal": 1.1529,
+          "fair_prob": 0.8404
+        },
+        "away": {
+          "american": 507,
+          "decimal": 6.07,
+          "fair_prob": 0.1596
+        }
+      }
+    },
+    {
+      "game_id": "401910154",
+      "pinnacle_id": 1642197698,
+      "home_team": "ATL",
+      "away_team": "OKC",
+      "start_time_utc": "2026-12-21T00:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0299,
+        "home": {
+          "american": 102,
+          "decimal": 2.02,
+          "fair_prob": 0.4807
+        },
+        "away": {
+          "american": -115,
+          "decimal": 1.8696,
+          "fair_prob": 0.5193
+        }
+      }
+    },
+    {
+      "game_id": "401910155",
+      "pinnacle_id": 1642197580,
+      "home_team": "NOP",
+      "away_team": "SAS",
+      "start_time_utc": "2026-12-21T00:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0312,
+        "home": {
+          "american": 334,
+          "decimal": 4.34,
+          "fair_prob": 0.2234
+        },
+        "away": {
+          "american": -402,
+          "decimal": 1.2488,
+          "fair_prob": 0.7766
+        }
+      }
+    },
+    {
+      "game_id": "401910156",
+      "pinnacle_id": 1642197601,
+      "home_team": "BOS",
+      "away_team": "DET",
+      "start_time_utc": "2026-12-21T01:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0359,
+        "home": {
+          "american": -340,
+          "decimal": 1.2941,
+          "fair_prob": 0.746
+        },
+        "away": {
+          "american": 280,
+          "decimal": 3.8,
+          "fair_prob": 0.254
+        }
+      }
+    },
+    {
+      "game_id": "401910157",
+      "pinnacle_id": 1642199421,
+      "home_team": "MIL",
+      "away_team": "GSW",
+      "start_time_utc": "2026-12-21T01:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.031,
+        "home": {
+          "american": 161,
+          "decimal": 2.61,
+          "fair_prob": 0.3716
+        },
+        "away": {
+          "american": -184,
+          "decimal": 1.5435,
+          "fair_prob": 0.6284
+        }
+      }
+    },
+    {
+      "game_id": "401910158",
+      "pinnacle_id": 1642199419,
+      "home_team": "LAC",
+      "away_team": "IND",
+      "start_time_utc": "2026-12-21T03:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0309,
+        "home": {
+          "american": 172,
+          "decimal": 2.72,
+          "fair_prob": 0.3566
+        },
+        "away": {
+          "american": -197,
+          "decimal": 1.5076,
+          "fair_prob": 0.6434
         }
       }
     }
