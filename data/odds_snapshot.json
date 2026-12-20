@@ -3,32 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-19",
-  "fetched_at": "2026-12-19T23:39:09+00:00",
+  "fetched_at": "2026-12-20T01:15:27+00:00",
   "warnings": [
-    "Pinnacle 找不到對應賽事：POR @ CHA"
+    "Pinnacle 找不到對應賽事：POR @ CHA、ORL @ ATL"
   ],
   "games": [
-    {
-      "game_id": "401910146",
-      "pinnacle_id": 1642170219,
-      "home_team": "ATL",
-      "away_team": "ORL",
-      "start_time_utc": "2026-12-20T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.02,
-        "home": {
-          "american": -151,
-          "decimal": 1.6623,
-          "fair_prob": 0.5898
-        },
-        "away": {
-          "american": 139,
-          "decimal": 2.39,
-          "fair_prob": 0.4102
-        }
-      }
-    },
     {
       "game_id": "401910147",
       "pinnacle_id": 1642177259,
@@ -37,16 +16,16 @@
       "start_time_utc": "2026-12-20T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0275,
+        "vig": 0.0564,
         "home": {
-          "american": -201,
-          "decimal": 1.4975,
-          "fair_prob": 0.6499
+          "american": -301,
+          "decimal": 1.3322,
+          "fair_prob": 0.7105
         },
         "away": {
-          "american": 178,
-          "decimal": 2.78,
-          "fair_prob": 0.3501
+          "american": 227,
+          "decimal": 3.27,
+          "fair_prob": 0.2895
         }
       }
     },
@@ -58,16 +37,16 @@
       "start_time_utc": "2026-12-20T02:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0225,
+        "vig": 0.0229,
         "home": {
-          "american": -246,
-          "decimal": 1.4065,
-          "fair_prob": 0.6953
+          "american": -243,
+          "decimal": 1.4115,
+          "fair_prob": 0.6926
         },
         "away": {
-          "american": 221,
-          "decimal": 3.21,
-          "fair_prob": 0.3047
+          "american": 218,
+          "decimal": 3.18,
+          "fair_prob": 0.3074
         }
       }
     }

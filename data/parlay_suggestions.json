@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-19",
-  "generated_at": "2026-12-19T23:39:09+00:00",
-  "odds_fetched_at": "2026-12-19T23:39:09+00:00",
+  "generated_at": "2026-12-20T01:15:27+00:00",
+  "odds_fetched_at": "2026-12-20T01:15:27+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,38 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401910146",
-      "pinnacle_id": 1642170219,
-      "side": "home",
-      "team": "ATL",
-      "opponent": "ORL",
-      "is_home": true,
-      "start_time_utc": "2026-12-20T00:10:00+00:00",
-      "decimal": 1.6623,
-      "american": -151,
-      "fair_prob": 0.5898,
-      "model_prob": 0.5481,
-      "blend_prob": 0.579375,
-      "edge": -0.010425,
-      "same_direction": true
-    },
-    {
-      "game_id": "401910146",
-      "pinnacle_id": 1642170219,
-      "side": "away",
-      "team": "ORL",
-      "opponent": "ATL",
-      "is_home": false,
-      "start_time_utc": "2026-12-20T00:10:00+00:00",
-      "decimal": 2.39,
-      "american": 139,
-      "fair_prob": 0.4102,
-      "model_prob": 0.4519,
-      "blend_prob": 0.420625,
-      "edge": 0.010425,
-      "same_direction": true
-    },
-    {
       "game_id": "401910147",
       "pinnacle_id": 1642177259,
       "side": "home",
@@ -59,12 +27,12 @@
       "opponent": "CHI",
       "is_home": true,
       "start_time_utc": "2026-12-20T01:10:00+00:00",
-      "decimal": 1.4975,
-      "american": -201,
-      "fair_prob": 0.6499,
+      "decimal": 1.3322,
+      "american": -301,
+      "fair_prob": 0.7105,
       "model_prob": 0.6996,
-      "blend_prob": 0.662325,
-      "edge": 0.012425,
+      "blend_prob": 0.707775,
+      "edge": -0.002725,
       "same_direction": true
     },
     {
@@ -75,12 +43,12 @@
       "opponent": "DAL",
       "is_home": false,
       "start_time_utc": "2026-12-20T01:10:00+00:00",
-      "decimal": 2.78,
-      "american": 178,
-      "fair_prob": 0.3501,
+      "decimal": 3.27,
+      "american": 227,
+      "fair_prob": 0.2895,
       "model_prob": 0.3004,
-      "blend_prob": 0.337675,
-      "edge": -0.012425,
+      "blend_prob": 0.292225,
+      "edge": 0.002725,
       "same_direction": true
     },
     {
@@ -91,12 +59,12 @@
       "opponent": "LAL",
       "is_home": true,
       "start_time_utc": "2026-12-20T02:10:00+00:00",
-      "decimal": 1.4065,
-      "american": -246,
-      "fair_prob": 0.6953,
-      "model_prob": 0.4575,
-      "blend_prob": 0.63585,
-      "edge": -0.05945,
+      "decimal": 1.4115,
+      "american": -243,
+      "fair_prob": 0.6926,
+      "model_prob": 0.4688,
+      "blend_prob": 0.63665,
+      "edge": -0.05595,
       "same_direction": false
     },
     {
@@ -107,12 +75,12 @@
       "opponent": "DEN",
       "is_home": false,
       "start_time_utc": "2026-12-20T02:10:00+00:00",
-      "decimal": 3.21,
-      "american": 221,
-      "fair_prob": 0.3047,
-      "model_prob": 0.5425,
-      "blend_prob": 0.36415,
-      "edge": 0.05945,
+      "decimal": 3.18,
+      "american": 218,
+      "fair_prob": 0.3074,
+      "model_prob": 0.5312,
+      "blend_prob": 0.36335,
+      "edge": 0.05595,
       "same_direction": false
     }
   ],
@@ -124,70 +92,19 @@
         "opponent": "CHI",
         "side": "home",
         "is_home": true,
-        "american": -201,
-        "decimal": 1.4975,
-        "fair_prob": 0.6499,
+        "american": -301,
+        "decimal": 1.3322,
+        "fair_prob": 0.7105,
         "model_prob": 0.6996,
-        "blend_prob": 0.662325,
-        "edge": 0.012425
-      },
-      {
-        "game_id": "401910146",
-        "team": "ATL",
-        "opponent": "ORL",
-        "side": "home",
-        "is_home": true,
-        "american": -151,
-        "decimal": 1.6623,
-        "fair_prob": 0.5898,
-        "model_prob": 0.5481,
-        "blend_prob": 0.579375,
-        "edge": -0.010425
+        "blend_prob": 0.707775,
+        "edge": -0.002725
       }
     ],
     "value": []
   },
   "suggestions": {
     "2": {
-      "safe": [
-        {
-          "mode": "safe",
-          "legs": 2,
-          "picks": [
-            {
-              "game_id": "401910147",
-              "team": "DAL",
-              "opponent": "CHI",
-              "side": "home",
-              "is_home": true,
-              "american": -201,
-              "decimal": 1.4975,
-              "fair_prob": 0.6499,
-              "model_prob": 0.6996,
-              "blend_prob": 0.662325,
-              "edge": 0.012425
-            },
-            {
-              "game_id": "401910146",
-              "team": "ATL",
-              "opponent": "ORL",
-              "side": "home",
-              "is_home": true,
-              "american": -151,
-              "decimal": 1.6623,
-              "fair_prob": 0.5898,
-              "model_prob": 0.5481,
-              "blend_prob": 0.579375,
-              "edge": -0.010425
-            }
-          ],
-          "decimal": 2.4893,
-          "joint_prob": 0.383735,
-          "ev": -0.044772,
-          "kelly": 0.0,
-          "stake_fraction": 0.0
-        }
-      ],
+      "safe": [],
       "value": []
     },
     "3": {
@@ -196,8 +113,9 @@
     }
   },
   "warnings": [
-    "Pinnacle 找不到對應賽事：POR @ CHA",
+    "Pinnacle 找不到對應賽事：POR @ CHA、ORL @ ATL",
     "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
-    "3 關 safe：只有 2 條合格腿，湊不成 3 關。"
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }

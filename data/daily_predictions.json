@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-19",
-  "generated_at": "2026-12-19T23:39:09+00:00",
-  "generated_at_taipei": "2026-12-20T07:39:09+08:00",
+  "generated_at": "2026-12-20T01:15:27+00:00",
+  "generated_at_taipei": "2026-12-20T09:15:27+08:00",
   "ratings_generated_at": "2026-12-19T12:57:09+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-19T18:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
+    "report_timestamp_et": "2026-12-19T20:15-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。"
     ]
@@ -18,7 +18,7 @@
   "games_count": 4,
   "warnings": [
     "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（499 人）。",
-    "2026-12-19 有 1 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
+    "2026-12-19 有 3 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -734,19 +734,19 @@
       "home_rating": 47.76,
       "away_rating": 55.52,
       "home_injury_deduction": 0.61,
-      "away_injury_deduction": 3.29,
+      "away_injury_deduction": 3.63,
       "home_effective_rating": 47.15,
-      "away_effective_rating": 52.23,
+      "away_effective_rating": 51.89,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -1.28,
+      "predicted_margin": -0.94,
       "predicted_home_score": 116.5,
-      "predicted_away_score": 117.7,
-      "predicted_total": 234.2,
-      "home_win_prob": 0.4575,
-      "away_win_prob": 0.5425,
+      "predicted_away_score": 117.5,
+      "predicted_total": 234.0,
+      "home_win_prob": 0.4688,
+      "away_win_prob": 0.5312,
       "predicted_winner": "LAL",
       "predicted_winner_name": "Los Angeles Lakers",
       "confidence": "low",
@@ -820,29 +820,29 @@
         },
         {
           "player": "Thybulle, Matisse",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Knee Contusion / Bone Bruise",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.0512,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.24
+          "deduction": 0.53
         },
         {
           "player": "Thiero, Adou",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Left Orbital Contusion",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.0085,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.04
+          "deduction": 0.09
         },
         {
           "player": "James, Bronny",
@@ -864,9 +864,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.68
       },
-      "generated_at": "2026-12-19T23:39:09+00:00",
+      "generated_at": "2026-12-20T01:15:27+00:00",
       "post_game": false,
-      "lead_time_minutes": 141
+      "lead_time_minutes": 45
     }
   ]
 }
