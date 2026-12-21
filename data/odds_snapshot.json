@@ -3,95 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-20",
-  "fetched_at": "2026-12-21T00:02:21+00:00",
+  "fetched_at": "2026-12-21T01:26:42+00:00",
   "warnings": [
-    "Pinnacle 找不到對應賽事：WAS @ BKN、HOU @ TOR、PHX @ MEM、UTA @ CLE、SAC @ MIA"
+    "Pinnacle 找不到對應賽事：WAS @ BKN、HOU @ TOR、PHX @ MEM、UTA @ CLE、SAC @ MIA、OKC @ ATL、SAS @ NOP、DET @ BOS、GSW @ MIL"
   ],
   "games": [
-    {
-      "game_id": "401910154",
-      "pinnacle_id": 1642197698,
-      "home_team": "ATL",
-      "away_team": "OKC",
-      "start_time_utc": "2026-12-21T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0196,
-        "home": {
-          "american": -105,
-          "decimal": 1.9524,
-          "fair_prob": 0.5024
-        },
-        "away": {
-          "american": -103,
-          "decimal": 1.9709,
-          "fair_prob": 0.4976
-        }
-      }
-    },
-    {
-      "game_id": "401910155",
-      "pinnacle_id": 1642197580,
-      "home_team": "NOP",
-      "away_team": "SAS",
-      "start_time_utc": "2026-12-21T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0243,
-        "home": {
-          "american": 341,
-          "decimal": 4.41,
-          "fair_prob": 0.2214
-        },
-        "away": {
-          "american": -394,
-          "decimal": 1.2538,
-          "fair_prob": 0.7786
-        }
-      }
-    },
-    {
-      "game_id": "401910156",
-      "pinnacle_id": 1642197601,
-      "home_team": "BOS",
-      "away_team": "DET",
-      "start_time_utc": "2026-12-21T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.03,
-        "home": {
-          "american": -343,
-          "decimal": 1.2915,
-          "fair_prob": 0.7517
-        },
-        "away": {
-          "american": 291,
-          "decimal": 3.91,
-          "fair_prob": 0.2483
-        }
-      }
-    },
-    {
-      "game_id": "401910157",
-      "pinnacle_id": 1642199421,
-      "home_team": "MIL",
-      "away_team": "GSW",
-      "start_time_utc": "2026-12-21T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0336,
-        "home": {
-          "american": 214,
-          "decimal": 3.14,
-          "fair_prob": 0.3081
-        },
-        "away": {
-          "american": -251,
-          "decimal": 1.3984,
-          "fair_prob": 0.6919
-        }
-      }
-    },
     {
       "game_id": "401910158",
       "pinnacle_id": 1642199419,
