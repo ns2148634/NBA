@@ -2,30 +2,70 @@
   "schema_version": 1,
   "source": "pinnacle",
   "league_id": 487,
-  "game_date": "2026-12-21",
-  "fetched_at": "2026-12-22T03:25:48+00:00",
-  "warnings": [
-    "Pinnacle 找不到對應賽事：PHI @ CHA、NYK @ CLE、SAC @ ORL、POR @ BKN、CHI @ MIA、PHX @ MIN、MEM @ NOP、MIL @ SAS、IND @ LAL"
-  ],
+  "game_date": "2026-12-22",
+  "fetched_at": "2026-12-22T19:46:30+00:00",
+  "warnings": [],
   "games": [
     {
-      "game_id": "401910168",
-      "pinnacle_id": 1642228397,
-      "home_team": "LAC",
-      "away_team": "DEN",
-      "start_time_utc": "2026-12-22T03:40:00+00:00",
+      "game_id": "401910169",
+      "pinnacle_id": 1642271802,
+      "home_team": "WAS",
+      "away_team": "TOR",
+      "start_time_utc": "2026-12-23T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0311,
+        "vig": 0.0242,
         "home": {
-          "american": 341,
-          "decimal": 4.41,
-          "fair_prob": 0.2199
+          "american": -108,
+          "decimal": 1.9259,
+          "fair_prob": 0.507
         },
         "away": {
-          "american": -411,
-          "decimal": 1.2433,
-          "fair_prob": 0.7801
+          "american": -102,
+          "decimal": 1.9804,
+          "fair_prob": 0.493
+        }
+      }
+    },
+    {
+      "game_id": "401910170",
+      "pinnacle_id": 1642271842,
+      "home_team": "OKC",
+      "away_team": "DET",
+      "start_time_utc": "2026-12-23T01:10:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0258,
+        "home": {
+          "american": -112,
+          "decimal": 1.8929,
+          "fair_prob": 0.515
+        },
+        "away": {
+          "american": 101,
+          "decimal": 2.01,
+          "fair_prob": 0.485
+        }
+      }
+    },
+    {
+      "game_id": "401910171",
+      "pinnacle_id": 1642271841,
+      "home_team": "GSW",
+      "away_team": "DAL",
+      "start_time_utc": "2026-12-23T03:40:00+00:00",
+      "moneyline": {
+        "market_id": null,
+        "vig": 0.0293,
+        "home": {
+          "american": -142,
+          "decimal": 1.7042,
+          "fair_prob": 0.5701
+        },
+        "away": {
+          "american": 126,
+          "decimal": 2.26,
+          "fair_prob": 0.4299
         }
       }
     }
