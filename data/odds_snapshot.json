@@ -3,7 +3,7 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-22",
-  "fetched_at": "2026-12-22T19:46:30+00:00",
+  "fetched_at": "2026-12-22T21:44:51+00:00",
   "warnings": [],
   "games": [
     {
@@ -14,16 +14,16 @@
       "start_time_utc": "2026-12-23T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0242,
+        "vig": 0.0194,
         "home": {
-          "american": -108,
-          "decimal": 1.9259,
-          "fair_prob": 0.507
+          "american": -107,
+          "decimal": 1.9346,
+          "fair_prob": 0.5071
         },
         "away": {
-          "american": -102,
-          "decimal": 1.9804,
-          "fair_prob": 0.493
+          "american": -101,
+          "decimal": 1.9901,
+          "fair_prob": 0.4929
         }
       }
     },
@@ -35,16 +35,16 @@
       "start_time_utc": "2026-12-23T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0258,
+        "vig": 0.0187,
         "home": {
-          "american": -112,
-          "decimal": 1.8929,
-          "fair_prob": 0.515
+          "american": -111,
+          "decimal": 1.9009,
+          "fair_prob": 0.5164
         },
         "away": {
-          "american": 101,
-          "decimal": 2.01,
-          "fair_prob": 0.485
+          "american": 103,
+          "decimal": 2.03,
+          "fair_prob": 0.4836
         }
       }
     },
@@ -56,16 +56,16 @@
       "start_time_utc": "2026-12-23T03:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0293,
+        "vig": 0.0205,
         "home": {
-          "american": -142,
-          "decimal": 1.7042,
-          "fair_prob": 0.5701
-        },
-        "away": {
           "american": 126,
           "decimal": 2.26,
-          "fair_prob": 0.4299
+          "fair_prob": 0.4336
+        },
+        "away": {
+          "american": -137,
+          "decimal": 1.7299,
+          "fair_prob": 0.5664
         }
       }
     }

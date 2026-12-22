@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-22",
-  "generated_at": "2026-12-22T19:46:30+00:00",
-  "odds_fetched_at": "2026-12-22T19:46:30+00:00",
+  "generated_at": "2026-12-22T21:44:51+00:00",
+  "odds_fetched_at": "2026-12-22T21:44:51+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -27,12 +27,12 @@
       "opponent": "TOR",
       "is_home": true,
       "start_time_utc": "2026-12-23T00:10:00+00:00",
-      "decimal": 1.9259,
-      "american": -108,
-      "fair_prob": 0.507,
+      "decimal": 1.9346,
+      "american": -107,
+      "fair_prob": 0.5071,
       "model_prob": 0.4648,
-      "blend_prob": 0.49645,
-      "edge": -0.01055,
+      "blend_prob": 0.496525,
+      "edge": -0.010575,
       "same_direction": false
     },
     {
@@ -43,12 +43,12 @@
       "opponent": "WAS",
       "is_home": false,
       "start_time_utc": "2026-12-23T00:10:00+00:00",
-      "decimal": 1.9804,
-      "american": -102,
-      "fair_prob": 0.493,
+      "decimal": 1.9901,
+      "american": -101,
+      "fair_prob": 0.4929,
       "model_prob": 0.5352,
-      "blend_prob": 0.50355,
-      "edge": 0.01055,
+      "blend_prob": 0.503475,
+      "edge": 0.010575,
       "same_direction": false
     },
     {
@@ -59,12 +59,12 @@
       "opponent": "DET",
       "is_home": true,
       "start_time_utc": "2026-12-23T01:10:00+00:00",
-      "decimal": 1.8929,
-      "american": -112,
-      "fair_prob": 0.515,
+      "decimal": 1.9009,
+      "american": -111,
+      "fair_prob": 0.5164,
       "model_prob": 0.5845,
-      "blend_prob": 0.532375,
-      "edge": 0.017375,
+      "blend_prob": 0.533425,
+      "edge": 0.017025,
       "same_direction": true
     },
     {
@@ -75,12 +75,12 @@
       "opponent": "OKC",
       "is_home": false,
       "start_time_utc": "2026-12-23T01:10:00+00:00",
-      "decimal": 2.01,
-      "american": 101,
-      "fair_prob": 0.485,
+      "decimal": 2.03,
+      "american": 103,
+      "fair_prob": 0.4836,
       "model_prob": 0.4155,
-      "blend_prob": 0.467625,
-      "edge": -0.017375,
+      "blend_prob": 0.466575,
+      "edge": -0.017025,
       "same_direction": true
     },
     {
@@ -91,13 +91,13 @@
       "opponent": "DAL",
       "is_home": true,
       "start_time_utc": "2026-12-23T03:40:00+00:00",
-      "decimal": 1.7042,
-      "american": -142,
-      "fair_prob": 0.5701,
-      "model_prob": 0.4522,
-      "blend_prob": 0.540625,
-      "edge": -0.029475,
-      "same_direction": false
+      "decimal": 2.26,
+      "american": 126,
+      "fair_prob": 0.4336,
+      "model_prob": 0.3958,
+      "blend_prob": 0.42415,
+      "edge": -0.00945,
+      "same_direction": true
     },
     {
       "game_id": "401910171",
@@ -107,17 +107,31 @@
       "opponent": "GSW",
       "is_home": false,
       "start_time_utc": "2026-12-23T03:40:00+00:00",
-      "decimal": 2.26,
-      "american": 126,
-      "fair_prob": 0.4299,
-      "model_prob": 0.5478,
-      "blend_prob": 0.459375,
-      "edge": 0.029475,
-      "same_direction": false
+      "decimal": 1.7299,
+      "american": -137,
+      "fair_prob": 0.5664,
+      "model_prob": 0.6042,
+      "blend_prob": 0.57585,
+      "edge": 0.00945,
+      "same_direction": true
     }
   ],
   "candidates": {
-    "safe": [],
+    "safe": [
+      {
+        "game_id": "401910171",
+        "team": "DAL",
+        "opponent": "GSW",
+        "side": "away",
+        "is_home": false,
+        "american": -137,
+        "decimal": 1.7299,
+        "fair_prob": 0.5664,
+        "model_prob": 0.6042,
+        "blend_prob": 0.57585,
+        "edge": 0.00945
+      }
+    ],
     "value": []
   },
   "suggestions": {
@@ -131,7 +145,8 @@
     }
   },
   "warnings": [
-    "safe 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
-    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。"
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }

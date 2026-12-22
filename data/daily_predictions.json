@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-22",
-  "generated_at": "2026-12-22T19:46:29+00:00",
-  "generated_at_taipei": "2026-12-23T03:46:29+08:00",
+  "generated_at": "2026-12-22T21:44:51+00:00",
+  "generated_at_taipei": "2026-12-23T05:44:51+08:00",
   "ratings_generated_at": "2026-12-22T14:49:02+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-22T14:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_45PM.pdf",
+    "report_timestamp_et": "2026-12-22T16:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_04_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。"
     ]
@@ -179,9 +179,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.54
       },
-      "generated_at": "2026-12-22T19:46:29+00:00",
+      "generated_at": "2026-12-22T21:44:51+00:00",
       "post_game": false,
-      "lead_time_minutes": 254
+      "lead_time_minutes": 135
     },
     {
       "game_id": "401910170",
@@ -394,9 +394,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.54
       },
-      "generated_at": "2026-12-22T19:46:29+00:00",
+      "generated_at": "2026-12-22T21:44:51+00:00",
       "post_game": false,
-      "lead_time_minutes": 314
+      "lead_time_minutes": 195
     },
     {
       "game_id": "401910171",
@@ -413,36 +413,49 @@
       "away_team_name": "Dallas Mavericks",
       "home_rating": 49.93,
       "away_rating": 54.7,
-      "home_injury_deduction": 2.83,
-      "away_injury_deduction": 3.81,
-      "home_effective_rating": 47.1,
-      "away_effective_rating": 50.89,
+      "home_injury_deduction": 4.64,
+      "away_injury_deduction": 3.89,
+      "home_effective_rating": 45.29,
+      "away_effective_rating": 50.81,
       "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -1.44,
-      "predicted_home_score": 111.0,
-      "predicted_away_score": 112.4,
-      "predicted_total": 223.4,
-      "home_win_prob": 0.4522,
-      "away_win_prob": 0.5478,
+      "predicted_margin": -3.17,
+      "predicted_home_score": 109.6,
+      "predicted_away_score": 112.8,
+      "predicted_total": 222.5,
+      "home_win_prob": 0.3958,
+      "away_win_prob": 0.6042,
       "predicted_winner": "DAL",
       "predicted_winner_name": "Dallas Mavericks",
       "confidence": "low",
       "home_injuries": [
         {
           "player": "Curry, Stephen",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Elbow Injury Management",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.1913,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.9
+          "deduction": 1.99
+        },
+        {
+          "player": "Green, Draymond",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Abdominal Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0734,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.76
         },
         {
           "player": "Melton, De'Anthony",
@@ -458,17 +471,17 @@
           "deduction": 0.38
         },
         {
-          "player": "Green, Draymond",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Abdominal Injury Management",
+          "player": "Horford, Al",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Bilateral Low Back Injury Management",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0734,
+          "severity": 1.0,
+          "impact_share": 0.0348,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.34
+          "deduction": 0.36
         },
         {
           "player": "Butler III, Jimmy",
@@ -510,19 +523,6 @@
           "deduction": 0.31
         },
         {
-          "player": "Horford, Al",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Bilateral Low Back Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0348,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.16
-        },
-        {
           "player": "Payton II, Gary",
           "status": "questionable",
           "status_raw": "Questionable",
@@ -534,6 +534,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.12
+        },
+        {
+          "player": "Bassey, Charles",
+          "status": "probable",
+          "status_raw": "Probable",
+          "reason": "Sprain Injury/Illness - Illness Injury/Illness - Right ACL Repair /",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.15,
+          "impact_share": 0.0596,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.09
         }
       ],
       "away_injuries": [
@@ -554,7 +567,7 @@
           "player": "Washington, P.J.",
           "status": "out",
           "status_raw": "Out",
-          "reason": "Injury/Illness - Left Fourth Finger Sprain",
+          "reason": "Injury/Illness - Left Fourth Finger",
           "category": "injury",
           "source": "nbainjuries",
           "severity": 1.0,
@@ -577,6 +590,19 @@
           "deduction": 0.32
         },
         {
+          "player": "Biberovic, Tarik",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Heel Bursitis",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
           "player": "Lively II, Dereck",
           "status": "out",
           "status_raw": "Out",
@@ -588,19 +614,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Biberovic, Tarik",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
-          "reason": "Injury/Illness - Right Heel Bursitis",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.75,
-          "impact_share": 0.03,
-          "matched": false,
-          "match_score": 0.0,
-          "deduction": 0.23
         },
         {
           "player": "de Larrea, Sergio",
@@ -648,9 +661,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.54
       },
-      "generated_at": "2026-12-22T19:46:29+00:00",
+      "generated_at": "2026-12-22T21:44:51+00:00",
       "post_game": false,
-      "lead_time_minutes": 464
+      "lead_time_minutes": 345
     }
   ]
 }
