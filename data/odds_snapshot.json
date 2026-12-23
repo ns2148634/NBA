@@ -3,7 +3,7 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-23",
-  "fetched_at": "2026-12-23T19:25:12+00:00",
+  "fetched_at": "2026-12-23T21:42:59+00:00",
   "warnings": [],
   "games": [
     {
@@ -14,16 +14,16 @@
       "start_time_utc": "2026-12-24T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.03,
+        "vig": 0.0245,
         "home": {
-          "american": -139,
-          "decimal": 1.7194,
-          "fair_prob": 0.5646
+          "american": -137,
+          "decimal": 1.7299,
+          "fair_prob": 0.5642
         },
         "away": {
-          "american": 123,
-          "decimal": 2.23,
-          "fair_prob": 0.4354
+          "american": 124,
+          "decimal": 2.24,
+          "fair_prob": 0.4358
         }
       }
     },
@@ -35,16 +35,16 @@
       "start_time_utc": "2026-12-24T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0267,
+        "vig": 0.0258,
         "home": {
-          "american": -161,
-          "decimal": 1.6211,
-          "fair_prob": 0.6008
+          "american": -157,
+          "decimal": 1.6369,
+          "fair_prob": 0.5955
         },
         "away": {
-          "american": 144,
-          "decimal": 2.44,
-          "fair_prob": 0.3992
+          "american": 141,
+          "decimal": 2.41,
+          "fair_prob": 0.4045
         }
       }
     },
@@ -56,16 +56,16 @@
       "start_time_utc": "2026-12-24T00:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0354,
+        "vig": 0.0359,
         "home": {
-          "american": 255,
-          "decimal": 3.55,
-          "fair_prob": 0.2721
+          "american": 274,
+          "decimal": 3.74,
+          "fair_prob": 0.2581
         },
         "away": {
-          "american": -306,
-          "decimal": 1.3268,
-          "fair_prob": 0.7279
+          "american": -332,
+          "decimal": 1.3012,
+          "fair_prob": 0.7419
         }
       }
     },
@@ -77,16 +77,16 @@
       "start_time_utc": "2026-12-24T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0313,
+        "vig": 0.0314,
         "home": {
-          "american": -436,
-          "decimal": 1.2294,
-          "fair_prob": 0.7887
+          "american": -435,
+          "decimal": 1.2299,
+          "fair_prob": 0.7883
         },
         "away": {
-          "american": 359,
-          "decimal": 4.59,
-          "fair_prob": 0.2113
+          "american": 358,
+          "decimal": 4.58,
+          "fair_prob": 0.2117
         }
       }
     },
@@ -98,16 +98,16 @@
       "start_time_utc": "2026-12-24T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0317,
+        "vig": 0.0315,
         "home": {
-          "american": 380,
-          "decimal": 4.8,
-          "fair_prob": 0.2019
+          "american": 381,
+          "decimal": 4.81,
+          "fair_prob": 0.2015
         },
         "away": {
-          "american": -466,
-          "decimal": 1.2146,
-          "fair_prob": 0.7981
+          "american": -467,
+          "decimal": 1.2141,
+          "fair_prob": 0.7985
         }
       }
     },
@@ -119,16 +119,16 @@
       "start_time_utc": "2026-12-24T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0301,
+        "vig": 0.0296,
         "home": {
-          "american": -338,
-          "decimal": 1.2959,
-          "fair_prob": 0.7491
+          "american": -323,
+          "decimal": 1.3096,
+          "fair_prob": 0.7417
         },
         "away": {
-          "american": 287,
-          "decimal": 3.87,
-          "fair_prob": 0.2509
+          "american": 276,
+          "decimal": 3.76,
+          "fair_prob": 0.2583
         }
       }
     },
@@ -140,16 +140,16 @@
       "start_time_utc": "2026-12-24T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0339,
+        "vig": 0.0335,
         "home": {
-          "american": -234,
-          "decimal": 1.4274,
-          "fair_prob": 0.6776
+          "american": -236,
+          "decimal": 1.4237,
+          "fair_prob": 0.6796
         },
         "away": {
-          "american": 200,
-          "decimal": 3.0,
-          "fair_prob": 0.3224
+          "american": 202,
+          "decimal": 3.02,
+          "fair_prob": 0.3204
         }
       }
     },
@@ -161,16 +161,16 @@
       "start_time_utc": "2026-12-24T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0258,
+        "vig": 0.0271,
         "home": {
-          "american": 181,
-          "decimal": 2.81,
-          "fair_prob": 0.3469
+          "american": 186,
+          "decimal": 2.86,
+          "fair_prob": 0.3404
         },
         "away": {
-          "american": -203,
-          "decimal": 1.4926,
-          "fair_prob": 0.6531
+          "american": -210,
+          "decimal": 1.4762,
+          "fair_prob": 0.6596
         }
       }
     },
@@ -182,16 +182,16 @@
       "start_time_utc": "2026-12-24T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.028,
+        "vig": 0.0279,
         "home": {
-          "american": -260,
-          "decimal": 1.3846,
-          "fair_prob": 0.7025
+          "american": -237,
+          "decimal": 1.4219,
+          "fair_prob": 0.6841
         },
         "away": {
-          "american": 227,
-          "decimal": 3.27,
-          "fair_prob": 0.2975
+          "american": 208,
+          "decimal": 3.08,
+          "fair_prob": 0.3159
         }
       }
     },
@@ -203,16 +203,16 @@
       "start_time_utc": "2026-12-24T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.038,
+        "vig": 0.0318,
         "home": {
-          "american": 363,
-          "decimal": 4.63,
-          "fair_prob": 0.2081
+          "american": 381,
+          "decimal": 4.81,
+          "fair_prob": 0.2015
         },
         "away": {
-          "american": -462,
-          "decimal": 1.2165,
-          "fair_prob": 0.7919
+          "american": -468,
+          "decimal": 1.2137,
+          "fair_prob": 0.7985
         }
       }
     },
@@ -224,16 +224,16 @@
       "start_time_utc": "2026-12-24T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0284,
+        "vig": 0.0249,
         "home": {
-          "american": 115,
-          "decimal": 2.15,
-          "fair_prob": 0.4523
+          "american": 122,
+          "decimal": 2.22,
+          "fair_prob": 0.4395
         },
         "away": {
-          "american": -129,
-          "decimal": 1.7752,
-          "fair_prob": 0.5477
+          "american": -135,
+          "decimal": 1.7407,
+          "fair_prob": 0.5605
         }
       }
     },
@@ -245,16 +245,16 @@
       "start_time_utc": "2026-12-24T02:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0254,
+        "vig": 0.0255,
         "home": {
-          "american": -133,
-          "decimal": 1.7519,
-          "fair_prob": 0.5567
+          "american": -123,
+          "decimal": 1.813,
+          "fair_prob": 0.5379
         },
         "away": {
-          "american": 120,
-          "decimal": 2.2,
-          "fair_prob": 0.4433
+          "american": 111,
+          "decimal": 2.11,
+          "fair_prob": 0.4621
         }
       }
     },
@@ -266,16 +266,16 @@
       "start_time_utc": "2026-12-24T03:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0256,
+        "vig": 0.0251,
         "home": {
-          "american": -158,
-          "decimal": 1.6329,
-          "fair_prob": 0.5971
+          "american": -152,
+          "decimal": 1.6579,
+          "fair_prob": 0.5884
         },
         "away": {
-          "american": 142,
-          "decimal": 2.42,
-          "fair_prob": 0.4029
+          "american": 137,
+          "decimal": 2.37,
+          "fair_prob": 0.4116
         }
       }
     },
@@ -287,16 +287,16 @@
       "start_time_utc": "2026-12-24T03:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0286,
+        "vig": 0.028,
         "home": {
-          "american": 246,
-          "decimal": 3.46,
-          "fair_prob": 0.281
+          "american": 227,
+          "decimal": 3.27,
+          "fair_prob": 0.2975
         },
         "away": {
-          "american": -284,
-          "decimal": 1.3521,
-          "fair_prob": 0.719
+          "american": -260,
+          "decimal": 1.3846,
+          "fair_prob": 0.7025
         }
       }
     },
@@ -308,16 +308,16 @@
       "start_time_utc": "2026-12-24T03:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0317,
+        "vig": 0.0316,
         "home": {
-          "american": 147,
-          "decimal": 2.47,
-          "fair_prob": 0.3924
+          "american": 153,
+          "decimal": 2.53,
+          "fair_prob": 0.3831
         },
         "away": {
-          "american": -168,
-          "decimal": 1.5952,
-          "fair_prob": 0.6076
+          "american": -175,
+          "decimal": 1.5714,
+          "fair_prob": 0.6169
         }
       }
     }
