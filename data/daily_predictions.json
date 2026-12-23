@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-22",
-  "generated_at": "2026-12-22T21:44:51+00:00",
-  "generated_at_taipei": "2026-12-23T05:44:51+08:00",
+  "generated_at": "2026-12-23T02:41:02+00:00",
+  "generated_at_taipei": "2026-12-23T10:41:02+08:00",
   "ratings_generated_at": "2026-12-22T14:49:02+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-22T16:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_04_30PM.pdf",
+    "report_timestamp_et": "2026-12-22T21:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。"
     ]
   },
   "games_count": 3,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。",
+    "2026-12-22 有 2 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -413,20 +414,20 @@
       "away_team_name": "Dallas Mavericks",
       "home_rating": 49.93,
       "away_rating": 54.7,
-      "home_injury_deduction": 4.64,
-      "away_injury_deduction": 3.89,
-      "home_effective_rating": 45.29,
-      "away_effective_rating": 50.81,
+      "home_injury_deduction": 4.89,
+      "away_injury_deduction": 3.55,
+      "home_effective_rating": 45.04,
+      "away_effective_rating": 51.15,
       "home_rest_days": 1,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -3.17,
-      "predicted_home_score": 109.6,
-      "predicted_away_score": 112.8,
+      "predicted_margin": -3.76,
+      "predicted_home_score": 109.4,
+      "predicted_away_score": 113.1,
       "predicted_total": 222.5,
-      "home_win_prob": 0.3958,
-      "away_win_prob": 0.6042,
+      "home_win_prob": 0.377,
+      "away_win_prob": 0.623,
       "predicted_winner": "DAL",
       "predicted_winner_name": "Dallas Mavericks",
       "confidence": "low",
@@ -445,6 +446,19 @@
           "deduction": 1.99
         },
         {
+          "player": "Melton, De'Anthony",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Knee Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0805,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.84
+        },
+        {
           "player": "Green, Draymond",
           "status": "out",
           "status_raw": "Out",
@@ -456,19 +470,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.76
-        },
-        {
-          "player": "Melton, De'Anthony",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Knee Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0805,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.38
         },
         {
           "player": "Horford, Al",
@@ -521,32 +522,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Payton II, Gary",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Ankle Sprain",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0252,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.12
-        },
-        {
-          "player": "Bassey, Charles",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Sprain Injury/Illness - Illness Injury/Illness - Right ACL Repair /",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0596,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.09
         }
       ],
       "away_injuries": [
@@ -577,19 +552,6 @@
           "deduction": 1.24
         },
         {
-          "player": "Marshall, Naji",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Shoulder Stinger",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0694,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.32
-        },
-        {
           "player": "Biberovic, Tarik",
           "status": "out",
           "status_raw": "Out",
@@ -616,14 +578,14 @@
           "deduction": 0.31
         },
         {
-          "player": "de Larrea, Sergio",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Right Knee Sprain",
+          "player": "Lawal, Tobi",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0152,
+          "severity": 1.0,
+          "impact_share": 0.0024,
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.02
@@ -640,19 +602,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.01
-        },
-        {
-          "player": "Lawal, Tobi",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "G League - Two-Way",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0024,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.01
         }
       ],
       "factors": {
@@ -661,9 +610,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.54
       },
-      "generated_at": "2026-12-22T21:44:51+00:00",
+      "generated_at": "2026-12-23T02:41:02+00:00",
       "post_game": false,
-      "lead_time_minutes": 345
+      "lead_time_minutes": 49
     }
   ]
 }
