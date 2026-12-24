@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-25",
-  "generated_at": "2026-12-24T19:20:22+00:00",
-  "generated_at_taipei": "2026-12-25T03:20:22+08:00",
+  "generated_at": "2026-12-24T21:44:19+00:00",
+  "generated_at_taipei": "2026-12-25T05:44:19+08:00",
   "ratings_generated_at": "2026-12-24T14:39:20+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-24T14:15-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_02_15PM.pdf",
+    "report_timestamp_et": "2026-12-24T16:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（504 人）。"
     ]
@@ -36,33 +36,73 @@
       "home_rating": 48.69,
       "away_rating": 57.82,
       "home_injury_deduction": 0.0,
-      "away_injury_deduction": 0.0,
+      "away_injury_deduction": 1.93,
       "home_effective_rating": 48.69,
-      "away_effective_rating": 57.82,
+      "away_effective_rating": 55.89,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -6.53,
-      "predicted_home_score": 102.4,
-      "predicted_away_score": 108.9,
-      "predicted_total": 211.4,
-      "home_win_prob": 0.2932,
-      "away_win_prob": 0.7068,
+      "predicted_margin": -4.6,
+      "predicted_home_score": 102.9,
+      "predicted_away_score": 107.5,
+      "predicted_total": 210.4,
+      "home_win_prob": 0.3507,
+      "away_win_prob": 0.6493,
       "predicted_winner": "SAS",
       "predicted_winner_name": "San Antonio Spurs",
       "confidence": "medium",
       "home_injuries": [],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "player": "Fox, De'Aaron",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1013,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.05
+        },
+        {
+          "player": "Johnson, Keldon",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hamstring Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0543,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.56
+        },
+        {
+          "player": "Quaintance, Jayden",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Knee Surgery",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        }
+      ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-24T19:20:22+00:00",
+      "generated_at": "2026-12-24T21:44:19+00:00",
       "post_game": false,
-      "lead_time_minutes": 1300
+      "lead_time_minutes": 1156
     },
     {
       "game_id": "401909098",
@@ -79,24 +119,38 @@
       "away_team_name": "Miami Heat",
       "home_rating": 59.78,
       "away_rating": 51.31,
-      "home_injury_deduction": 0.0,
+      "home_injury_deduction": 0.31,
       "away_injury_deduction": 0.0,
-      "home_effective_rating": 59.78,
+      "home_effective_rating": 59.47,
       "away_effective_rating": 51.31,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 11.07,
-      "predicted_home_score": 118.8,
-      "predicted_away_score": 107.7,
-      "predicted_total": 226.5,
-      "home_win_prob": 0.8219,
-      "away_win_prob": 0.1781,
+      "predicted_margin": 10.76,
+      "predicted_home_score": 118.5,
+      "predicted_away_score": 107.8,
+      "predicted_total": 226.3,
+      "home_win_prob": 0.8151,
+      "away_win_prob": 0.1849,
       "predicted_winner": "BOS",
       "predicted_winner_name": "Boston Celtics",
       "confidence": "high",
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "player": "Williams, Amari",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Wisdom Teeth Extraction",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        }
+      ],
       "away_injuries": [],
       "factors": {
         "home_court_advantage": 2.6,
@@ -104,9 +158,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-24T19:20:22+00:00",
+      "generated_at": "2026-12-24T21:44:19+00:00",
       "post_game": false,
-      "lead_time_minutes": 1450
+      "lead_time_minutes": 1306
     },
     {
       "game_id": "401909099",
@@ -148,9 +202,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-24T19:20:22+00:00",
+      "generated_at": "2026-12-24T21:44:19+00:00",
       "post_game": false,
-      "lead_time_minutes": 1600
+      "lead_time_minutes": 1456
     },
     {
       "game_id": "401909100",
@@ -192,9 +246,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-24T19:20:22+00:00",
+      "generated_at": "2026-12-24T21:44:19+00:00",
       "post_game": false,
-      "lead_time_minutes": 1780
+      "lead_time_minutes": 1636
     },
     {
       "game_id": "401909101",
@@ -236,9 +290,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-24T19:20:22+00:00",
+      "generated_at": "2026-12-24T21:44:19+00:00",
       "post_game": false,
-      "lead_time_minutes": 1930
+      "lead_time_minutes": 1786
     }
   ]
 }
