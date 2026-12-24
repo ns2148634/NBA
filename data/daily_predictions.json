@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-23",
-  "generated_at": "2026-12-23T21:42:58+00:00",
-  "generated_at_taipei": "2026-12-24T05:42:58+08:00",
+  "generated_at": "2026-12-24T02:50:54+00:00",
+  "generated_at_taipei": "2026-12-24T10:50:54+08:00",
   "ratings_generated_at": "2026-12-23T14:39:48+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-23T16:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_30PM.pdf",
+    "report_timestamp_et": "2026-12-23T21:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。"
     ]
   },
   "games_count": 15,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（501 人）。",
+    "2026-12-23 有 12 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -2107,38 +2108,24 @@
       "away_team_name": "Denver Nuggets",
       "home_rating": 55.22,
       "away_rating": 51.22,
-      "home_injury_deduction": 0.04,
+      "home_injury_deduction": 0.0,
       "away_injury_deduction": 0.4,
-      "home_effective_rating": 55.18,
+      "home_effective_rating": 55.22,
       "away_effective_rating": 50.82,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 6.96,
-      "predicted_home_score": 120.6,
+      "predicted_margin": 7.0,
+      "predicted_home_score": 120.7,
       "predicted_away_score": 113.7,
       "predicted_total": 234.3,
-      "home_win_prob": 0.719,
-      "away_win_prob": 0.281,
+      "home_win_prob": 0.7202,
+      "away_win_prob": 0.2798,
       "predicted_winner": "LAL",
       "predicted_winner_name": "Los Angeles Lakers",
       "confidence": "medium",
-      "home_injuries": [
-        {
-          "player": "Thiero, Adou",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Orbital Contusion",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0086,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.04
-        }
-      ],
+      "home_injuries": [],
       "away_injuries": [
         {
           "player": "Brazile, Trevon",
@@ -2173,9 +2160,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.57
       },
-      "generated_at": "2026-12-23T21:42:58+00:00",
+      "generated_at": "2026-12-24T02:50:54+00:00",
       "post_game": false,
-      "lead_time_minutes": 317
+      "lead_time_minutes": 9
     },
     {
       "game_id": "401910185",
@@ -2193,19 +2180,19 @@
       "home_rating": 38.25,
       "away_rating": 54.62,
       "home_injury_deduction": 2.08,
-      "away_injury_deduction": 3.65,
+      "away_injury_deduction": 4.2,
       "home_effective_rating": 36.17,
-      "away_effective_rating": 50.97,
+      "away_effective_rating": 50.42,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -11.0,
-      "predicted_home_score": 106.3,
-      "predicted_away_score": 117.3,
-      "predicted_total": 223.6,
-      "home_win_prob": 0.1797,
-      "away_win_prob": 0.8203,
+      "predicted_margin": -10.45,
+      "predicted_home_score": 106.4,
+      "predicted_away_score": 116.9,
+      "predicted_total": 223.3,
+      "home_win_prob": 0.1919,
+      "away_win_prob": 0.8081,
       "predicted_winner": "DAL",
       "predicted_winner_name": "Dallas Mavericks",
       "confidence": "high",
@@ -2304,6 +2291,32 @@
           "deduction": 1.22
         },
         {
+          "player": "Marshall, Naji",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Shoulder Stinger",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0652,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.68
+        },
+        {
+          "player": "Biberovic, Tarik",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Heel Bursitis",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
           "player": "Lively II, Dereck",
           "status": "out",
           "status_raw": "Out",
@@ -2315,32 +2328,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Marshall, Naji",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Shoulder Stinger",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0652,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.3
-        },
-        {
-          "player": "Biberovic, Tarik",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Heel Bursitis",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.03,
-          "matched": false,
-          "match_score": 0.0,
-          "deduction": 0.14
         },
         {
           "player": "Lawal, Tobi",
@@ -2375,9 +2362,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.57
       },
-      "generated_at": "2026-12-23T21:42:58+00:00",
+      "generated_at": "2026-12-24T02:50:54+00:00",
       "post_game": false,
-      "lead_time_minutes": 317
+      "lead_time_minutes": 9
     },
     {
       "game_id": "401910186",
@@ -2395,19 +2382,19 @@
       "home_rating": 39.86,
       "away_rating": 49.69,
       "home_injury_deduction": 2.01,
-      "away_injury_deduction": 3.08,
+      "away_injury_deduction": 1.76,
       "home_effective_rating": 37.85,
-      "away_effective_rating": 46.61,
+      "away_effective_rating": 47.93,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -4.96,
-      "predicted_home_score": 109.3,
-      "predicted_away_score": 114.3,
-      "predicted_total": 223.5,
-      "home_win_prob": 0.3397,
-      "away_win_prob": 0.6603,
+      "predicted_margin": -6.28,
+      "predicted_home_score": 109.0,
+      "predicted_away_score": 115.2,
+      "predicted_total": 224.2,
+      "home_win_prob": 0.3004,
+      "away_win_prob": 0.6996,
       "predicted_winner": "GSW",
       "predicted_winner_name": "Golden State Warriors",
       "confidence": "medium",
@@ -2467,19 +2454,6 @@
       ],
       "away_injuries": [
         {
-          "player": "Curry, Stephen",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Elbow Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1888,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.88
-        },
-        {
           "player": "Melton, De'Anthony",
           "status": "out",
           "status_raw": "Out",
@@ -2491,19 +2465,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.83
-        },
-        {
-          "player": "Green, Draymond",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Abdominal Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0724,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.34
         },
         {
           "player": "Butler III, Jimmy",
@@ -2543,19 +2504,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "Bassey, Charles",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Illness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0615,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.1
         }
       ],
       "factors": {
@@ -2564,9 +2512,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.57
       },
-      "generated_at": "2026-12-23T21:42:58+00:00",
+      "generated_at": "2026-12-24T02:50:54+00:00",
       "post_game": false,
-      "lead_time_minutes": 347
+      "lead_time_minutes": 39
     }
   ]
 }
