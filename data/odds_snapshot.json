@@ -3,32 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-25",
-  "fetched_at": "2026-12-25T19:08:47+00:00",
+  "fetched_at": "2026-12-25T21:45:52+00:00",
   "warnings": [
-    "Pinnacle 找不到對應賽事：SAS @ NYK"
+    "Pinnacle 找不到對應賽事：SAS @ NYK、MIA @ BOS"
   ],
   "games": [
-    {
-      "game_id": "401909098",
-      "pinnacle_id": 1641438276,
-      "home_team": "BOS",
-      "away_team": "MIA",
-      "start_time_utc": "2026-12-25T19:40:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0223,
-        "home": {
-          "american": -225,
-          "decimal": 1.4444,
-          "fair_prob": 0.6772
-        },
-        "away": {
-          "american": 203,
-          "decimal": 3.03,
-          "fair_prob": 0.3228
-        }
-      }
-    },
     {
       "game_id": "401909099",
       "pinnacle_id": 1641442244,
@@ -39,14 +18,14 @@
         "market_id": null,
         "vig": 0.0203,
         "home": {
-          "american": -115,
-          "decimal": 1.8696,
-          "fair_prob": 0.5242
+          "american": -127,
+          "decimal": 1.7874,
+          "fair_prob": 0.5483
         },
         "away": {
-          "american": 106,
-          "decimal": 2.06,
-          "fair_prob": 0.4758
+          "american": 117,
+          "decimal": 2.17,
+          "fair_prob": 0.4517
         }
       }
     },
@@ -58,16 +37,16 @@
       "start_time_utc": "2026-12-26T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0262,
+        "vig": 0.0217,
         "home": {
-          "american": -179,
-          "decimal": 1.5587,
-          "fair_prob": 0.6252
+          "american": -161,
+          "decimal": 1.6211,
+          "fair_prob": 0.6037
         },
         "away": {
-          "american": 160,
-          "decimal": 2.6,
-          "fair_prob": 0.3748
+          "american": 147,
+          "decimal": 2.47,
+          "fair_prob": 0.3963
         }
       }
     },

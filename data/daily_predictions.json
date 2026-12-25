@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-25",
-  "generated_at": "2026-12-25T19:08:46+00:00",
-  "generated_at_taipei": "2026-12-26T03:08:46+08:00",
+  "generated_at": "2026-12-25T21:45:52+00:00",
+  "generated_at_taipei": "2026-12-26T05:45:52+08:00",
   "ratings_generated_at": "2026-12-25T14:31:54+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-25T14:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_00PM.pdf",
+    "report_timestamp_et": "2026-12-25T16:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（504 人）。"
     ]
   },
   "games_count": 5,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（504 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（504 人）。",
+    "2026-12-25 有 1 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -25,8 +26,8 @@
       "game_date": "2026-12-25",
       "game_time_et": "12:00",
       "game_time_taipei": "2026-12-26T01:00+08:00",
-      "status": 2,
-      "status_text": "10:06 - 4th Quarter",
+      "status": 3,
+      "status_text": "Final",
       "venue": "Madison Square Garden",
       "is_neutral": false,
       "home_team": "NYK",
@@ -140,9 +141,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-25T19:08:46+00:00",
+      "generated_at": "2026-12-25T21:45:52+00:00",
       "post_game": true,
-      "lead_time_minutes": -129
+      "lead_time_minutes": -286
     },
     {
       "game_id": "401909098",
@@ -218,19 +219,19 @@
       "home_rating": 52.44,
       "away_rating": 41.55,
       "home_injury_deduction": 2.98,
-      "away_injury_deduction": 2.25,
+      "away_injury_deduction": 1.98,
       "home_effective_rating": 49.46,
-      "away_effective_rating": 39.3,
+      "away_effective_rating": 39.57,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 12.76,
-      "predicted_home_score": 118.6,
-      "predicted_away_score": 105.8,
-      "predicted_total": 224.4,
-      "home_win_prob": 0.8562,
-      "away_win_prob": 0.1438,
+      "predicted_margin": 12.49,
+      "predicted_home_score": 118.5,
+      "predicted_away_score": 106.0,
+      "predicted_total": 224.5,
+      "home_win_prob": 0.851,
+      "away_win_prob": 0.149,
       "predicted_winner": "LAL",
       "predicted_winner_name": "Los Angeles Lakers",
       "confidence": "high",
@@ -275,32 +276,6 @@
           "matched": false,
           "match_score": 0.0,
           "deduction": 0.31
-        },
-        {
-          "player": "James, LeBron",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Low Back/Sciatica Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.1544,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.24
-        },
-        {
-          "player": "Bona, Adem",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Right Hamstring Tightness / Soreness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0199,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.03
         }
       ],
       "factors": {
@@ -309,9 +284,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-25T19:08:46+00:00",
+      "generated_at": "2026-12-25T21:45:52+00:00",
       "post_game": false,
-      "lead_time_minutes": 171
+      "lead_time_minutes": 14
     },
     {
       "game_id": "401909100",
@@ -328,20 +303,20 @@
       "away_team_name": "Oklahoma City Thunder",
       "home_rating": 53.33,
       "away_rating": 52.57,
-      "home_injury_deduction": 4.22,
+      "home_injury_deduction": 4.81,
       "away_injury_deduction": 4.07,
-      "home_effective_rating": 49.11,
+      "home_effective_rating": 48.52,
       "away_effective_rating": 48.5,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 3.21,
-      "predicted_home_score": 111.0,
-      "predicted_away_score": 107.7,
-      "predicted_total": 218.7,
-      "home_win_prob": 0.6055,
-      "away_win_prob": 0.3945,
+      "predicted_margin": 2.62,
+      "predicted_home_score": 110.5,
+      "predicted_away_score": 107.9,
+      "predicted_total": 218.4,
+      "home_win_prob": 0.5864,
+      "away_win_prob": 0.4136,
       "predicted_winner": "MIN",
       "predicted_winner_name": "Minnesota Timberwolves",
       "confidence": "low",
@@ -358,6 +333,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 2.07
+        },
+        {
+          "player": "Kuminga, Jonathan",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Foot / Heel Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1033,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.07
         },
         {
           "player": "Shannon Jr, Terrence",
@@ -384,19 +372,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.49
-        },
-        {
-          "player": "Kuminga, Jonathan",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Foot / Heel Injury Management",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1033,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.48
         },
         {
           "player": "Beringer, Joan",
@@ -511,9 +486,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-25T19:08:46+00:00",
+      "generated_at": "2026-12-25T21:45:52+00:00",
       "post_game": false,
-      "lead_time_minutes": 351
+      "lead_time_minutes": 194
     },
     {
       "game_id": "401909101",
@@ -531,19 +506,19 @@
       "home_rating": 49.22,
       "away_rating": 53.59,
       "home_injury_deduction": 2.78,
-      "away_injury_deduction": 0.93,
+      "away_injury_deduction": 1.9,
       "home_effective_rating": 46.44,
-      "away_effective_rating": 52.66,
+      "away_effective_rating": 51.69,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": -3.62,
-      "predicted_home_score": 113.7,
-      "predicted_away_score": 117.3,
-      "predicted_total": 231.0,
-      "home_win_prob": 0.3815,
-      "away_win_prob": 0.6185,
+      "predicted_margin": -2.65,
+      "predicted_home_score": 113.9,
+      "predicted_away_score": 116.6,
+      "predicted_total": 230.5,
+      "home_win_prob": 0.4126,
+      "away_win_prob": 0.5874,
       "predicted_winner": "DEN",
       "predicted_winner_name": "Denver Nuggets",
       "confidence": "low",
@@ -629,6 +604,19 @@
       ],
       "away_injuries": [
         {
+          "player": "Hachimura, Rui",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Illness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0936,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.97
+        },
+        {
           "player": "DeRozan, DeMar",
           "status": "out",
           "status_raw": "Out",
@@ -674,9 +662,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.56
       },
-      "generated_at": "2026-12-25T19:08:46+00:00",
+      "generated_at": "2026-12-25T21:45:52+00:00",
       "post_game": false,
-      "lead_time_minutes": 501
+      "lead_time_minutes": 344
     }
   ]
 }
