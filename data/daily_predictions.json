@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-26",
-  "generated_at": "2026-12-26T17:54:09+00:00",
-  "generated_at_taipei": "2026-12-27T01:54:09+08:00",
+  "generated_at": "2026-12-26T20:34:38+00:00",
+  "generated_at_taipei": "2026-12-27T04:34:38+08:00",
   "ratings_generated_at": "2026-12-26T13:58:24+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-26T12:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_45PM.pdf",
+    "report_timestamp_et": "2026-12-26T15:30-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_03_30PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。"
     ]
   },
   "games_count": 8,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。",
+    "2026-12-26 有 2 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -544,9 +545,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 246
+      "lead_time_minutes": 85
     },
     {
       "game_id": "401910190",
@@ -694,9 +695,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 306
+      "lead_time_minutes": 145
     },
     {
       "game_id": "401910191",
@@ -909,9 +910,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 366
+      "lead_time_minutes": 205
     },
     {
       "game_id": "401910192",
@@ -929,19 +930,19 @@
       "home_rating": 50.67,
       "away_rating": 49.18,
       "home_injury_deduction": 1.69,
-      "away_injury_deduction": 3.11,
+      "away_injury_deduction": 3.23,
       "home_effective_rating": 48.98,
-      "away_effective_rating": 46.07,
+      "away_effective_rating": 45.95,
       "home_rest_days": 2,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 5.51,
+      "predicted_margin": 5.63,
       "predicted_home_score": 116.1,
-      "predicted_away_score": 110.6,
+      "predicted_away_score": 110.5,
       "predicted_total": 226.6,
-      "home_win_prob": 0.6769,
-      "away_win_prob": 0.3231,
+      "home_win_prob": 0.6805,
+      "away_win_prob": 0.3195,
       "predicted_winner": "CHI",
       "predicted_winner_name": "Chicago Bulls",
       "confidence": "medium",
@@ -1040,6 +1041,19 @@
           "deduction": 0.31
         },
         {
+          "player": "Harkless, Elijah",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0116,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.12
+        },
+        {
           "player": "Prince, Taurean",
           "status": "out",
           "status_raw": "Out",
@@ -1072,9 +1086,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 426
+      "lead_time_minutes": 265
     },
     {
       "game_id": "401910193",
@@ -1261,9 +1275,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 426
+      "lead_time_minutes": 265
     },
     {
       "game_id": "401910194",
@@ -1424,9 +1438,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T17:54:09+00:00",
+      "generated_at": "2026-12-26T20:34:38+00:00",
       "post_game": false,
-      "lead_time_minutes": 576
+      "lead_time_minutes": 415
     }
   ]
 }
