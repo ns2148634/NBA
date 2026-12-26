@@ -2,8 +2,8 @@
   "schema_version": 1,
   "source": "pinnacle",
   "game_date": "2026-12-25",
-  "generated_at": "2026-12-25T21:45:52+00:00",
-  "odds_fetched_at": "2026-12-25T21:45:52+00:00",
+  "generated_at": "2026-12-26T02:29:47+00:00",
+  "odds_fetched_at": "2026-12-26T02:29:47+00:00",
   "blend_weight": 0.25,
   "params": {
     "min_edge": 0.02,
@@ -20,70 +20,6 @@
   },
   "legs": [
     {
-      "game_id": "401909099",
-      "pinnacle_id": 1641442244,
-      "side": "home",
-      "team": "LAL",
-      "opponent": "PHI",
-      "is_home": true,
-      "start_time_utc": "2026-12-25T22:10:00+00:00",
-      "decimal": 1.7874,
-      "american": -127,
-      "fair_prob": 0.5483,
-      "model_prob": 0.851,
-      "blend_prob": 0.623975,
-      "edge": 0.075675,
-      "same_direction": true
-    },
-    {
-      "game_id": "401909099",
-      "pinnacle_id": 1641442244,
-      "side": "away",
-      "team": "PHI",
-      "opponent": "LAL",
-      "is_home": false,
-      "start_time_utc": "2026-12-25T22:10:00+00:00",
-      "decimal": 2.17,
-      "american": 117,
-      "fair_prob": 0.4517,
-      "model_prob": 0.149,
-      "blend_prob": 0.376025,
-      "edge": -0.075675,
-      "same_direction": true
-    },
-    {
-      "game_id": "401909100",
-      "pinnacle_id": 1641448417,
-      "side": "home",
-      "team": "MIN",
-      "opponent": "OKC",
-      "is_home": true,
-      "start_time_utc": "2026-12-26T01:10:00+00:00",
-      "decimal": 1.6211,
-      "american": -161,
-      "fair_prob": 0.6037,
-      "model_prob": 0.5864,
-      "blend_prob": 0.599375,
-      "edge": -0.004325,
-      "same_direction": true
-    },
-    {
-      "game_id": "401909100",
-      "pinnacle_id": 1641448417,
-      "side": "away",
-      "team": "OKC",
-      "opponent": "MIN",
-      "is_home": false,
-      "start_time_utc": "2026-12-26T01:10:00+00:00",
-      "decimal": 2.47,
-      "american": 147,
-      "fair_prob": 0.3963,
-      "model_prob": 0.4136,
-      "blend_prob": 0.400625,
-      "edge": 0.004325,
-      "same_direction": true
-    },
-    {
       "game_id": "401909101",
       "pinnacle_id": 1641448432,
       "side": "home",
@@ -91,12 +27,12 @@
       "opponent": "DEN",
       "is_home": true,
       "start_time_utc": "2026-12-26T03:40:00+00:00",
-      "decimal": 2.51,
-      "american": 151,
-      "fair_prob": 0.3865,
-      "model_prob": 0.4126,
-      "blend_prob": 0.393025,
-      "edge": 0.006525,
+      "decimal": 2.41,
+      "american": 141,
+      "fair_prob": 0.4069,
+      "model_prob": 0.446,
+      "blend_prob": 0.416675,
+      "edge": 0.009775,
       "same_direction": true
     },
     {
@@ -107,12 +43,12 @@
       "opponent": "GSW",
       "is_home": false,
       "start_time_utc": "2026-12-26T03:40:00+00:00",
-      "decimal": 1.5814,
-      "american": -172,
-      "fair_prob": 0.6135,
-      "model_prob": 0.5874,
-      "blend_prob": 0.606975,
-      "edge": -0.006525,
+      "decimal": 1.6536,
+      "american": -153,
+      "fair_prob": 0.5931,
+      "model_prob": 0.554,
+      "blend_prob": 0.583325,
+      "edge": -0.009775,
       "same_direction": true
     }
   ],
@@ -124,84 +60,19 @@
         "opponent": "GSW",
         "side": "away",
         "is_home": false,
-        "american": -172,
-        "decimal": 1.5814,
-        "fair_prob": 0.6135,
-        "model_prob": 0.5874,
-        "blend_prob": 0.606975,
-        "edge": -0.006525
-      },
-      {
-        "game_id": "401909100",
-        "team": "MIN",
-        "opponent": "OKC",
-        "side": "home",
-        "is_home": true,
-        "american": -161,
-        "decimal": 1.6211,
-        "fair_prob": 0.6037,
-        "model_prob": 0.5864,
-        "blend_prob": 0.599375,
-        "edge": -0.004325
+        "american": -153,
+        "decimal": 1.6536,
+        "fair_prob": 0.5931,
+        "model_prob": 0.554,
+        "blend_prob": 0.583325,
+        "edge": -0.009775
       }
     ],
-    "value": [
-      {
-        "game_id": "401909099",
-        "team": "LAL",
-        "opponent": "PHI",
-        "side": "home",
-        "is_home": true,
-        "american": -127,
-        "decimal": 1.7874,
-        "fair_prob": 0.5483,
-        "model_prob": 0.851,
-        "blend_prob": 0.623975,
-        "edge": 0.075675
-      }
-    ]
+    "value": []
   },
   "suggestions": {
     "2": {
-      "safe": [
-        {
-          "mode": "safe",
-          "legs": 2,
-          "picks": [
-            {
-              "game_id": "401909101",
-              "team": "DEN",
-              "opponent": "GSW",
-              "side": "away",
-              "is_home": false,
-              "american": -172,
-              "decimal": 1.5814,
-              "fair_prob": 0.6135,
-              "model_prob": 0.5874,
-              "blend_prob": 0.606975,
-              "edge": -0.006525
-            },
-            {
-              "game_id": "401909100",
-              "team": "MIN",
-              "opponent": "OKC",
-              "side": "home",
-              "is_home": true,
-              "american": -161,
-              "decimal": 1.6211,
-              "fair_prob": 0.6037,
-              "model_prob": 0.5864,
-              "blend_prob": 0.599375,
-              "edge": -0.004325
-            }
-          ],
-          "decimal": 2.5636,
-          "joint_prob": 0.363806,
-          "ev": -0.067345,
-          "kelly": 0.0,
-          "stake_fraction": 0.0
-        }
-      ],
+      "safe": [],
       "value": []
     },
     "3": {
@@ -210,9 +81,9 @@
     }
   },
   "warnings": [
-    "Pinnacle 找不到對應賽事：SAS @ NYK、MIA @ BOS",
-    "2 關 value：只有 1 條合格腿，湊不成 2 關。",
-    "3 關 safe：只有 2 條合格腿，湊不成 3 關。",
-    "3 關 value：只有 1 條合格腿，湊不成 3 關。"
+    "Pinnacle 找不到對應賽事：SAS @ NYK、MIA @ BOS、PHI @ LAL、OKC @ MIN",
+    "value 模式沒有合格的腿（模型與市場方向不同，或 edge 超出 2~8pt）。",
+    "2 關 safe：只有 1 條合格腿，湊不成 2 關。",
+    "3 關 safe：只有 1 條合格腿，湊不成 3 關。"
   ]
 }
