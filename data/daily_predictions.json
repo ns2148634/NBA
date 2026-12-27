@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-26",
-  "generated_at": "2026-12-27T00:14:47+00:00",
-  "generated_at_taipei": "2026-12-27T08:14:47+08:00",
+  "generated_at": "2026-12-27T01:45:43+00:00",
+  "generated_at_taipei": "2026-12-27T09:45:43+08:00",
   "ratings_generated_at": "2026-12-26T13:58:24+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-26T19:00-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_00PM.pdf",
+    "report_timestamp_et": "2026-12-26T20:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_45PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。"
     ]
@@ -18,7 +18,7 @@
   "games_count": 8,
   "warnings": [
     "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。",
-    "2026-12-26 有 5 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
+    "2026-12-26 有 7 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -1425,9 +1425,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-27T00:14:47+00:00",
+      "generated_at": "2026-12-27T01:45:43+00:00",
       "post_game": false,
-      "lead_time_minutes": 195
+      "lead_time_minutes": 104
     }
   ]
 }
