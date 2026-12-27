@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-26",
-  "generated_at": "2026-12-26T20:34:38+00:00",
-  "generated_at_taipei": "2026-12-27T04:34:38+08:00",
+  "generated_at": "2026-12-27T00:14:47+00:00",
+  "generated_at_taipei": "2026-12-27T08:14:47+08:00",
   "ratings_generated_at": "2026-12-26T13:58:24+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-26T15:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_03_30PM.pdf",
+    "report_timestamp_et": "2026-12-26T19:00-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_00PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。"
     ]
@@ -18,7 +18,7 @@
   "games_count": 8,
   "warnings": [
     "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（505 人）。",
-    "2026-12-26 有 2 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
+    "2026-12-26 有 5 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -929,20 +929,20 @@
       "away_team_name": "Detroit Pistons",
       "home_rating": 50.67,
       "away_rating": 49.18,
-      "home_injury_deduction": 1.69,
+      "home_injury_deduction": 1.43,
       "away_injury_deduction": 3.23,
-      "home_effective_rating": 48.98,
+      "home_effective_rating": 49.24,
       "away_effective_rating": 45.95,
       "home_rest_days": 2,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 5.63,
-      "predicted_home_score": 116.1,
-      "predicted_away_score": 110.5,
-      "predicted_total": 226.6,
-      "home_win_prob": 0.6805,
-      "away_win_prob": 0.3195,
+      "predicted_margin": 5.89,
+      "predicted_home_score": 116.3,
+      "predicted_away_score": 110.4,
+      "predicted_total": 226.7,
+      "home_win_prob": 0.6882,
+      "away_win_prob": 0.3118,
       "predicted_winner": "CHI",
       "predicted_winner_name": "Chicago Bulls",
       "confidence": "medium",
@@ -972,32 +972,6 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.42
-        },
-        {
-          "player": "Wilson, Caleb",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Right Metacarpal Fracture",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.1425,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.22
-        },
-        {
-          "player": "Essengue, Noa",
-          "status": "probable",
-          "status_raw": "Probable",
-          "reason": "Injury/Illness - Left Hip Contusion",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.15,
-          "impact_share": 0.0219,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.03
         }
       ],
       "away_injuries": [
@@ -1086,9 +1060,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T20:34:38+00:00",
+      "generated_at": "2026-12-27T00:14:47+00:00",
       "post_game": false,
-      "lead_time_minutes": 265
+      "lead_time_minutes": 45
     },
     {
       "game_id": "401910193",
@@ -1106,19 +1080,19 @@
       "home_rating": 54.64,
       "away_rating": 48.54,
       "home_injury_deduction": 3.32,
-      "away_injury_deduction": 2.11,
+      "away_injury_deduction": 2.01,
       "home_effective_rating": 51.32,
-      "away_effective_rating": 46.43,
+      "away_effective_rating": 46.53,
       "home_rest_days": 2,
       "away_rest_days": 2,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 7.49,
-      "predicted_home_score": 115.8,
+      "predicted_margin": 7.39,
+      "predicted_home_score": 115.7,
       "predicted_away_score": 108.3,
-      "predicted_total": 224.0,
-      "home_win_prob": 0.7337,
-      "away_win_prob": 0.2663,
+      "predicted_total": 224.1,
+      "home_win_prob": 0.731,
+      "away_win_prob": 0.269,
       "predicted_winner": "DAL",
       "predicted_winner_name": "Dallas Mavericks",
       "confidence": "medium",
@@ -1230,17 +1204,17 @@
           "deduction": 1.33
         },
         {
-          "player": "Gillespie, Collin",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Ankle Sprain",
+          "player": "Timme, Drew",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0937,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.44
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
         },
         {
           "player": "Williams, Mark",
@@ -1267,6 +1241,19 @@
           "matched": true,
           "match_score": 1.0,
           "deduction": 0.03
+        },
+        {
+          "player": "Spencer, Pat",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0025,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.03
         }
       ],
       "factors": {
@@ -1275,9 +1262,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T20:34:38+00:00",
+      "generated_at": "2026-12-27T00:14:47+00:00",
       "post_game": false,
-      "lead_time_minutes": 265
+      "lead_time_minutes": 45
     },
     {
       "game_id": "401910194",
@@ -1438,9 +1425,9 @@
         "away_rest_adjustment": 0.25,
         "pace": 112.49
       },
-      "generated_at": "2026-12-26T20:34:38+00:00",
+      "generated_at": "2026-12-27T00:14:47+00:00",
       "post_game": false,
-      "lead_time_minutes": 415
+      "lead_time_minutes": 195
     }
   ]
 }
