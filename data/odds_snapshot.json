@@ -3,73 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-28",
-  "fetched_at": "2026-12-29T00:50:14+00:00",
+  "fetched_at": "2026-12-29T04:18:48+00:00",
   "warnings": [
-    "NOP @ TOR 賠率解析失敗：找不到開放的 moneyline 主市場"
+    "Pinnacle 在 2026-12-28（ET）查無可用的 NBA 賽程。",
+    "Pinnacle 找不到對應賽事：NOP @ TOR、CLE @ BOS、GSW @ PHX、MIN @ DEN",
+    "本次沒有任何比賽取得 Pinnacle 賠率。"
   ],
-  "games": [
-    {
-      "game_id": "401910208",
-      "pinnacle_id": 1642505176,
-      "home_team": "BOS",
-      "away_team": "CLE",
-      "start_time_utc": "2026-12-29T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0305,
-        "home": {
-          "american": -353,
-          "decimal": 1.2833,
-          "fair_prob": 0.7562
-        },
-        "away": {
-          "american": 298,
-          "decimal": 3.98,
-          "fair_prob": 0.2438
-        }
-      }
-    },
-    {
-      "game_id": "401910209",
-      "pinnacle_id": 1642504544,
-      "home_team": "PHX",
-      "away_team": "GSW",
-      "start_time_utc": "2026-12-29T02:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0298,
-        "home": {
-          "american": -307,
-          "decimal": 1.3257,
-          "fair_prob": 0.7325
-        },
-        "away": {
-          "american": 263,
-          "decimal": 3.63,
-          "fair_prob": 0.2675
-        }
-      }
-    },
-    {
-      "game_id": "401910210",
-      "pinnacle_id": 1642509067,
-      "home_team": "DEN",
-      "away_team": "MIN",
-      "start_time_utc": "2026-12-29T03:40:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0279,
-        "home": {
-          "american": -243,
-          "decimal": 1.4115,
-          "fair_prob": 0.6892
-        },
-        "away": {
-          "american": 213,
-          "decimal": 3.13,
-          "fair_prob": 0.3108
-        }
-      }
-    }
-  ]
+  "games": []
 }
