@@ -3,135 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-29",
-  "fetched_at": "2026-12-29T22:32:12+00:00",
-  "warnings": [],
+  "fetched_at": "2026-12-30T02:53:15+00:00",
+  "warnings": [
+    "Pinnacle 找不到對應賽事：CHI @ ATL、ORL @ CHA、LAC @ IND、MIA @ DAL、SAS @ MEM、MIL @ OKC"
+  ],
   "games": [
-    {
-      "game_id": "401910211",
-      "pinnacle_id": 1642528352,
-      "home_team": "ATL",
-      "away_team": "CHI",
-      "start_time_utc": "2026-12-30T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0213,
-        "home": {
-          "american": -200,
-          "decimal": 1.5,
-          "fair_prob": 0.6528
-        },
-        "away": {
-          "american": 182,
-          "decimal": 2.82,
-          "fair_prob": 0.3472
-        }
-      }
-    },
-    {
-      "game_id": "401910212",
-      "pinnacle_id": 1642530011,
-      "home_team": "CHA",
-      "away_team": "ORL",
-      "start_time_utc": "2026-12-30T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0194,
-        "home": {
-          "american": -107,
-          "decimal": 1.9346,
-          "fair_prob": 0.5071
-        },
-        "away": {
-          "american": -101,
-          "decimal": 1.9901,
-          "fair_prob": 0.4929
-        }
-      }
-    },
-    {
-      "game_id": "401910213",
-      "pinnacle_id": 1642528351,
-      "home_team": "IND",
-      "away_team": "LAC",
-      "start_time_utc": "2026-12-30T00:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0364,
-        "home": {
-          "american": -360,
-          "decimal": 1.2778,
-          "fair_prob": 0.7551
-        },
-        "away": {
-          "american": 294,
-          "decimal": 3.94,
-          "fair_prob": 0.2449
-        }
-      }
-    },
-    {
-      "game_id": "401910214",
-      "pinnacle_id": 1642528376,
-      "home_team": "DAL",
-      "away_team": "MIA",
-      "start_time_utc": "2026-12-30T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0209,
-        "home": {
-          "american": 114,
-          "decimal": 2.14,
-          "fair_prob": 0.4577
-        },
-        "away": {
-          "american": -124,
-          "decimal": 1.8065,
-          "fair_prob": 0.5423
-        }
-      }
-    },
-    {
-      "game_id": "401910215",
-      "pinnacle_id": 1642528374,
-      "home_team": "MEM",
-      "away_team": "SAS",
-      "start_time_utc": "2026-12-30T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0306,
-        "home": {
-          "american": 146,
-          "decimal": 2.46,
-          "fair_prob": 0.3944
-        },
-        "away": {
-          "american": -166,
-          "decimal": 1.6024,
-          "fair_prob": 0.6056
-        }
-      }
-    },
-    {
-      "game_id": "401910216",
-      "pinnacle_id": 1642528373,
-      "home_team": "OKC",
-      "away_team": "MIL",
-      "start_time_utc": "2026-12-30T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0319,
-        "home": {
-          "american": -582,
-          "decimal": 1.1718,
-          "fair_prob": 0.827
-        },
-        "away": {
-          "american": 460,
-          "decimal": 5.6,
-          "fair_prob": 0.173
-        }
-      }
-    },
     {
       "game_id": "401910217",
       "pinnacle_id": 1642531935,
@@ -140,16 +16,16 @@
       "start_time_utc": "2026-12-30T03:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0303,
+        "vig": 0.0244,
         "home": {
-          "american": -341,
-          "decimal": 1.2933,
-          "fair_prob": 0.7505
+          "american": -347,
+          "decimal": 1.2882,
+          "fair_prob": 0.7578
         },
         "away": {
-          "american": 289,
-          "decimal": 3.89,
-          "fair_prob": 0.2495
+          "american": 303,
+          "decimal": 4.03,
+          "fair_prob": 0.2422
         }
       }
     },
@@ -161,16 +37,16 @@
       "start_time_utc": "2026-12-30T03:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0363,
+        "vig": 0.0249,
         "home": {
-          "american": 289,
-          "decimal": 3.89,
-          "fair_prob": 0.2481
+          "american": 379,
+          "decimal": 4.79,
+          "fair_prob": 0.2037
         },
         "away": {
-          "american": -353,
-          "decimal": 1.2833,
-          "fair_prob": 0.7519
+          "american": -444,
+          "decimal": 1.2252,
+          "fair_prob": 0.7963
         }
       }
     },
@@ -182,16 +58,16 @@
       "start_time_utc": "2026-12-30T03:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0295,
+        "vig": 0.0192,
         "home": {
-          "american": 111,
-          "decimal": 2.11,
-          "fair_prob": 0.4604
+          "american": -100,
+          "decimal": 2.0,
+          "fair_prob": 0.4906
         },
         "away": {
-          "american": -125,
-          "decimal": 1.8,
-          "fair_prob": 0.5396
+          "american": -108,
+          "decimal": 1.9259,
+          "fair_prob": 0.5094
         }
       }
     }
