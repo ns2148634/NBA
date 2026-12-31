@@ -3,21 +3,22 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2026-12-30",
-  "generated_at": "2026-12-30T22:35:07+00:00",
-  "generated_at_taipei": "2026-12-31T06:35:07+08:00",
+  "generated_at": "2026-12-31T02:53:16+00:00",
+  "generated_at_taipei": "2026-12-31T10:53:16+08:00",
   "ratings_generated_at": "2026-12-30T14:53:43+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2026-12-30T17:30-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf",
+    "report_timestamp_et": "2026-12-30T21:45-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_09_45PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（506 人）。"
     ]
   },
   "games_count": 6,
   "warnings": [
-    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（506 人）。"
+    "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（506 人）。",
+    "2026-12-30 有 5 場在開賽後才執行，已保留先前的賽前預測（賽果仍會回填）。"
   ],
   "predictions": [
     {
@@ -851,22 +852,22 @@
       "home_rating": 47.91,
       "away_rating": 54.65,
       "home_injury_deduction": 4.74,
-      "away_injury_deduction": 4.24,
+      "away_injury_deduction": 3.66,
       "home_effective_rating": 43.17,
-      "away_effective_rating": 50.41,
+      "away_effective_rating": 50.99,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -3.44,
-      "predicted_home_score": 110.4,
-      "predicted_away_score": 113.9,
-      "predicted_total": 224.3,
-      "home_win_prob": 0.3872,
-      "away_win_prob": 0.6128,
+      "predicted_margin": -4.02,
+      "predicted_home_score": 110.3,
+      "predicted_away_score": 114.3,
+      "predicted_total": 224.6,
+      "home_win_prob": 0.3688,
+      "away_win_prob": 0.6312,
       "predicted_winner": "HOU",
       "predicted_winner_name": "Houston Rockets",
-      "confidence": "low",
+      "confidence": "medium",
       "home_injuries": [
         {
           "player": "Curry, Stephen",
@@ -947,30 +948,17 @@
           "deduction": 0.31
         },
         {
-          "player": "Richard, Will",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Low Back Soreness",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.0312,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.15
-        },
-        {
           "player": "Payton II, Gary",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Left Knee Effusion / Swelling",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.0256,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.12
+          "deduction": 0.27
         }
       ],
       "away_injuries": [
@@ -1001,30 +989,17 @@
           "deduction": 1.14
         },
         {
-          "player": "Sengun, Alperen",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Right Hand Sprain",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.2198,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 1.03
-        },
-        {
           "player": "Eason, Tari",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Left IT Band Tightness",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.0789,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.37
+          "deduction": 0.82
         },
         {
           "player": "Phillips, Julian",
@@ -1046,9 +1021,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.39
       },
-      "generated_at": "2026-12-30T22:35:07+00:00",
+      "generated_at": "2026-12-31T02:53:16+00:00",
       "post_game": false,
-      "lead_time_minutes": 265
+      "lead_time_minutes": 7
     }
   ]
 }
