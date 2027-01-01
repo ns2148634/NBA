@@ -3,30 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2027-01-01",
-  "fetched_at": "2027-01-01T20:38:01+00:00",
-  "warnings": [],
+  "fetched_at": "2027-01-01T22:30:30+00:00",
+  "warnings": [
+    "Pinnacle 找不到對應賽事：SAS @ WAS"
+  ],
   "games": [
-    {
-      "game_id": "401910235",
-      "pinnacle_id": 1642575589,
-      "home_team": "WAS",
-      "away_team": "SAS",
-      "start_time_utc": "2027-01-01T22:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0317,
-        "home": {
-          "american": 409,
-          "decimal": 5.09,
-          "fair_prob": 0.1904
-        },
-        "away": {
-          "american": -507,
-          "decimal": 1.1972,
-          "fair_prob": 0.8096
-        }
-      }
-    },
     {
       "game_id": "401910236",
       "pinnacle_id": 1642575042,
@@ -37,14 +18,14 @@
         "market_id": null,
         "vig": 0.0281,
         "home": {
-          "american": -236,
-          "decimal": 1.4237,
-          "fair_prob": 0.6832
+          "american": -248,
+          "decimal": 1.4032,
+          "fair_prob": 0.6932
         },
         "away": {
-          "american": 207,
-          "decimal": 3.07,
-          "fair_prob": 0.3168
+          "american": 217,
+          "decimal": 3.17,
+          "fair_prob": 0.3068
         }
       }
     },
@@ -56,16 +37,16 @@
       "start_time_utc": "2027-01-02T00:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0369,
+        "vig": 0.0371,
         "home": {
-          "american": -372,
-          "decimal": 1.2688,
-          "fair_prob": 0.7601
+          "american": -378,
+          "decimal": 1.2646,
+          "fair_prob": 0.7625
         },
         "away": {
-          "american": 302,
-          "decimal": 4.02,
-          "fair_prob": 0.2399
+          "american": 306,
+          "decimal": 4.06,
+          "fair_prob": 0.2375
         }
       }
     },
@@ -77,16 +58,16 @@
       "start_time_utc": "2027-01-02T01:10:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0383,
+        "vig": 0.0384,
         "home": {
-          "american": 401,
-          "decimal": 5.01,
-          "fair_prob": 0.1922
+          "american": 400,
+          "decimal": 5.0,
+          "fair_prob": 0.1926
         },
         "away": {
-          "american": -520,
-          "decimal": 1.1923,
-          "fair_prob": 0.8078
+          "american": -519,
+          "decimal": 1.1927,
+          "fair_prob": 0.8074
         }
       }
     },
@@ -100,14 +81,14 @@
         "market_id": null,
         "vig": 0.0321,
         "home": {
-          "american": -699,
-          "decimal": 1.1431,
-          "fair_prob": 0.8477
+          "american": -704,
+          "decimal": 1.142,
+          "fair_prob": 0.8484
         },
         "away": {
-          "american": 536,
-          "decimal": 6.36,
-          "fair_prob": 0.1523
+          "american": 539,
+          "decimal": 6.39,
+          "fair_prob": 0.1516
         }
       }
     },
@@ -119,16 +100,16 @@
       "start_time_utc": "2027-01-02T02:40:00+00:00",
       "moneyline": {
         "market_id": null,
-        "vig": 0.0289,
+        "vig": 0.0296,
         "home": {
-          "american": 257,
-          "decimal": 3.57,
-          "fair_prob": 0.2723
+          "american": 276,
+          "decimal": 3.76,
+          "fair_prob": 0.2583
         },
         "away": {
-          "american": -298,
-          "decimal": 1.3356,
-          "fair_prob": 0.7277
+          "american": -323,
+          "decimal": 1.3096,
+          "fair_prob": 0.7417
         }
       }
     }
