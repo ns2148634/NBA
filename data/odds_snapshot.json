@@ -3,94 +3,11 @@
   "source": "pinnacle",
   "league_id": 487,
   "game_date": "2026-12-31",
-  "fetched_at": "2026-12-31T22:26:10+00:00",
+  "fetched_at": "2027-01-01T02:59:55+00:00",
   "warnings": [
-    "Pinnacle 找不到對應賽事：SAS @ CHA、MIL @ ATL、LAC @ CLE、ORL @ IND、DEN @ MIN"
+    "Pinnacle 在 2026-12-31（ET）查無可用的 NBA 賽程。",
+    "Pinnacle 找不到對應賽事：SAS @ CHA、MIL @ ATL、LAC @ CLE、ORL @ IND、DEN @ MIN、BKN @ SAC、LAL @ NOP、MIA @ OKC、NYK @ PHX",
+    "本次沒有任何比賽取得 Pinnacle 賠率。"
   ],
-  "games": [
-    {
-      "game_id": "401910231",
-      "pinnacle_id": 1642564776,
-      "home_team": "SAC",
-      "away_team": "BKN",
-      "start_time_utc": "2026-12-31T23:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0312,
-        "home": {
-          "american": 171,
-          "decimal": 2.71,
-          "fair_prob": 0.3579
-        },
-        "away": {
-          "american": -196,
-          "decimal": 1.5102,
-          "fair_prob": 0.6421
-        }
-      }
-    },
-    {
-      "game_id": "401910232",
-      "pinnacle_id": 1642564671,
-      "home_team": "NOP",
-      "away_team": "LAL",
-      "start_time_utc": "2027-01-01T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0388,
-        "home": {
-          "american": 430,
-          "decimal": 5.3,
-          "fair_prob": 0.1816
-        },
-        "away": {
-          "american": -567,
-          "decimal": 1.1764,
-          "fair_prob": 0.8184
-        }
-      }
-    },
-    {
-      "game_id": "401910233",
-      "pinnacle_id": 1642564790,
-      "home_team": "OKC",
-      "away_team": "MIA",
-      "start_time_utc": "2027-01-01T01:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0244,
-        "home": {
-          "american": -128,
-          "decimal": 1.7812,
-          "fair_prob": 0.548
-        },
-        "away": {
-          "american": 116,
-          "decimal": 2.16,
-          "fair_prob": 0.452
-        }
-      }
-    },
-    {
-      "game_id": "401910234",
-      "pinnacle_id": 1642566470,
-      "home_team": "PHX",
-      "away_team": "NYK",
-      "start_time_utc": "2027-01-01T02:10:00+00:00",
-      "moneyline": {
-        "market_id": null,
-        "vig": 0.0303,
-        "home": {
-          "american": -130,
-          "decimal": 1.7692,
-          "fair_prob": 0.5486
-        },
-        "away": {
-          "american": 115,
-          "decimal": 2.15,
-          "fair_prob": 0.4514
-        }
-      }
-    }
-  ]
+  "games": []
 }
