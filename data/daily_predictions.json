@@ -3,14 +3,14 @@
   "season": "2026-27",
   "data_source": "espn",
   "game_date": "2027-01-02",
-  "generated_at": "2027-01-02T18:49:07+00:00",
-  "generated_at_taipei": "2027-01-03T02:49:07+08:00",
+  "generated_at": "2027-01-02T21:19:23+00:00",
+  "generated_at_taipei": "2027-01-03T05:19:23+08:00",
   "ratings_generated_at": "2027-01-02T14:15:52+00:00",
   "injury_report": {
     "source": "nbainjuries",
     "available": true,
-    "report_timestamp_et": "2027-01-02T13:45-05:00",
-    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_01_45PM.pdf",
+    "report_timestamp_et": "2027-01-02T16:15-05:00",
+    "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-02_04_15PM.pdf",
     "warnings": [
       "stats.nba.com 不可用，球員數據改用 ESPN 場均數據（509 人）。"
     ]
@@ -25,8 +25,8 @@
       "game_date": "2027-01-02",
       "game_time_et": "13:00",
       "game_time_taipei": "2027-01-03T02:00+08:00",
-      "status": 2,
-      "status_text": "3:55 - 2nd Quarter",
+      "status": 3,
+      "status_text": "Final",
       "venue": "Spectrum Center",
       "is_neutral": false,
       "home_team": "CHA",
@@ -205,9 +205,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": true,
-      "lead_time_minutes": -49
+      "lead_time_minutes": -199
     },
     {
       "game_id": "401910242",
@@ -225,19 +225,19 @@
       "home_rating": 55.94,
       "away_rating": 48.58,
       "home_injury_deduction": 2.41,
-      "away_injury_deduction": 1.83,
+      "away_injury_deduction": 1.36,
       "home_effective_rating": 53.53,
-      "away_effective_rating": 46.75,
+      "away_effective_rating": 47.22,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 9.38,
-      "predicted_home_score": 114.2,
-      "predicted_away_score": 104.9,
-      "predicted_total": 219.1,
-      "home_win_prob": 0.7828,
-      "away_win_prob": 0.2172,
+      "predicted_margin": 8.91,
+      "predicted_home_score": 114.1,
+      "predicted_away_score": 105.2,
+      "predicted_total": 219.3,
+      "home_win_prob": 0.7711,
+      "away_win_prob": 0.2289,
       "predicted_winner": "DEN",
       "predicted_winner_name": "Denver Nuggets",
       "confidence": "high",
@@ -297,30 +297,17 @@
       ],
       "away_injuries": [
         {
-          "player": "Anunoby, OG",
-          "status": "questionable",
-          "status_raw": "Questionable",
-          "reason": "Injury/Illness - Left Toe Sprain",
-          "category": "injury",
-          "source": "nbainjuries",
-          "severity": 0.45,
-          "impact_share": 0.1409,
-          "matched": true,
-          "match_score": 1.0,
-          "deduction": 0.66
-        },
-        {
           "player": "Shamet, Landry",
-          "status": "doubtful",
-          "status_raw": "Doubtful",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Shoulder Soreness",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.75,
+          "severity": 1.0,
           "impact_share": 0.0752,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.59
+          "deduction": 0.78
         },
         {
           "player": "McBride, Miles",
@@ -368,9 +355,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 191
+      "lead_time_minutes": 41
     },
     {
       "game_id": "401910243",
@@ -387,24 +374,37 @@
       "away_team_name": "Minnesota Timberwolves",
       "home_rating": 49.89,
       "away_rating": 52.17,
-      "home_injury_deduction": 2.13,
+      "home_injury_deduction": 3.73,
       "away_injury_deduction": 4.18,
-      "home_effective_rating": 47.76,
+      "home_effective_rating": 46.16,
       "away_effective_rating": 47.99,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 2.37,
-      "predicted_home_score": 112.7,
-      "predicted_away_score": 110.3,
-      "predicted_total": 223.0,
-      "home_win_prob": 0.5783,
-      "away_win_prob": 0.4217,
+      "predicted_margin": 0.77,
+      "predicted_home_score": 111.5,
+      "predicted_away_score": 110.7,
+      "predicted_total": 222.2,
+      "home_win_prob": 0.5256,
+      "away_win_prob": 0.4744,
       "predicted_winner": "IND",
       "predicted_winner_name": "Indiana Pacers",
       "confidence": "low",
       "home_injuries": [
+        {
+          "player": "Siakam, Pascal",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Personal Reasons",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1544,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.61
+        },
         {
           "player": "Haliburton, Tyrese",
           "status": "out",
@@ -531,9 +531,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 311
+      "lead_time_minutes": 161
     },
     {
       "game_id": "401910244",
@@ -668,9 +668,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 311
+      "lead_time_minutes": 161
     },
     {
       "game_id": "401910245",
@@ -948,9 +948,9 @@
         "away_rest_adjustment": -1.2,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 341
+      "lead_time_minutes": 191
     },
     {
       "game_id": "401910246",
@@ -1059,9 +1059,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 371
+      "lead_time_minutes": 221
     },
     {
       "game_id": "401910247",
@@ -1079,19 +1079,19 @@
       "home_rating": 54.97,
       "away_rating": 43.8,
       "home_injury_deduction": 3.78,
-      "away_injury_deduction": 0.0,
+      "away_injury_deduction": 3.89,
       "home_effective_rating": 51.19,
-      "away_effective_rating": 43.8,
+      "away_effective_rating": 39.91,
       "home_rest_days": 1,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": 11.19,
-      "predicted_home_score": 118.6,
-      "predicted_away_score": 107.4,
-      "predicted_total": 225.9,
-      "home_win_prob": 0.8245,
-      "away_win_prob": 0.1755,
+      "predicted_margin": 15.08,
+      "predicted_home_score": 119.5,
+      "predicted_away_score": 104.5,
+      "predicted_total": 224.0,
+      "home_win_prob": 0.8956,
+      "away_win_prob": 0.1044,
       "predicted_winner": "OKC",
       "predicted_winner_name": "Oklahoma City Thunder",
       "confidence": "high",
@@ -1162,16 +1162,95 @@
           "deduction": 0.29
         }
       ],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "player": "Peterson, Darryn",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Adductor Strain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1198,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.25
+        },
+        {
+          "player": "Bailey, Ace",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Hip Soreness / Tightness",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.1113,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.16
+        },
+        {
+          "player": "Nurkic, Jusuf",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Foot / Heel Injury Management",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0711,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.74
+        },
+        {
+          "player": "Hayes, Jaxson",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Left Knee Tendinitis",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.069,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.32
+        },
+        {
+          "player": "Hepburn, Chucky",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "G League - Two-Way",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.03,
+          "matched": false,
+          "match_score": 0.0,
+          "deduction": 0.31
+        },
+        {
+          "player": "Green, Josh",
+          "status": "questionable",
+          "status_raw": "Questionable",
+          "reason": "Injury/Illness - Right Ankle Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 0.45,
+          "impact_share": 0.0239,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.11
+        }
+      ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 2.6,
         "away_rest_adjustment": -1.2,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 371
+      "lead_time_minutes": 221
     },
     {
       "game_id": "401910248",
@@ -1332,9 +1411,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 401
+      "lead_time_minutes": 251
     },
     {
       "game_id": "401910249",
@@ -1352,19 +1431,19 @@
       "home_rating": 51.97,
       "away_rating": 35.65,
       "home_injury_deduction": 1.64,
-      "away_injury_deduction": 1.31,
+      "away_injury_deduction": 1.99,
       "home_effective_rating": 50.33,
-      "away_effective_rating": 34.34,
+      "away_effective_rating": 33.66,
       "home_rest_days": 1,
       "away_rest_days": 1,
       "home_b2b": false,
       "away_b2b": false,
-      "predicted_margin": 18.59,
-      "predicted_home_score": 121.8,
-      "predicted_away_score": 103.2,
-      "predicted_total": 225.1,
-      "home_win_prob": 0.9393,
-      "away_win_prob": 0.0607,
+      "predicted_margin": 19.27,
+      "predicted_home_score": 122.0,
+      "predicted_away_score": 102.7,
+      "predicted_total": 224.7,
+      "home_win_prob": 0.9458,
+      "away_win_prob": 0.0542,
       "predicted_winner": "PHX",
       "predicted_winner_name": "Phoenix Suns",
       "confidence": "high",
@@ -1412,16 +1491,16 @@
       "away_injuries": [
         {
           "player": "Hunter, De'Andre",
-          "status": "questionable",
-          "status_raw": "Questionable",
+          "status": "out",
+          "status_raw": "Out",
           "reason": "Injury/Illness - Right Hip Soreness / Tightness",
           "category": "injury",
           "source": "nbainjuries",
-          "severity": 0.45,
+          "severity": 1.0,
           "impact_share": 0.1196,
           "matched": true,
           "match_score": 1.0,
-          "deduction": 0.56
+          "deduction": 1.24
         },
         {
           "player": "Simmons, Ben",
@@ -1469,9 +1548,9 @@
         "away_rest_adjustment": 0.0,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 431
+      "lead_time_minutes": 281
     },
     {
       "game_id": "401910250",
@@ -1489,19 +1568,19 @@
       "home_rating": 48.61,
       "away_rating": 63.56,
       "home_injury_deduction": 1.36,
-      "away_injury_deduction": 0.0,
+      "away_injury_deduction": 3.07,
       "home_effective_rating": 47.25,
-      "away_effective_rating": 63.56,
+      "away_effective_rating": 60.49,
       "home_rest_days": 3,
       "away_rest_days": 0,
       "home_b2b": false,
       "away_b2b": true,
-      "predicted_margin": -12.01,
-      "predicted_home_score": 102.1,
-      "predicted_away_score": 114.1,
-      "predicted_total": 216.2,
-      "home_win_prob": 0.1585,
-      "away_win_prob": 0.8415,
+      "predicted_margin": -8.94,
+      "predicted_home_score": 102.9,
+      "predicted_away_score": 111.8,
+      "predicted_total": 214.7,
+      "home_win_prob": 0.2281,
+      "away_win_prob": 0.7719,
       "predicted_winner": "BOS",
       "predicted_winner_name": "Boston Celtics",
       "confidence": "high",
@@ -1611,16 +1690,56 @@
           "deduction": 0.01
         }
       ],
-      "away_injuries": [],
+      "away_injuries": [
+        {
+          "player": "George, Paul",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Left Ulnar Nerve Contusion",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.158,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.64
+        },
+        {
+          "player": "White, Derrick",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Rest",
+          "category": "rest",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.134,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 1.39
+        },
+        {
+          "player": "Carter, Devin",
+          "status": "out",
+          "status_raw": "Out",
+          "reason": "Injury/Illness - Right Wrist Sprain",
+          "category": "injury",
+          "source": "nbainjuries",
+          "severity": 1.0,
+          "impact_share": 0.0027,
+          "matched": true,
+          "match_score": 1.0,
+          "deduction": 0.03
+        }
+      ],
       "factors": {
         "home_court_advantage": 2.6,
         "home_rest_adjustment": 3.1,
         "away_rest_adjustment": -1.2,
         "pace": 112.43
       },
-      "generated_at": "2027-01-02T18:49:07+00:00",
+      "generated_at": "2027-01-02T21:19:23+00:00",
       "post_game": false,
-      "lead_time_minutes": 491
+      "lead_time_minutes": 341
     }
   ]
 }
